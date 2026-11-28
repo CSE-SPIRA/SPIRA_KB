@@ -1,0 +1,918 @@
+{
+ "job_id": "A3-3_label_1_018",
+ "labels": [
+  {
+   "case_ref": "a949e13e",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "캐리어, 캐리어 자물쇠, 목베개, 안대 등 여행용품을 준비하여 여행을 떠나기 위해 짐을 꾸린다.",
+     "bundle_items": [
+      "캐리어",
+      "캐리어 자물쇠",
+      "목베개",
+      "안대"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "짐 꾸리기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0d6d137c",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "덤벨, 폼롤러, 운동 장갑을 갖추어 집에서 홈트레이닝을 시작한다.",
+     "bundle_items": [
+      "덤벨",
+      "폼롤러",
+      "운동 장갑"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ab20c285",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3758dcce",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "도착 1일 뒤 토요일 김장 일정에 맞춰 절임배추, 고춧가루, 김장 매트, 대용량 통, 마늘을 준비하여 김장을 한다.",
+     "bundle_items": [
+      "절임배추",
+      "고춧가루",
+      "김장 매트",
+      "대용량 통",
+      "마늘"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김장",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9cdf70e9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5602564a",
+   "intents": [
+    {
+     "intent_id": "new_cat",
+     "intent_text": "도착 4일 뒤 토요일 반려동물 입양 일정에 맞춰 고양이 모래, 모래삽, 스크래처, 캣닢을 준비하여 고양이를 맞이한다.",
+     "bundle_items": [
+      "고양이 모래",
+      "모래삽",
+      "스크래처",
+      "캣닢"
+     ]
+    },
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "제습제와 곰팡이 제거제를 구비하여 장마철 습기와 곰팡이에 대비한다.",
+     "bundle_items": [
+      "제습제",
+      "곰팡이 제거제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "고양이 맞이",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d2ca99ec",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "곰팡이 제거제와 옷장 제습제를 준비하여 집안 습기와 곰팡이에 대비한다.",
+     "bundle_items": [
+      "곰팡이 제거제",
+      "옷장 제습제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "deep_cleaning"
+   ]
+  },
+  {
+   "case_ref": "5f3bc40d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "42831af5",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "영유아 자녀의 생일을 축하하기 위해 생일 현수막을 걸고 생크림, 케이크 시트, 딸기로 직접 케이크를 만들어 생일 파티를 연다.",
+     "bundle_items": [
+      "생일 현수막",
+      "생크림",
+      "케이크 시트",
+      "딸기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 파티",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday",
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "fcc81e0d",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "생일 케이크와 케이크 칼, 꽃다발, 화병을 준비하여 집에서 어른 생일을 축하한다.",
+     "bundle_items": [
+      "생일 케이크",
+      "케이크 칼",
+      "꽃다발",
+      "화병"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "kid_birthday_party"
+   ]
+  },
+  {
+   "case_ref": "2fc1ccc3",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "문풍지, 가습기, 가습기 필터, 습도계 등을 구비하여 겨울철 추위와 건조함에 대비한다.",
+     "bundle_items": [
+      "문풍지",
+      "가습기",
+      "가습기 필터",
+      "습도계",
+      "양면테이프"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "겨울 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ad21a07e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "352cc018",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7859ca42",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c19eef23",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "abab1f13",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "응원 막대풍선과 펌프, 맥주, 콜라, 냉동 피자를 마련하여 함께 경기를 관람하며 응원한다.",
+     "bundle_items": [
+      "응원 막대풍선",
+      "풍선 펌프",
+      "맥주",
+      "콜라",
+      "냉동 피자"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "경기 관람 및 응원",
+    "theme": null
+   },
+   "alternatives": [
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "701bb135",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d1002c44",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5e60a10c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "trip_away",
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "cd1185a4",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "와인, 치즈 안주, 일회용 접시, 냅킨, 향초를 준비하여 지인들을 초대해 홈파티를 연다.",
+     "bundle_items": [
+      "와인",
+      "와인 오프너",
+      "치즈",
+      "일회용 접시",
+      "냅킨",
+      "향초"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "홈파티",
+    "guests": "지인",
+    "activity": "홈파티 대접",
+    "theme": null
+   },
+   "alternatives": [
+    "anniversary_dinner"
+   ]
+  },
+  {
+   "case_ref": "154446e7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "7c05fbbc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "89101cf5",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "쿨매트, 쿨 베개, 에어컨 필터, 에어컨 세정제를 마련하여 여름철 무더위에 대비한다.",
+     "bundle_items": [
+      "쿨매트",
+      "쿨 베개",
+      "에어컨 필터",
+      "에어컨 세정제"
+     ]
+    },
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "변기솔, 변기 세정제, 욕실 청소솔, 고무장갑을 갖추어 화장실 및 집안 대청소를 한다.",
+     "bundle_items": [
+      "변기솔",
+      "변기 세정제",
+      "욕실 청소솔",
+      "고무장갑"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여름 대비 및 대청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "86da53f5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fb27dac4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "667f7e51",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday",
+    "kimjang"
+   ]
+  },
+  {
+   "case_ref": "25165631",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f238ca63",
+   "intents": [
+    {
+     "intent_id": "kids_vacation",
+     "intent_text": "초등 자녀의 방학을 맞아 집에서 시간을 보내고 물놀이를 할 수 있도록 물놀이 튜브, 휴대용 펌프, 만들기 키트, 풀을 준비한다.",
+     "bundle_items": [
+      "물놀이 튜브",
+      "휴대용 펌프",
+      "만들기 키트",
+      "풀"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "아이 방학",
+    "guests": null,
+    "activity": "방학 놀이 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9ff1e4a9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "deep_cleaning",
+    "moving_in"
+   ]
+  },
+  {
+   "case_ref": "2205d9d3",
+   "intents": [
+    {
+     "intent_id": "kids_playdate",
+     "intent_text": "아이 친구들이 놀러 올 것에 대비하여 함께 먹을 과자와 놀이용 보드게임, 일회용 접시를 준비한다.",
+     "bundle_items": [
+      "보드게임",
+      "과자",
+      "일회용 접시"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "아이 친구 방문",
+    "guests": "아이 친구들",
+    "activity": "보드게임 및 간식",
+    "theme": null
+   },
+   "alternatives": [
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "0afe2dc3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "exam_focus"
+   ]
+  },
+  {
+   "case_ref": "fb6b4734",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a9afa4de",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3e72d65c",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "제습기 필터, 필터 세척솔, 곰팡이 제거제를 구비하여 장마철 습기와 곰팡이에 대비한다.",
+     "bundle_items": [
+      "제습기 필터",
+      "곰팡이 제거제",
+      "필터 세척솔"
+     ]
+    },
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "육전용 소고기, 밀가루, 계란, 일회용 장갑과 곶감, 호두를 준비하여 명절 음식을 장만한다.",
+     "bundle_items": [
+      "육전용 소고기",
+      "밀가루",
+      "계란",
+      "호두",
+      "곶감",
+      "일회용 장갑"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "명절",
+    "guests": null,
+    "activity": "명절 음식 준비 및 습기 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8f73a445",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "f0bb1bc1",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "쿨매트, 휴대용 선풍기, 냉감 베개커버를 마련하여 여름철 더위에 대비한다.",
+     "bundle_items": [
+      "쿨매트",
+      "휴대용 선풍기",
+      "냉감 베개커버"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여름 더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "34cbc672",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "추석 명절 및 가족 모임을 앞두고 제기 접시, 지방, 동동주, 한과와 송편을 만들기 위한 솔잎, 멥쌀가루, 깨소금을 준비하여 차례상과 명절 음식을 차린다.",
+     "bundle_items": [
+      "지방",
+      "제기 접시",
+      "솔잎",
+      "멥쌀가루",
+      "깨소금",
+      "한과",
+      "동동주"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "추석",
+    "guests": "가족",
+    "activity": "차례상 및 명절 음식 차림",
+    "theme": null
+   },
+   "alternatives": [
+    "family_gathering"
+   ]
+  },
+  {
+   "case_ref": "510c07b4",
+   "intents": [
+    {
+     "intent_id": "kids_vacation",
+     "intent_text": "도착 3일 뒤 방학 일정에 맞춰 방학 동안 공부하고 시간을 보낼 수 있도록 문제집, 오답노트, 샤프, 클레이, 과자, 주스를 준비한다.",
+     "bundle_items": [
+      "문제집",
+      "오답노트",
+      "샤프",
+      "클레이",
+      "과자",
+      "주스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "방학",
+    "guests": null,
+    "activity": "방학 대비 학습 및 간식 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "exam_focus",
+    "kids_playdate"
+   ]
+  },
+  {
+   "case_ref": "e23503cd",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "문풍지, 양면테이프, 전기요를 구비하여 겨울철 추위에 대비한다.",
+     "bundle_items": [
+      "문풍지",
+      "양면테이프",
+      "전기요"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "겨울 추위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "601917de",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "260f4cdb",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9b5bcae8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e537f68b",
+   "intents": [
+    {
+     "intent_id": "anniversary_dinner",
+     "intent_text": "부부 기념일을 맞아 집에서 기념 디너를 즐기기 위해 와인, 와인잔, 꽃다발, 꽃병을 준비한다.",
+     "bundle_items": [
+      "와인잔",
+      "꽃병",
+      "꽃다발",
+      "와인"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "기념일",
+    "guests": null,
+    "activity": "기념일 디너",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "412d5fdd",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bb5e941b",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "제습제, 곰팡이 제거제, 제습기 필터를 구비하여 장마철 습기와 곰팡이에 대비한다.",
+     "bundle_items": [
+      "제습제",
+      "곰팡이 제거제",
+      "제습기 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "장마·습기 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "86df9e4f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "holiday_feast",
+    "winter_dry_cold"
+   ]
+  },
+  {
+   "case_ref": "442cb054",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b85db2af",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "식단 관리 및 점심 도시락을 위해 닭가슴살, 브로콜리, 현미밥과 도시락 용기, 도시락 가방을 준비하여 밀프렙을 한다.",
+     "bundle_items": [
+      "도시락 용기",
+      "도시락 가방",
+      "닭가슴살",
+      "브로콜리",
+      "현미밥"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "밀프렙",
+    "theme": null
+   },
+   "alternatives": [
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "187b4278",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8383ebf3",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "생일을 맞아 케이크, 케이크 칼, 꽃다발, 꽃병을 준비하여 집에서 어른 생일을 축하한다.",
+     "bundle_items": [
+      "케이크",
+      "케이크 칼",
+      "꽃다발",
+      "꽃병"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "anniversary_dinner",
+    "kid_birthday_party"
+   ]
+  },
+  {
+   "case_ref": "8a5fc7b3",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "손님 방문에 대비하여 손님이 묵고 갈 수 있도록 베개 커버, 손님용 수건, 샤워 슬리퍼를 준비한다.",
+     "bundle_items": [
+      "베개 커버",
+      "샤워 슬리퍼",
+      "손님용 수건"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 숙박 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e3e39aaf",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "deep_cleaning"
+   ]
+  },
+  {
+   "case_ref": "b299b17e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
