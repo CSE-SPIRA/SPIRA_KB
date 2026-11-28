@@ -1,0 +1,875 @@
+{
+ "job_id": "A3-3_label_1_014",
+ "labels": [
+  {
+   "case_ref": "56a7181c",
+   "intents": [
+    {
+     "intent_id": "school_start",
+     "intent_text": "대학생 1인 가구에서 수요일에 볼펜, 필통, 백팩, 노트북 파우치를 주문하여 새 학기 등교 및 학업을 준비한다",
+     "bundle_items": [
+      "볼펜",
+      "노트북 파우치",
+      "필통",
+      "백팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "새 학기 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "exam_focus"
+   ]
+  },
+  {
+   "case_ref": "24912275",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "직장인 1인 가구에서 수요일에 도시락 용기와 닭가슴살, 브로콜리, 보냉백을 주문하여 식단 관리용 밀프렙 도시락을 준비한다",
+     "bundle_items": [
+      "보냉백",
+      "도시락 용기",
+      "브로콜리",
+      "닭가슴살"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "밀프렙",
+    "theme": null
+   },
+   "alternatives": [
+    "picnic_lunchbox"
+   ]
+  },
+  {
+   "case_ref": "eb55de97",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "christmas_party"
+   ]
+  },
+  {
+   "case_ref": "ef9c4408",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e6167a9a",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "수요일에 안대, 공병, 여행용 파우치, 목베개를 주문하여 10일 뒤 토요일 출장 일정에 맞춰 집을 비우고 이동할 준비를 한다",
+     "bundle_items": [
+      "안대",
+      "공병",
+      "여행용 파우치",
+      "목베개"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "출장",
+    "guests": null,
+    "activity": "여행 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8927a814",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "guest_overnight"
+   ]
+  },
+  {
+   "case_ref": "5b9e8be6",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "토요일에 마스크, 공기청정기 필터, 마스크 파우치를 주문하여 미세먼지에 대비한다",
+     "bundle_items": [
+      "마스크",
+      "공기청정기 필터",
+      "마스크 파우치"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "302b462e",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "수요일에 제습제와 곰팡이 제거제를 주문하여 집안 습기와 곰팡이에 대비한다",
+     "bundle_items": [
+      "곰팡이 제거제",
+      "제습제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "습기 대비",
+    "theme": null
+   },
+   "alternatives": [
+    "kid_birthday_party",
+    "deep_cleaning"
+   ]
+  },
+  {
+   "case_ref": "7240785d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "7b466db0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday",
+    "deep_cleaning",
+    "closet_change"
+   ]
+  },
+  {
+   "case_ref": "cd977848",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "일요일에 먼지떨이, 기름때 제거제, 극세사 걸레, 청소 장갑, 수세미를 주문하여 11일 뒤 목요일 대청소 일정에 맞춰 집안 대청소를 준비한다",
+     "bundle_items": [
+      "먼지떨이",
+      "기름때 제거제",
+      "극세사 걸레",
+      "청소 장갑",
+      "수세미"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "대청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "77870e3c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c9c8d63c",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "수요일에 에어컨 필터, 쿨 베개패드, 쿨매트를 주문하여 여름 더위에 대비한다",
+     "bundle_items": [
+      "에어컨 필터",
+      "쿨 베개패드",
+      "쿨매트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ff0d5fa0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "moving_in"
+   ]
+  },
+  {
+   "case_ref": "198b28bc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3daf5e9e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "60335b8d",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "직장인 1인 가구에서 화요일에 요가매트, 덤벨, 폼롤러를 주문하여 집에서 홈트레이닝 운동을 시작한다",
+     "bundle_items": [
+      "요가매트",
+      "덤벨",
+      "폼롤러"
+     ]
+    },
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "화요일에 제습제, 곰팡이 제거제, 제습기 필터를 주문하여 장마철 습기와 곰팡이에 대비한다",
+     "bundle_items": [
+      "제습제",
+      "곰팡이 제거제",
+      "제습기 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝 및 습기 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6a78b33f",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "수요일에 크리스마스 트리, 오너먼트, 트리 전구를 주문하여 크리스마스 파티 분위기를 내기 위해 집안을 장식한다",
+     "bundle_items": [
+      "오너먼트",
+      "크리스마스 트리",
+      "트리 전구"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "트리 장식",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8ef04c75",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d7157f40",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "af1816e1",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "목요일에 공기청정기 필터와 미세먼지 측정기, 필터 청소 브러시를 주문하여 실내 미세먼지 관리에 대비한다",
+     "bundle_items": [
+      "공기청정기 필터",
+      "미세먼지 측정기",
+      "필터 청소 브러시"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b1f3e188",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "월요일에 백일 상차림 소품과 아기 보행기를 주문하여 아기의 백일상을 준비한다",
+     "bundle_items": [
+      "백일 상차림",
+      "아기 보행기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "백일",
+    "guests": null,
+    "activity": "백일 상차림",
+    "theme": null
+   },
+   "alternatives": [
+    "holiday_feast"
+   ]
+  },
+  {
+   "case_ref": "fcc589b0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "kids_playdate"
+   ]
+  },
+  {
+   "case_ref": "31795615",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday",
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "ce347137",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "화요일에 절임배추, 김장 매트, 고무장갑, 무, 쪽파를 주문하여 김장을 준비한다",
+     "bundle_items": [
+      "무",
+      "절임배추",
+      "고무장갑",
+      "김장 매트",
+      "쪽파"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김장",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6d5612ac",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "화요일에 케이크, 생일 초, 꽃다발을 주문하여 7일 뒤 화요일 생일 일정에 맞춰 어른 생일을 축하한다",
+     "bundle_items": [
+      "꽃다발",
+      "케이크",
+      "생일 초"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ac3da629",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2bc64de6",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "부부 2인 가구에서 목요일에 케이크, 생일 초, 꽃다발, 와인을 주문하여 2일 뒤 토요일 생일 일정에 맞춰 어른 생일을 축하한다",
+     "bundle_items": [
+      "케이크",
+      "생일 초",
+      "꽃다발",
+      "와인"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "anniversary_dinner"
+   ]
+  },
+  {
+   "case_ref": "b5bf9b33",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "59cb6580",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "금요일에 목베개, 안대, 귀마개, 보조배터리, 멀티 어댑터를 주문하여 이동 및 여행을 준비한다",
+     "bundle_items": [
+      "보조배터리",
+      "멀티 어댑터",
+      "목베개",
+      "안대",
+      "귀마개"
+     ]
+    },
+    {
+     "intent_id": "watch_party",
+     "intent_text": "금요일에 응원 막대, 냉동 치킨, 콜라를 주문하여 집에서 경기를 시청하며 응원할 준비를 한다",
+     "bundle_items": [
+      "냉동 치킨",
+      "응원 막대",
+      "콜라"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여행 준비 및 경기 관람 응원",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "79cb082f",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "화요일에 에어컨 필터와 서큘레이터를 주문하여 여름철 냉방 및 더위에 대비한다",
+     "bundle_items": [
+      "에어컨 필터",
+      "서큘레이터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6e7cdf4f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2a7c1ee3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "eaef1fd5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b6b781b0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ff480e4b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fc6bc6d2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "anniversary_dinner"
+   ]
+  },
+  {
+   "case_ref": "465488b7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6260c97b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cdef7a01",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "월요일에 압축팩, 이불 커버, 베개 커버, 이불 보관함을 주문하여 계절 변화에 따른 침구 및 이불을 정리·교체한다",
+     "bundle_items": [
+      "베개 커버",
+      "이불 보관함",
+      "압축팩",
+      "이불 커버"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "이불 교체 및 정리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "42ad6039",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "closet_change"
+   ]
+  },
+  {
+   "case_ref": "aae2c005",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "금요일에 스테이크용 소고기, 와인, 와인잔을 주문하여 둘이서 집에서 식사와 와인을 즐기는 홈파티를 준비한다",
+     "bundle_items": [
+      "와인잔",
+      "와인",
+      "스테이크용 소고기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "식사 및 와인",
+    "theme": null
+   },
+   "alternatives": [
+    "anniversary_dinner"
+   ]
+  },
+  {
+   "case_ref": "cc20b301",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "234f31f1",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "토요일에 캐리어, 네임택, 자물쇠를 주문하여 집을 비우고 떠나는 여행 짐을 꾸린다",
+     "bundle_items": [
+      "네임택",
+      "자물쇠",
+      "캐리어"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여행 짐 꾸리기",
+    "theme": null
+   },
+   "alternatives": [
+    "closet_change"
+   ]
+  },
+  {
+   "case_ref": "ed7636a4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6e6e84d9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b0cb8263",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a2464af5",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "대학생 1인 가구에서 화요일에 기내용 캐리어, 캐리어 커버, 여행용 세면도구, 소분 용기를 주문하여 4일 뒤 토요일 출장 일정에 맞춰 짐을 꾸린다",
+     "bundle_items": [
+      "캐리어 커버",
+      "여행용 세면도구",
+      "소분 용기",
+      "기내용 캐리어"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "출장",
+    "guests": null,
+    "activity": "출장 짐 꾸리기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "aeaab5f6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "holiday_feast"
+   ]
+  },
+  {
+   "case_ref": "5b333294",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "금요일에 크리스마스 트리, 전구 장식, 오너먼트를 주문하여 12일 뒤 수요일 크리스마스를 앞두고 트리 장식을 준비한다",
+     "bundle_items": [
+      "크리스마스 트리",
+      "전구 장식",
+      "오너먼트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "크리스마스 트리 장식",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f7642a0a",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "수요일에 소갈비, 갈비찜 양념, 밤을 주문하여 6일 뒤 화요일 가족 모임 일정에 맞춰 손님상 음식을 대접할 준비를 한다",
+     "bundle_items": [
+      "갈비찜 양념",
+      "소갈비",
+      "밤"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "가족 모임",
+    "guests": "가족",
+    "activity": "식사 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a4a9a918",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "12bccf51",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
