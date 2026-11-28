@@ -10,7 +10,7 @@ from __future__ import annotations
 
 from typing import Literal
 
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, Field, field_validator, model_serializer
 
 Company = Literal["gemini", "codex", "claude"]
 Role = Literal["item_pool", "generate", "label_1", "label_2"]
@@ -19,11 +19,20 @@ Role = Literal["item_pool", "generate", "label_1", "label_2"]
 # ---------------------------------------------------------------- 공통
 
 class IntentRef(BaseModel):
-    """에이전트에게 보여 주는 의도 하나 (목록에서 그대로 복사)."""
+    """에이전트에게 보여 주는 의도 하나 (목록에서 그대로 복사).
+
+    scope는 상황과 경계, definition은 구분 단서 물건 목록이다.
+    생성 작업에는 둘 다, 라벨 작업에는 scope만 넣는다 (예전 작업 파일은 definition만 있다).
+    """
 
     id: str
     name: str
-    definition: str
+    scope: str | None = None
+    definition: str | None = None
+
+    @model_serializer(mode="wrap")
+    def _drop_empty(self, handler):
+        return {k: v for k, v in handler(self).items() if v is not None}
 
 
 class JobHeader(BaseModel):
@@ -59,6 +68,13 @@ class Goal(BaseModel):
     goal_id: str               # 코드가 매김. 예) A1-2_g0042
     intent: IntentRef
     household_types: list[str] # 4-4 조건을 통과한 가구 (생성할 때만 보여 줌)
+    # 목표 뽑기(config/lists/seed_with.yaml)에서 정한 cue 종류와 함께 쓰는 물건 후보. 없으면 칸을 쓰지 않는다
+    cue_kinds: list[str] | None = None
+    with_hints: dict[str, list[str]] | None = None
+
+    @model_serializer(mode="wrap")
+    def _drop_empty(self, handler):
+        return {k: v for k, v in handler(self).items() if v is not None}
 
 
 class GenerateJob(JobHeader):

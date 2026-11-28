@@ -83,6 +83,9 @@ def check(today: date | None = None) -> list[str]:
         problems.append(f"의도가 30개여야 함 (지금 {len(intents)})")
     if len({i["id"] for i in intents}) != len(intents):
         problems.append("의도 id가 중복됨")
+    for i in intents:
+        if not i.get("scope") or not i.get("definition"):
+            problems.append(f"의도 {i['id']}에 scope와 definition이 모두 있어야 함")
     tag_groups = load_list("calendar_tags").get("groups", {})
     tags = [t for ts in tag_groups.values() for t in ts]
     if len(tags) != 30 or len(set(tags)) != 30:
@@ -103,5 +106,9 @@ def check(today: date | None = None) -> list[str]:
     n_types = sum(len(a["types"]) for a in axes.values())
     if n_types != 20:
         problems.append(f"가구 유형이 20개여야 함 (지금 {n_types})")
+
+    # 목표 뽑기 설정 (cue 종류 · 함께 쓰는 물건 후보)
+    from spira import seed
+    problems += seed.check(ids)
 
     return problems
