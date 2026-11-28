@@ -1,0 +1,170 @@
+{
+ "metrics": {
+  "cases": 1000,
+  "items": {
+   "none_ratio": {
+    "value": 0.638,
+    "target": [
+     0.6,
+     0.75
+    ],
+    "ok": true
+   },
+   "calendar_shortcut": {
+    "value": -0.010609282803933808,
+    "target": [
+     0,
+     0.05
+    ],
+    "ok": true,
+    "by_type": {
+     "A": {
+      "diff": -0.0035842293906810036,
+      "unrelated": 171,
+      "no_calendar": 279
+     },
+     "B": {
+      "diff": 0.004757656853999426,
+      "unrelated": 59,
+      "no_calendar": 114
+     },
+     "C": {
+      "diff": -0.005494505494505475,
+      "unrelated": 13,
+      "no_calendar": 14
+     },
+     "D": {
+      "diff": 0.0,
+      "unrelated": 40,
+      "no_calendar": 60
+     },
+     "E": {
+      "diff": 0.18181818181818177,
+      "unrelated": 11,
+      "no_calendar": 22
+     },
+     "W": {
+      "diff": -0.21014492753623187,
+      "unrelated": 21,
+      "no_calendar": 46
+     }
+    }
+   },
+   "label_agreement": {
+    "value": 0.914,
+    "target": [
+     0.85,
+     0.97
+    ],
+    "ok": true
+   },
+   "b_recall": {
+    "value": 0.86,
+    "target": [
+     0.85,
+     1
+    ],
+    "ok": true
+   },
+   "w_seen": {
+    "value": 0.84,
+    "target": [
+     0.3,
+     0.7
+    ],
+    "ok": false
+   },
+   "per_intent": {
+    "value": 2,
+    "low": [
+     "kids_playdate",
+     "anniversary_dinner"
+    ],
+    "ok": false
+   },
+   "checks": {
+    "value": 0,
+    "total": 120,
+    "ok": true
+   }
+  },
+  "unseen_intent": 126,
+  "unclassified": 3,
+  "frequent_splits": [
+   [
+    "none ↔ unclassified",
+    19
+   ],
+   [
+    "anniversary_dinner ↔ none",
+    7
+   ],
+   [
+    "deep_cleaning ↔ none",
+    5
+   ],
+   [
+    "holiday_feast ↔ none",
+    4
+   ],
+   [
+    "home_party ↔ none",
+    3
+   ],
+   [
+    "deep_cleaning ↔ unclassified",
+    3
+   ],
+   [
+    "kid_birthday_party ↔ none",
+    3
+   ],
+   [
+    "kids_playdate ↔ none",
+    3
+   ],
+   [
+    "adult_birthday ↔ none",
+    3
+   ],
+   [
+    "none ↔ school_start",
+    2
+   ]
+  ],
+  "intent_counts": {
+   "deep_cleaning": 23,
+   "winter_dry_cold": 23,
+   "summer_heat": 21,
+   "kid_birthday_party": 21,
+   "camping_trip": 20,
+   "adult_birthday": 19,
+   "trip_away": 19,
+   "rainy_season": 16,
+   "home_party": 16,
+   "home_baking": 15,
+   "picnic_lunchbox": 15,
+   "school_start": 14,
+   "guest_overnight": 14,
+   "family_gathering": 14,
+   "new_cat": 13,
+   "watch_party": 12,
+   "fine_dust": 12,
+   "christmas_party": 12,
+   "kids_vacation": 11,
+   "closet_change": 11,
+   "holiday_feast": 9,
+   "wfh_start": 9,
+   "exam_focus": 8,
+   "meal_prep": 7,
+   "home_workout_start": 7,
+   "kimjang": 7,
+   "new_dog": 6,
+   "kids_playdate": 5,
+   "moving_in": 5,
+   "anniversary_dinner": 2
+  }
+ },
+ "review": null,
+ "verdict": null
+}
