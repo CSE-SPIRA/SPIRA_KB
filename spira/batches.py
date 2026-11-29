@@ -120,8 +120,12 @@ def intents() -> list[dict]:
     return config.load_list("intents")["intents"]
 
 
-def intent_ref(i: dict) -> dict:
-    return {"id": i["id"], "name": i["name"], "definition": i["definition"]}
+def intent_ref(i: dict, for_label: bool = False) -> dict:
+    """작업 파일에 넣을 의도. 라벨 작업에는 구분 단서 목록(definition)을 빼고 상황(scope)만 준다."""
+    ref = {"id": i["id"], "name": i["name"], "scope": i.get("scope")}
+    if not for_label:
+        ref["definition"] = i["definition"]
+    return ref
 
 
 def item_pool() -> dict:

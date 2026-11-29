@@ -8,6 +8,7 @@
   - 의도는 빈도 가중치(흔함 ×3 · 보통 ×2 · 드묾 ×1)로 뽑는다
   - E(경계 의도)는 헷갈리는 쌍(config/lists/confusable_pairs.yaml)에서 고르고, 쌍의 다른 쪽 묶음도 하나 만든다
   - C(의도 둘)는 서로 다른 두 의도, 두 의도의 가구 조건을 모두 만족하는 가구
+- 목적마다 cue 종류와 함께 쓰는 물건 후보를 뽑아 붙인다 (spira/seed.py, config/lists/seed_with.yaml)
 - 목적을 50개씩 묶어 생성 작업으로 대기열에 넣는다. 생성 회사는 조각의 역할 돌리기를 따른다
 - 시드는 배치 이름에서 나온다. 같은 배치를 다시 만들면 같은 계획이 나온다
 """
@@ -17,11 +18,11 @@ from __future__ import annotations
 import json
 
 from spira import batches as B
-from spira import config, household
+from spira import config, household, seed
 from spira.queue import DATA
 from spira.schemas import GenerateJob
 
-PROMPT_VERSION = "generate_bundle@v3"
+PROMPT_VERSION = "generate_bundle@v4"
 
 
 def _counts(n: int, ratios: dict[str, float]) -> dict[str, int]:
@@ -43,6 +44,8 @@ def plan_batch(batch: str) -> tuple[dict, list[dict]]:
     ids = [i["id"] for i in intents]
     w = [weights[i["frequency"]] for i in intents]
     pairs = config.load_list("confusable_pairs")["pairs"]
+    seed_cfg = seed.load()
+    seed_rng = B.rng_for(batch, "seed")   # 따로 둔 시드: 의도 · 가구 뽑기 결과는 seed 설정과 상관없이 같다
 
     def pick_intent(exclude=()):
         while True:
@@ -67,7 +70,8 @@ def plan_batch(batch: str) -> tuple[dict, list[dict]]:
 
     def new_goal(intent_id: str, hh: list[str]) -> str:
         gid = f"{batch}_g{len(goals) + 1:04d}"
-        goals.append({"goal_id": gid, "intent": B.intent_ref(by_id[intent_id]), "household_types": hh})
+        goals.append({"goal_id": gid, "intent": B.intent_ref(by_id[intent_id]), "household_types": hh,
+                      **seed.draw(seed_rng, intent_id, seed_cfg)})
         return gid
 
     counts = _counts(cfg["cases_per_batch"], cfg["order_types"])

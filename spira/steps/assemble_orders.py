@@ -2,12 +2,12 @@
 
 생성 작업이 모두 끝난 배치에서 돈다. 숫자는 config/pipeline.yaml.
 
-묶음의 앞 2개는 구분 단서(cue), 나머지는 cue와 함께 쓰는 물건이다 (generate_bundle@v3).
+묶음의 앞 2개는 구분 단서(cue), 나머지는 cue와 함께 쓰는 물건이다 (generate_bundle@v3부터).
 
 주문 유형:
 - A 평범한 장보기: 아이템 풀의 평소 물건만
 - B 묶음 + 평소 물건 1~3개
-- W 약한 단서: 묶음 물건 2~3개 (cue 1개는 꼭, 나머지는 묶음에서 아무거나) + 평소 물건
+- W 약한 단서: 묶음의 cue 1개 + 함께 쓰는 물건 0~1개 (다른 cue는 넣지 않음) + 평소 물건
 - E 경계 의도: 묶음 + 헷갈리는 다른 의도 묶음의 cue 1~2개 (+ 평소 물건 0~2개)
 - C 의도 둘: 묶음 두 개, 주문이 길면 함께 쓰는 물건부터 줄이고 cue는 남긴다 (+ 평소 물건 0~1개)
 - D 무작위: 특정 용도 물건을 무작위로 2~5개 (+ 평소 물건 0~2개). 말이 안 되는 조합 포함
@@ -36,8 +36,8 @@ from spira import checks, config, household
 from spira.queue import DATA
 from spira.schemas import LabelJob
 
-PROMPT_VERSION = "label@v2"
-N_CUES = 2   # 묶음 앞쪽의 cue 개수 (generate_bundle@v3)
+PROMPT_VERSION = "label@v3"
+N_CUES = 2   # 묶음 앞쪽의 cue 개수 (generate_bundle@v3부터)
 
 
 def cues(bundle: list[str]) -> list[str]:
@@ -141,10 +141,11 @@ def assemble(batch: str) -> list:
             items = everyday_items(target_size(), set())
         elif t == "B":
             items = g[0] + everyday_items(rng.randint(*cfg["everyday_added"]["B"]), set(g[0]))
-        elif t == "W":   # cue 1개는 꼭, 나머지는 묶음에서 아무거나
-            k = min(len(g[0]), rng.randint(*cfg["weak_bundle_items"]))
+        elif t == "W":   # cue 1개만, 나머지는 함께 쓰는 물건에서 (다른 cue는 넣지 않는다)
             first = rng.choice(cues(g[0]))
-            core = [first] + rng.sample([x for x in g[0] if x != first], k - 1)
+            side = [x for x in g[0][N_CUES:] if x != first]
+            k = min(len(side) + 1, rng.randint(*cfg["weak_bundle_items"]))
+            core = [first] + rng.sample(side, k - 1)
             items = core + everyday_items(max(target_size() - k, 1), set(core))
         elif t == "E":   # 다른 의도의 cue만 빌린다 (함께 쓰는 물건은 경계 신호가 아님)
             borrow = [x for x in cues(g[1]) if x not in g[0]]
@@ -214,7 +215,7 @@ def make_label_jobs(batch: str, cases: list[dict], only: list[str] | None = None
     cfg = B.pipeline()
     rng = B.rng_for(batch, "label_jobs" if only is None else f"rerun:{','.join(only)}")
     plan = B.read(batch, "plan.json")
-    intents = [B.intent_ref(i) for i in B.intents()]
+    intents = [B.intent_ref(i, for_label=True) for i in B.intents()]
     check_pool = checks.load()
     chunks = original_chunks(batch, cases)
     rng.shuffle(cases[:])   # 예전과 같은 난수 흐름을 유지한다 (확인용 사례 뽑기가 달라지지 않게)

@@ -7,7 +7,7 @@
   - review.people(U · Y · S · J)에게 나눠서 review/todo/<배치>_<이름>.csv
 2단계 (검수 파일이 review/done/에 다 모이면): 틀림 비율을 더해 최종 판정 → passed / failed
 
-지표와 기준은 config/pipeline.yaml의 gate. 보고서는 배치 폴더의 report.json · report.md.
+지표와 기준은 config/pipeline.yaml의 gate. 묶음 다양성은 보고만 한다 (판정에 쓰지 않음). 보고서는 배치 폴더의 report.json · report.md.
 """
 
 from __future__ import annotations
@@ -100,6 +100,58 @@ def metrics(batch: str) -> dict:
         "unclassified": sum(1 for c in cs if "unclassified" in c["final"]),
         "frequent_splits": pairs.most_common(10),
         "intent_counts": dict(counts.most_common()),
+        "diversity": diversity(batch),
+    }
+
+
+def _norm(x: str) -> str:
+    return x.replace(" ", "")
+
+
+def diversity(batch: str) -> dict:
+    """묶음 다양성과 목표 뽑기(seed) 반영 정도. 보고만 한다 (판정에 쓰지 않음).
+
+    - 같은 cue 물건이 나온 묶음들에서 가장 흔한 함께 쓰는 물건의 비율 (cue가 diversity_min_cue번 이상 나온 것만)
+    - with 후보를 받은 목표 중 후보를 1개 이상 쓴 비율, cue 하나에 1개를 넘게 쓴 묶음 수
+    - cue 종류를 받은 목표 중 cue 이름에 종류 이름이 들어간 비율 (이름으로 어림한 값)
+    """
+    from spira.steps.assemble_orders import N_CUES, _bundles
+    cfg = B.pipeline()["gate"]
+    bundles = _bundles(batch)
+    goals = {g["goal_id"]: g for g in B.read(batch, "goals.json", [])}
+
+    by_cue: dict[str, Counter] = {}
+    seen: Counter = Counter()
+    for items in bundles.values():
+        for cue in items[:N_CUES]:
+            seen[cue] += 1
+            by_cue.setdefault(cue, Counter()).update(x for x in items[N_CUES:])
+    tops = []
+    for cue, n in seen.items():
+        if n >= cfg["diversity_min_cue"] and by_cue[cue]:
+            w, k = by_cue[cue].most_common(1)[0]
+            tops.append({"cue": cue, "with": w, "share": k / n, "bundles": n})
+    tops.sort(key=lambda t: -t["share"])
+    over = [t for t in tops if t["share"] > cfg["diversity_top_with_max"]]
+
+    hinted = used = too_many = kinds_n = kinds_hit = 0
+    for gid, items in bundles.items():
+        g = goals.get(gid, {})
+        names = {_norm(x) for x in items}
+        if g.get("with_hints"):
+            hinted += 1
+            per_kind = [sum(_norm(h) in names for h in hs) for hs in g["with_hints"].values()]
+            used += sum(per_kind) > 0
+            too_many += any(n > 1 for n in per_kind)
+        for kind in g.get("cue_kinds") or []:
+            kinds_n += 1
+            parts = [p for p in _norm(kind).split("·") if len(p) >= 2]
+            kinds_hit += any(p in _norm(c) or _norm(c) in p for p in parts for c in items[:N_CUES])
+    return {
+        "top_with": {"checked": len(tops), "over": len(over), "max": cfg["diversity_top_with_max"],
+                     "worst": tops[:5]},
+        "hints_used": _rate(used, hinted), "hinted_goals": hinted, "hints_over_one": too_many,
+        "kind_followed": _rate(kinds_hit, kinds_n), "kind_slots": kinds_n,
     }
 
 
@@ -274,6 +326,18 @@ def _write_md(batch: str):
     lines += ["", f"- 주문에 안 보이는 의도: {m['unseen_intent']}건 · unclassified: {m['unclassified']}건"]
     if m["items"]["per_intent"]["low"]:
         lines.append(f"- 모자란 의도: {', '.join(m['items']['per_intent']['low'])}")
+    dv = m.get("diversity")
+    if dv:
+        tw = dv["top_with"]
+        lines += ["", "묶음 다양성 (보고만 · 판정에 쓰지 않음)", "",
+                  f"- 같은 cue에 가장 흔한 함께 쓰는 물건이 {_fmt(tw['max'])}를 넘는 cue: "
+                  f"{tw['over']}개 / 센 cue {tw['checked']}개"]
+        lines += [f"  - {t['cue']} → {t['with']} {_fmt(t['share'])} (묶음 {t['bundles']}개)" for t in tw["worst"]]
+        if dv["hinted_goals"]:
+            lines.append(f"- with 후보를 받은 목표 {dv['hinted_goals']}개 중 후보를 쓴 비율: {_fmt(dv['hints_used'])}"
+                         f" · cue 하나에 후보를 2개 이상 쓴 묶음: {dv['hints_over_one']}개")
+        if dv["kind_slots"]:
+            lines.append(f"- cue 종류를 따른 비율 (이름으로 어림): {_fmt(dv['kind_followed'])} ({dv['kind_slots']}칸)")
     if m["frequent_splits"]:
         lines += ["", "자주 갈리는 의도 쌍", ""] + [f"- {p}: {n}건" for p, n in m["frequent_splits"]]
     p = B.bdir(batch) / "report.md"
