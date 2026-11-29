@@ -1,0 +1,25 @@
+{
+ "job_id": "A4-3_label_2_020",
+ "scope": "A",
+ "batch": "A4-3",
+ "role": "label_2",
+ "company": "codex",
+ "person": "S",
+ "prompt_version": "label@v3",
+ "model_config": null,
+ "models_seen": [],
+ "usage": {},
+ "total_tokens": null,
+ "quota": null,
+ "attempts": 2,
+ "ok": false,
+ "errors": [
+  "[1회] 에이전트 실행 실패: Reading additional input from stdin...\n2026-11-29T20:01:02.845168Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer resource_metadata=\\\"https://mcp.context7.com/.well-known/oauth-protected-resource/mcp\\\"\" })\n2026-11-29T20:01:04.441986Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer resource_metadata=\\\"https://mcp.context7.com/.well-known/oauth-protected-resource/mcp\\\"\" })\n2026-11-29T20:01:04.714028Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer error=\\\"invalid_request\\\", error_description=\\\"No access token was provided in this request\\\", resource_metadata=\\\"https://api.githubcopilot.com/.well-known/oauth-protected-resource/mcp/\\\"\" })\n",
+  "[2회] 에이전트 실행 실패: Reading additional input from stdin...\n2026-11-29T20:01:08.548738Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer error=\\\"invalid_request\\\", error_description=\\\"No access token was provided in this request\\\", resource_metadata=\\\"https://api.githubcopilot.com/.well-known/oauth-protected-resource/mcp/\\\"\" })\n2026-11-29T20:01:10.541035Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer resource_metadata=\\\"https://mcp.context7.com/.well-known/oauth-protected-resource/mcp\\\"\" })\n"
+ ],
+ "started_at": "2026-11-30T05:01:00+09:00",
+ "finished_at": "2026-11-30T05:01:12+09:00",
+ "seconds": 11,
+ "local_date": "2026-11-30",
+ "fake": false
+}
