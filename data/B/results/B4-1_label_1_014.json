@@ -1,0 +1,865 @@
+{
+ "job_id": "B4-1_label_1_014",
+ "labels": [
+  {
+   "case_ref": "f5f785f0",
+   "intents": [],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "kid_birthday_party",
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "5b7c1ba8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "912364b0",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "생일 풍선과 파티 가발로 꾸미고 홈파티 플래터를 준비해 어른의 생일을 축하한다.",
+     "bundle_items": [
+      "생일 풍선",
+      "파티 가발",
+      "홈파티 플래터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "kid_birthday_party"
+   ]
+  },
+  {
+   "case_ref": "8a2eb810",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "미니 가습기와 필터, 전기요와 극세사 무릎담요로 실내 건조와 추위에 대비한다.",
+     "bundle_items": [
+      "가습기 면 필터",
+      "미니 가습기",
+      "싱글 전기요",
+      "극세사 무릎담요"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "af9ad658",
+   "intents": [
+    {
+     "intent_id": "kids_playdate",
+     "intent_text": "초등 자녀의 친구들이 놀 때 클레이 놀이를 하고 주스와 과자를 나눠 먹도록 준비한다.",
+     "bundle_items": [
+      "일회용 컵",
+      "어린이 주스",
+      "클레이 몰드",
+      "컬러 클레이",
+      "과자 묶음팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "아이 친구들",
+    "activity": "클레이 놀이",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1e2549b8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "스테이크 식사",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d13edbed",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "습도계와 우산, 신발 방수 스프레이로 비와 습기에 대비한다.",
+     "bundle_items": [
+      "디지털 습도계",
+      "신발 방수 스프레이",
+      "장우산"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "acbb15bf",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c0bd4a1e",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "중학생 자녀가 있는 집에서 케이크 시트와 생크림, 딸기로 케이크를 만들고 생일 초와 풍선으로 생일을 축하한다.",
+     "bundle_items": [
+      "생일 초",
+      "휘핑크림",
+      "생일 풍선 세트",
+      "딸기",
+      "케이크 시트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "f4b97672",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "일주일 뒤 일요일 시험을 앞두고 고등학생 자녀가 수험서와 독서대로 공부하고 간편식과 간식을 먹을 수 있도록 준비한다.",
+     "bundle_items": [
+      "독서대",
+      "수험서",
+      "컵밥",
+      "에너지바",
+      "포스트잇"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "시험공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "766de97c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8c59d75c",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "1인용 텐트와 설치 도구, 이소가스와 백패킹 버너로 캠핑을 준비한다.",
+     "bundle_items": [
+      "단조팩",
+      "캠핑 망치",
+      "이소가스",
+      "백패킹 버너",
+      "1인용 텐트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "20619e33",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1203c350",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "44091448",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "요가매트와 덤벨, 폼롤러를 갖춰 집에서 운동을 시작한다.",
+     "bundle_items": [
+      "요가매트",
+      "덤벨",
+      "폼롤러"
+     ]
+    },
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "제습제와 제습기 필터, 곰팡이 제거제로 습기에 대비한다.",
+     "bundle_items": [
+      "제습제",
+      "곰팡이 제거제",
+      "제습기 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집에서 운동",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fbce2f68",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "마들렌 틀과 제빵 도구, 레시피북을 마련해 집에서 과자를 굽는다.",
+     "bundle_items": [
+      "마들렌 틀",
+      "실리콘 브러시",
+      "제과제빵 레시피북",
+      "계량스푼"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "홈베이킹",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday",
+    "kid_birthday_party"
+   ]
+  },
+  {
+   "case_ref": "74105d53",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c41ba0f1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1414c890",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "80701c88",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bc88f9cc",
+   "intents": [
+    {
+     "intent_id": "kids_vacation",
+     "intent_text": "9일 뒤 금요일 방학을 앞두고 영유아 자녀가 할 학습지와 클레이 놀이, 간식을 준비한다.",
+     "bundle_items": [
+      "곡물 과자",
+      "어린이 학습지",
+      "클레이 키트",
+      "과일 주스",
+      "놀이 매트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "방학",
+    "guests": null,
+    "activity": "학습과 클레이 놀이",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6b88606e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "51700fe8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "281a4c16",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ac5e0320",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "응원 막대풍선을 불고 맥주와 피자, 팝콘을 준비해 함께 경기를 보며 응원한다.",
+     "bundle_items": [
+      "풍선 손펌프",
+      "응원 막대풍선",
+      "캔맥주",
+      "냉동 피자",
+      "팝콘"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "경기 응원",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2818f692",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "85c12121",
+   "intents": [
+    {
+     "intent_id": "anniversary_dinner",
+     "intent_text": "5일 뒤 일요일 기념일에 부부가 꽃을 놓고 로즈마리와 버터를 곁들인 스테이크로 집에서 특별한 식사를 준비한다.",
+     "bundle_items": [
+      "로즈마리",
+      "올리브유",
+      "화병",
+      "꽃다발",
+      "무염 버터",
+      "등심스테이크"
+     ]
+    },
+    {
+     "intent_id": "home_baking",
+     "intent_text": "머핀 틀과 밀대, 쿠키 커터와 박력분, 버터로 집에서 굽는 음식을 준비한다.",
+     "bundle_items": [
+      "머핀 틀",
+      "반죽 밀대",
+      "쿠키 커터",
+      "무염 버터",
+      "박력분"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "기념일",
+    "guests": null,
+    "activity": "특별한 식사와 홈베이킹",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8e4443cf",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "도착 2일 뒤 토요일 생일에 부부·커플이 케이크와 생일 초, 꽃다발과 와인으로 어른의 생일을 축하한다.",
+     "bundle_items": [
+      "케이크",
+      "생일 초",
+      "꽃다발",
+      "와인"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "kid_birthday_party"
+   ]
+  },
+  {
+   "case_ref": "25c5038a",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "도착 2일 뒤 금요일 대청소를 위해 욕실 세정제와 틈새 브러시, 스팀 청소기를 준비한다.",
+     "bundle_items": [
+      "욕실 세정제",
+      "고무장갑",
+      "타일 틈새 브러시",
+      "스팀 청소기 패드",
+      "스팀 청소기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "집 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "02cfab30",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "식빵 틀과 이스트, 베이킹 도구를 갖춰 집에서 빵을 굽는다.",
+     "bundle_items": [
+      "실리콘 베이킹매트",
+      "실리콘 주걱",
+      "식빵 틀",
+      "드라이이스트",
+      "반죽 밀대"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "빵 굽기",
+    "theme": null
+   },
+   "alternatives": [
+    "kid_birthday_party",
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "ffe8dcc1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ba570b54",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3969e040",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "마들렌 틀과 버터, 짤주머니와 깍지 등으로 집에서 과자를 굽고 꾸민다.",
+     "bundle_items": [
+      "버터",
+      "마들렌 틀",
+      "일회용 짤주머니",
+      "실리콘 주걱",
+      "별 깍지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈베이킹",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "62075771",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "69bbdeef",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8948c95d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "83e44e5e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4b650be2",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "백일 상차림을 마련해 백일을 축하한다.",
+     "bundle_items": [
+      "백일 상차림"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "백일",
+    "guests": null,
+    "activity": "백일 상차림",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f5275b7f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c125c096",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 5일 뒤 일요일 생일에 초등 자녀가 있는 집에서 케이크 시트와 생크림, 고깔모자와 가랜드로 생일 파티를 준비한다.",
+     "bundle_items": [
+      "케이크 시트",
+      "고깔모자",
+      "생일 파티 가랜드",
+      "생크림"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 파티",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "09dcf22e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f2ac4e01",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "공기청정기 필터와 창문 미세먼지 필터, 필터 청소솔을 마련해 실내 미세먼지에 대비한다.",
+     "bundle_items": [
+      "공기청정기 필터",
+      "창문 미세먼지 필터",
+      "필터 청소솔"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "95e4950f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "kimjang"
+   ]
+  },
+  {
+   "case_ref": "2823e4aa",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "이동식 냉풍기와 반려견용 쿨매트, 아이스팩으로 사람과 반려견의 더위에 대비한다.",
+     "bundle_items": [
+      "애견 쿨매트",
+      "이동식 냉풍기",
+      "쿨매트 커버",
+      "아이스팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "43941246",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9a26378c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7bbf9e0c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "151a8acb",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "보드게임",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e21a887c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0939aa82",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9e0b96df",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c7b09452",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "산적용 고기와 부침가루, 나무꼬치로 음식을 만들고 제사용 향과 향로를 마련해 제사를 준비한다.",
+     "bundle_items": [
+      "산적용고기",
+      "부침가루",
+      "나무꼬치",
+      "제사용 향",
+      "향로"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "제사",
+    "guests": null,
+    "activity": "제사 음식과 향 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "holiday_feast"
+   ]
+  },
+  {
+   "case_ref": "d5eead47",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
