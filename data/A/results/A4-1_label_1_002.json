@@ -1,0 +1,852 @@
+{
+ "job_id": "A4-1_label_1_002",
+ "labels": [
+  {
+   "case_ref": "aafc3684",
+   "intents": [
+    {
+     "intent_id": "kids_vacation",
+     "intent_text": "도착 6일 뒤 목요일 방학을 앞두고 고등학생 자녀가 집에서 공부하고 만들기 활동을 할 수 있도록 방학 학습지, 오답노트, 형광펜, 만들기 키트와 목공풀, 간식으로 먹을 젤리를 준비한다.",
+     "bundle_items": [
+      "만들기 키트",
+      "목공풀",
+      "방학 학습지",
+      "오답노트",
+      "젤리",
+      "형광펜"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "방학",
+    "guests": null,
+    "activity": "방학 학습과 만들기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "039c9b4f",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "생일 현수막을 걸고 블록 장난감을 마련하며, 머핀 틀과 유산지 컵 등 베이킹 도구로 머핀을 구워 집에서 아이의 생일을 축하한다.",
+     "bundle_items": [
+      "머핀 틀",
+      "실리콘 베이킹 매트",
+      "생일 현수막",
+      "머핀 유산지 컵",
+      "밀대",
+      "요리용 솔",
+      "블록 장난감"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "머핀 굽기와 생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "0a368ebd",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "강력분과 발효 버터를 스테인리스 거품기와 베이킹 핸드믹서로 섞어 집에서 빵을 굽고 식힘망에 올려 식힌다.",
+     "bundle_items": [
+      "스테인리스 거품기",
+      "강력분",
+      "발효 버터",
+      "베이킹 핸드믹서",
+      "식힘망"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "빵 굽기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "51bc0203",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "택배가 도착하는 토요일 반려동물 입양 일정에 맞춰 혼자 사는 집에 강아지를 처음 맞을 수 있도록 사료, 배변패드, 켄넬, 장난감을 마련한다.",
+     "bundle_items": [
+      "강아지 사료",
+      "배변패드",
+      "켄넬",
+      "강아지 장난감"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "강아지 맞이",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1473cac0",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "미세먼지 측정기와 충전선으로 실내 미세먼지 농도를 확인하고, 외출에 쓸 KF94 마스크를 마스크 걸이에 걸어 둔다.",
+     "bundle_items": [
+      "미세먼지 측정기",
+      "마스크 걸이",
+      "측정기 충전선",
+      "KF94 방역 마스크"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 측정과 외출용 마스크 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "245ed191",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "김장 매트와 비닐을 준비하고 절임배추에 김장용 고춧가루와 멸치액젓으로 양념을 해 겨울에 먹을 배추김치를 한꺼번에 담근다.",
+     "bundle_items": [
+      "절임배추",
+      "김장 매트",
+      "김장 비닐",
+      "김장용 고춧가루",
+      "멸치액젓"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "배추김치 담그기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1fe6227c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "de691e8d",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "창문에 방진 필터를 벨크로 테이프로 붙여 실내로 들어오는 먼지를 줄이고, 외출할 때 쓸 KF94 마스크를 대용량으로 마련해 보관함에 둔다.",
+     "bundle_items": [
+      "필터 부착용 벨크로 테이프",
+      "마스크 보관함",
+      "창문형 방진 필터",
+      "KF94 대용량 마스크"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "창문 방진 필터 설치와 외출용 마스크 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c2b627d7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "703a46de",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "문풍지로 문틈의 찬바람을 막고 가습기 살균필터를 마련해 실내 추위와 건조에 대비한다.",
+     "bundle_items": [
+      "가습기 살균필터",
+      "문풍지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "문틈 단열과 실내 가습 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5c553656",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "db4259de",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "초등학생과 고등학생 자녀가 있는 집에서 원형 케이크 시트에 생크림과 딸기를 올리고 초코 펜으로 꾸민 생일 케이크를 마련해, 생일 고깔모자를 쓰고 아이의 생일을 축하한다.",
+     "bundle_items": [
+      "원형 케이크 시트",
+      "동물성 생크림",
+      "생일 고깔모자",
+      "생딸기",
+      "초코 펜"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 케이크 꾸미기와 생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f635bfbe",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4d40e34e",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "넥워머와 패딩을 마련해 외출할 때 목과 몸을 따뜻하게 하고 추위에 대비한다.",
+     "bundle_items": [
+      "넥워머",
+      "패딩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "외출용 방한복 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fc19ad5a",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "온풍기를 마련해 추울 때 실내를 따뜻하게 한다.",
+     "bundle_items": [
+      "온풍기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "실내 난방 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "237e3d78",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "제습제와 제습기 필터로 실내 습기를 줄이고 곰팡이 제거제로 생긴 곰팡이를 없앤다.",
+     "bundle_items": [
+      "제습제",
+      "곰팡이 제거제",
+      "제습기 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "실내 제습과 곰팡이 제거",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6b085306",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d87b8d6e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "69d20302",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "80d1d780",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1537521f",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "석영관 전기난로로 실내를 데우고 초음파 가습기로 습도를 높여 혼자 사는 집의 추위와 건조에 대비한다.",
+     "bundle_items": [
+      "석영관 전기난로",
+      "초음파 가습기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "실내 난방과 가습",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "802206a8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "eb99f0d3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fdf91bf2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0d658ff4",
+   "intents": [
+    {
+     "intent_id": "kids_playdate",
+     "intent_text": "초등학생 자녀의 친구들이 집에 놀러 왔을 때 함께 보드게임을 하고, 모둠 과자와 캐러멜, 종이컵에 담은 오렌지 주스를 나눠 먹을 수 있도록 물티슈와 함께 준비한다.",
+     "bundle_items": [
+      "모둠 과자",
+      "오렌지 주스",
+      "종이컵",
+      "캐러멜",
+      "보드게임",
+      "물티슈"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "아이 친구들",
+    "activity": "보드게임과 간식 나누기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "86040e9a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9fe193fd",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "계절 옷을 정리하면서 패딩을 의류 압축팩에 넣어 부피를 줄여 보관한다.",
+     "bundle_items": [
+      "의류 압축팩",
+      "패딩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "패딩 압축 보관",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "eb5e5c84",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "18e459b6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2a789e24",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "도착 7일 뒤 일요일 가족 모임에 낼 잡채를 당면, 참기름, 파프리카, 표고버섯으로 만들고 가족에게 줄 견과류 선물세트를 마련한다.",
+     "bundle_items": [
+      "당면",
+      "참기름",
+      "파프리카",
+      "견과류 선물세트",
+      "표고버섯"
+     ]
+    },
+    {
+     "intent_id": "home_baking",
+     "intent_text": "집에서 강력분과 인스턴트 드라이이스트로 빵 반죽을 만들고 스크래퍼와 실리콘 베이킹 매트로 반죽을 나누고 성형해 빵을 굽는다.",
+     "bundle_items": [
+      "실리콘 베이킹 매트",
+      "인스턴트 드라이이스트",
+      "스크래퍼",
+      "강력분"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "가족 모임",
+    "guests": "가족",
+    "activity": "잡채와 가족 선물 준비, 빵 굽기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "724c58fd",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c87b14b0",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "헤파 필터로 실내 공기 중 먼지를 줄이고 먼지포로 내려앉은 먼지를 닦으며 외출할 때 쓸 KF94 마스크를 마련한다.",
+     "bundle_items": [
+      "먼지포",
+      "헤파 필터",
+      "KF94 마스크"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "실내 먼지 관리와 외출용 마스크 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "154b1681",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1f5f3181",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "572e66d2",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "시험이나 선발을 앞둔 사람에게 합격을 기원하는 엿을 준비한다.",
+     "bundle_items": [
+      "합격엿"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "합격 기원",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9ef9e551",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "4ef2a729",
+   "intents": [],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "초를 올릴 생일 케이크 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "13fa8244",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "522dd0d3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8e510cb0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bbfc92f7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "48f06e7d",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "도착 10일 뒤 목요일 나들이에 방수 돗자리와 접이식 종이의자를 챙겨 앉을 자리를 마련하고, 피크닉 바구니에 컵라면과 볶음김치, 물티슈를 담고 돗자리는 파우치에 넣어 가져간다.",
+     "bundle_items": [
+      "방수 피크닉 돗자리",
+      "피크닉 바구니",
+      "컵라면",
+      "돗자리 파우치",
+      "볶음김치",
+      "접이식 종이의자",
+      "물티슈"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "나들이·소풍",
+    "guests": null,
+    "activity": "야외에서 먹을 음식과 앉을 자리 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "259b6429",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "747dc2a2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6f1dd02d",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "가족에게 대접할 소갈비찜을 손질한 갈비와 당근, 갈비찜 양념으로 만들고, 사과·배 선물세트를 선물용 보자기로 싸서 준비한다.",
+     "bundle_items": [
+      "선물용 보자기",
+      "사과 배 선물세트",
+      "당근",
+      "손질 소갈비찜감",
+      "시판 갈비찜 양념"
+     ]
+    },
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "당일 나들이에 가져갈 샌드위치 도시락을 용기에 담고, 소형 쿨러백과 아이스팩으로 차갑게 유지하며 미니 포크와 물티슈를 챙긴다.",
+     "bundle_items": [
+      "물티슈",
+      "소형 쿨러백",
+      "도시락 샌드위치 용기",
+      "미니 포크",
+      "아이스팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "가족",
+    "activity": "갈비찜과 과일 선물 준비, 나들이 도시락 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7bc7cc43",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "졸업을 앞두고 행사에서 입을 졸업 가운을 마련한다.",
+     "bundle_items": [
+      "졸업 가운"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "졸업",
+    "guests": null,
+    "activity": "졸업 행사에 입을 가운 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "12cb02b2",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "도착 4일 뒤 월요일 어버이날에 가족 식사를 위해 소갈비와 갈비찜 양념으로 갈비찜을 만들고, 감바스 밀키트와 과일 바구니, 음료를 담을 플라스틱 와인잔을 준비한다.",
+     "bundle_items": [
+      "갈비찜 양념",
+      "소갈비",
+      "플라스틱 와인잔",
+      "과일 바구니",
+      "감바스 밀키트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "어버이날",
+    "guests": null,
+    "activity": "가족 식사와 과일 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c9f57cff",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9531fafd",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d57334d6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "968e889f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "186bbe93",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9c158c8b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
