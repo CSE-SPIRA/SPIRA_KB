@@ -1,0 +1,25 @@
+{
+ "job_id": "A4-3_label_2_016",
+ "scope": "A",
+ "batch": "A4-3",
+ "role": "label_2",
+ "company": "codex",
+ "person": "S",
+ "prompt_version": "label@v3",
+ "model_config": null,
+ "models_seen": [],
+ "usage": {},
+ "total_tokens": null,
+ "quota": null,
+ "attempts": 2,
+ "ok": false,
+ "errors": [
+  "[1회] 에이전트 실행 실패: Reading additional input from stdin...\n2026-11-29T19:40:57.021935Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer resource_metadata=\\\"https://mcp.context7.com/.well-known/oauth-protected-resource/mcp\\\"\" })\n2026-11-29T19:40:57.093911Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer error=\\\"invalid_request\\\", error_description=\\\"No access token was provided in this request\\\", resource_metadata=\\\"https://api.githubcopilot.com/.well-known/oauth-protected-resource/mcp/\\\"\" })\n",
+  "[2회] 에이전트 실행 실패: Reading additional input from stdin...\n2026-11-29T19:41:00.421596Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer resource_metadata=\\\"https://mcp.context7.com/.well-known/oauth-protected-resource/mcp\\\"\" })\n2026-11-29T19:41:00.597431Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer error=\\\"invalid_request\\\", error_description=\\\"No access token was provided in this request\\\", resource_metadata=\\\"https://api.githubcopilot.com/.well-known/oauth-protected-resource/mcp/\\\"\" })\n"
+ ],
+ "started_at": "2026-11-30T04:40:55+09:00",
+ "finished_at": "2026-11-30T04:41:01+09:00",
+ "seconds": 6,
+ "local_date": "2026-11-30",
+ "fake": false
+}
