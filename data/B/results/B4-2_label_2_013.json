@@ -1,0 +1,893 @@
+{
+ "job_id": "B4-2_label_2_013",
+ "labels": [
+  {
+   "case_ref": "fb6971b0",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "금요일에 스팀 청소기와 스팀 패드, 창문 스퀴지, 유리 세정제 등 청소 도구를 받아 집 안 대청소를 한다.",
+     "bundle_items": [
+      "유리 세정제",
+      "창문 스퀴지",
+      "스팀 청소기",
+      "스팀 패드",
+      "걸레"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "대청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8e187ca2",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "도착 당일 화요일 어린이날을 맞아 야외 나들이를 가기 위해 돗자리와 도시락, 소형 아이스박스를 준비한다.",
+     "bundle_items": [
+      "소형 아이스박스",
+      "돗자리 가방",
+      "도시락",
+      "돗자리",
+      "아이스팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "어린이날",
+    "guests": null,
+    "activity": "나들이",
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "5b57750f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "holiday_feast"
+   ]
+  },
+  {
+   "case_ref": "aa22631b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "22ec3001",
+   "intents": [
+    {
+     "intent_id": "new_cat",
+     "intent_text": "1인 가구에서 고양이를 처음 맞이하기 위해 고양이 스크래처, 벤토나이트 모래, 모래 삽, 캣닢을 준비한다.",
+     "bundle_items": [
+      "캣닢",
+      "모래 삽",
+      "고양이 스크래처",
+      "벤토나이트 모래"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ba684a98",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "여름철 더위에 대비하여 선풍기와 선풍기 커버, 쿨매트를 준비한다.",
+     "bundle_items": [
+      "선풍기",
+      "선풍기 커버",
+      "쿨매트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "927144de",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b53998d8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ac83b076",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e014e287",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6905f6c6",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "도착 3일 뒤 토요일 추석 차례상 준비를 위해 제기와 산적 꼬치, 동태포, 부침가루, 식혜를 마련한다.",
+     "bundle_items": [
+      "부침가루",
+      "동태포",
+      "산적 꼬치",
+      "제기",
+      "식혜"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "추석",
+    "guests": null,
+    "activity": "차례상 준비",
+    "theme": "명절"
+   },
+   "alternatives": [
+    "family_gathering"
+   ]
+  },
+  {
+   "case_ref": "13da6b9c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7031939e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "moving_in"
+   ]
+  },
+  {
+   "case_ref": "daed8ce9",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "도착 당일 토요일 경기 관람 일정에 맞춰 집에서 경기를 응원하며 먹을 치킨, 맥주, 나초, 감자칩과 응원봉을 준비한다.",
+     "bundle_items": [
+      "맥주",
+      "치킨",
+      "응원봉",
+      "감자칩",
+      "나초"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "경기 관람",
+    "theme": "응원"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "386be9a7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "moving_in",
+    "trip_away"
+   ]
+  },
+  {
+   "case_ref": "80a5b3e1",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "도착 당일 일요일 경기 관람 일정에 맞춰 경기를 보며 마실 맥주, 맥주잔, 안주, 먹태와 응원봉, 건전지를 준비한다.",
+     "bundle_items": [
+      "맥주잔",
+      "건전지",
+      "안주",
+      "맥주",
+      "응원봉",
+      "먹태"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "경기 관람",
+    "theme": "응원"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "803f0996",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "650d5126",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "christmas_party",
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "4c0cb009",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0342949e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "family_gathering"
+   ]
+  },
+  {
+   "case_ref": "d366bd12",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "제주 여행을 떠나기 위해 캐리어와 캐리어 네임택, 백팩, 제주 여행 안내서를 준비한다.",
+     "bundle_items": [
+      "백팩",
+      "캐리어",
+      "제주 여행 안내서",
+      "캐리어 네임택"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "제주 여행",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ce72cdec",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6c22ccb2",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "도착 11일 뒤 목요일 여행 일정에 맞춰 여행용 어댑터와 목베개, 목베개 커버, 충전기를 준비한다.",
+     "bundle_items": [
+      "여행용 어댑터",
+      "목베개",
+      "목베개 커버",
+      "충전기"
+     ]
+    },
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "야외 캠핑을 준비하기 위해 침낭과 캠핑 랜턴을 마련한다.",
+     "bundle_items": [
+      "침낭",
+      "캠핑 랜턴"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 및 캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bb081267",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "90f1f545",
+   "intents": [
+    {
+     "intent_id": "wfh_start",
+     "intent_text": "재택근무 업무 환경 조성을 위해 컴퓨터 책상과 책상 스탠드, 마우스 패드, 멀티탭을 준비한다.",
+     "bundle_items": [
+      "책상 스탠드",
+      "멀티탭",
+      "컴퓨터 책상",
+      "마우스 패드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "재택근무 환경 조성",
+    "theme": null
+   },
+   "alternatives": [
+    "exam_focus"
+   ]
+  },
+  {
+   "case_ref": "7504d61d",
+   "intents": [
+    {
+     "intent_id": "kids_vacation",
+     "intent_text": "자녀의 방학을 맞아 집에서 공부하고 시간을 보낼 수 있도록 방학 문제집과 조립 키트, 샤프를 준비한다.",
+     "bundle_items": [
+      "샤프",
+      "조립 키트",
+      "방학 문제집"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "방학 학습 및 놀이",
+    "theme": null
+   },
+   "alternatives": [
+    "school_start",
+    "exam_focus"
+   ]
+  },
+  {
+   "case_ref": "9e831b8c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d84b4688",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "kid_birthday_party",
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "6eb9711a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "deep_cleaning",
+    "moving_in"
+   ]
+  },
+  {
+   "case_ref": "d6164956",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "야외 나들이나 소풍을 준비하기 위해 피크닉 바구니와 도시락통, 아이스박스, 아이스팩을 마련한다.",
+     "bundle_items": [
+      "아이스박스",
+      "아이스팩",
+      "도시락통",
+      "피크닉 바구니"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "나들이",
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "c50dc8b0",
+   "intents": [
+    {
+     "intent_id": "moving_in",
+     "intent_text": "새 집 입주 및 이사를 준비하기 위해 이사 박스와 포장 테이프, 틈막이 테이프, 욕실 세정제, 샤워 호스, 샤워기 헤드를 준비한다.",
+     "bundle_items": [
+      "틈막이 테이프",
+      "욕실 세정제",
+      "이사 박스",
+      "포장 테이프",
+      "샤워 호스",
+      "샤워기 헤드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "이사",
+    "guests": null,
+    "activity": "이사 및 입주 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "deep_cleaning"
+   ]
+  },
+  {
+   "case_ref": "7b97eadd",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ff0408b8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "deep_cleaning"
+   ]
+  },
+  {
+   "case_ref": "90603a55",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "deep_cleaning"
+   ]
+  },
+  {
+   "case_ref": "43af2267",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0da7bd18",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "손님 방문 일정에 맞춰 손님이 하룻밤 자고 갈 수 있도록 에어매트리스와 발 펌프, 매트리스 시트, 담요 및 담요 커버를 준비한다.",
+     "bundle_items": [
+      "담요 커버",
+      "담요",
+      "매트리스 시트",
+      "에어매트리스",
+      "발 펌프"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 맞이 및 잠자리 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "b9e1103c",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "도착 다음 날인 토요일 김장 일정에 맞춰 김장 김치를 담그기 위해 절임배추와 고춧가루, 마늘, 김장 매트, 대용량 통을 준비한다.",
+     "bundle_items": [
+      "절임배추",
+      "고춧가루",
+      "김장 매트",
+      "대용량 통",
+      "마늘"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김장 담그기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ddb14ead",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "picnic_lunchbox",
+    "camping_trip",
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "fb388bce",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e9c6cba6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "648d3d18",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "79ae8aba",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "도착 다음 날인 토요일 손님 방문 일정에 맞춰 손님이 자고 갈 수 있도록 일회용 칫솔과 손님용 슬리퍼, 에어매트리스, 침대 시트를 준비한다.",
+     "bundle_items": [
+      "일회용 칫솔",
+      "손님용 슬리퍼",
+      "에어매트리스",
+      "에어펌프",
+      "침대 시트"
+     ]
+    },
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "9일 뒤 일요일 캠핑 일정을 위해 돔 텐트와 침낭, 에어매트리스, 에어펌프를 준비한다.",
+     "bundle_items": [
+      "에어매트리스",
+      "에어펌프",
+      "돔 텐트",
+      "침낭"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 맞이 및 캠핑 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "acff1c03",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a40febf5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "watch_party",
+    "summer_heat"
+   ]
+  },
+  {
+   "case_ref": "9fbacc93",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "watch_party"
+   ]
+  },
+  {
+   "case_ref": "d6598ea5",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "크리스마스 시즌을 맞아 실내와 문을 장식하기 위해 크리스마스 리스와 별 장식, 장식 고리, 문걸이를 준비한다.",
+     "bundle_items": [
+      "장식 고리",
+      "별 장식",
+      "크리스마스 리스",
+      "문걸이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "크리스마스 장식",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "98a27ac8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "fine_dust"
+   ]
+  },
+  {
+   "case_ref": "c0b017ee",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "계절 변화에 맞춰 옷과 이불을 교체하고 정리하기 위해 이불 압축팩과 압축 펌프, 바지걸이, 겨울 이불을 준비한다.",
+     "bundle_items": [
+      "압축 펌프",
+      "겨울 이불",
+      "바지걸이",
+      "이불 압축팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "옷·이불 교체 및 정리",
+    "theme": null
+   },
+   "alternatives": [
+    "winter_dry_cold"
+   ]
+  },
+  {
+   "case_ref": "fe0bdff6",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "겨울 추위에 대비하여 외풍 차단용 문풍지와 전기난로, 화재 경보기를 마련한다.",
+     "bundle_items": [
+      "전기난로",
+      "문풍지",
+      "화재 경보기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "겨울 방한 대비",
+    "theme": null
+   },
+   "alternatives": [
+    "closet_change"
+   ]
+  },
+  {
+   "case_ref": "72705ac4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ed018c8d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "fine_dust",
+    "rainy_season"
+   ]
+  },
+  {
+   "case_ref": "50ab0b1c",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "1인 가구에서 강아지를 처음 맞이하기 위해 강아지 울타리와 방석, 배변패드, 리드줄, 하네스를 준비한다.",
+     "bundle_items": [
+      "리드줄",
+      "강아지 방석",
+      "강아지 울타리",
+      "배변패드",
+      "강아지 하네스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "강아지 맞이",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c7a3f361",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "anniversary_dinner",
+    "home_party"
+   ]
+  }
+ ]
+}
