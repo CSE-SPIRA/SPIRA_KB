@@ -8,18 +8,21 @@
  "prompt_version": "label@v3",
  "model_config": null,
  "models_seen": [],
- "usage": {},
- "total_tokens": null,
+ "usage": {
+  "input_tokens": 364537,
+  "cached_input_tokens": 330368,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 5944,
+  "reasoning_output_tokens": 308
+ },
+ "total_tokens": 701157,
  "quota": null,
- "attempts": 2,
- "ok": false,
- "errors": [
-  "[1회] 에이전트 실행 실패: Reading additional input from stdin...\n2026-11-29T17:58:42.659310Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer resource_metadata=\\\"https://mcp.context7.com/.well-known/oauth-protected-resource/mcp\\\"\" })\n2026-11-29T17:58:42.781642Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer error=\\\"invalid_request\\\", error_description=\\\"No access token was provided in this request\\\", resource_metadata=\\\"https://api.githubcopilot.com/.well-known/oauth-protected-resource/mcp/\\\"\" })\n",
-  "[2회] 에이전트 실행 실패: Reading additional input from stdin...\n2026-11-29T17:58:45.570629Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer resource_metadata=\\\"https://mcp.context7.com/.well-known/oauth-protected-resource/mcp\\\"\" })\n2026-11-29T17:58:45.665364Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer error=\\\"invalid_request\\\", error_description=\\\"No access token was provided in this request\\\", resource_metadata=\\\"https://api.githubcopilot.com/.well-known/oauth-protected-resource/mcp/\\\"\" })\n"
- ],
- "started_at": "2026-11-30T02:58:41+09:00",
- "finished_at": "2026-11-30T02:58:47+09:00",
- "seconds": 6,
+ "attempts": 1,
+ "ok": true,
+ "errors": [],
+ "started_at": "2026-11-30T14:14:57+09:00",
+ "finished_at": "2026-11-30T14:17:20+09:00",
+ "seconds": 144,
  "local_date": "2026-11-30",
  "fake": false
 }
