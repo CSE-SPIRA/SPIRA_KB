@@ -78,12 +78,17 @@ def _tag_count_dists(cfg, r: float) -> tuple[dict, dict]:
     return q, p
 
 
-def _calendar(rng, cfg, arrival: str, intents_here: list[str], related: bool, by_id: dict, dists) -> list[dict]:
+def _calendar(rng, cfg, arrival: str, intents_here: list[str], related: bool, by_id: dict, dists,
+              hh: list[str]) -> list[dict]:
+    """일정 태그를 붙인다. 가구 조건이 있는 태그(calendar_tags.yaml의 tag_requirements)는
+    조건에 맞는 가구에만 붙인다. hh는 숨김 여부와 상관없이 그 사례의 실제 가구다."""
     tags_cfg = config.load_list("calendar_tags")
     groups = tags_cfg["groups"]
-    everyday = groups[tags_cfg["everyday_group"]]
-    events = [t for g, ts in groups.items() if g != tags_cfg["everyday_group"] for t in ts]
-    rel_tags = sorted({t for i in intents_here for t in by_id[i].get("related_tags", [])})
+    everyday = [t for t in groups[tags_cfg["everyday_group"]] if household.fits_tag(hh, t)]
+    events = [t for g, ts in groups.items() if g != tags_cfg["everyday_group"] for t in ts
+              if household.fits_tag(hh, t)]
+    rel_tags = sorted({t for i in intents_here for t in by_id[i].get("related_tags", [])
+                       if household.fits_tag(hh, t)})
     dist = dists[0] if (related and rel_tags) else dists[1]
     n = rng.choices(list(dist), weights=list(dist.values()))[0]
     chosen: list[tuple[str, bool]] = []
@@ -182,7 +187,7 @@ def assemble(batch: str) -> list:
             "made_intents": c["made_intents"], "goals": c["goals"], "boundary_with": c.get("boundary_with"),
             "household_types": hh, "household_hidden": rng.random() < cfg["household_hidden"],
             "arrival_weekday": arrival,
-            "calendar": _calendar(rng, cfg, arrival, c["made_intents"], c["case_no"] in related_set, by_id, dists),
+            "calendar": _calendar(rng, cfg, arrival, c["made_intents"], c["case_no"] in related_set, by_id, dists, hh),
         })
     written = [B.write(batch, "cases.json", cases)]
     written += make_label_jobs(batch, cases)
