@@ -1,0 +1,876 @@
+{
+ "job_id": "B4-2_label_2_020",
+ "labels": [
+  {
+   "case_ref": "2ca93529",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "집 안의 창문과 욕실 등 곳곳을 청소하기 위해 청소 솔, 고무장갑, 세정제와 스퀴지를 구비하여 대청소를 준비한다.",
+     "bundle_items": [
+      "고무장갑",
+      "청소 솔",
+      "욕실 세정제",
+      "유리 세정제",
+      "창문 스퀴지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "집안 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e71448f1",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "크리스마스 트리와 볼, 전구 줄 조명, 장식 고리를 이용해 크리스마스 트리를 꾸미고 연말 분위기를 준비한다.",
+     "bundle_items": [
+      "장식 고리",
+      "전구 줄 조명",
+      "트리 볼",
+      "크리스마스 트리"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "크리스마스 트리 장식",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fcbaa480",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "크리스마스 시즌을 맞아 크리스마스 트리와 전구, 오너먼트로 실내 트리를 장식하여 크리스마스를 준비한다.",
+     "bundle_items": [
+      "크리스마스 트리",
+      "전구 장식",
+      "오너먼트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "크리스마스 트리 장식",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c1843d2a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3d967cf3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "72503ad3",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "조각 케이크와 생일 초, 라이터, 디저트 접시를 준비하여 생일을 축하한다.",
+     "bundle_items": [
+      "조각 케이크",
+      "라이터",
+      "생일 초",
+      "디저트 접시"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "kid_birthday_party",
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "8fbadd3f",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "손님 방문 일정에 맞춰 집에서 하룻밤 자고 갈 손님을 위해 에어매트리스, 공기 펌프, 손님 슬리퍼 및 손님 칫솔을 준비한다.",
+     "bundle_items": [
+      "손님 슬리퍼",
+      "에어매트리스",
+      "손님 칫솔",
+      "공기 펌프"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 맞이 및 잠자리 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "home_party",
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "218f9273",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "다가오는 아이 생일에 맞춰 생일 풍선과 펌프, 케이크 시트와 생크림, 점토 놀이 세트를 준비해 아이 생일 파티를 연다.",
+     "bundle_items": [
+      "생크림",
+      "생일 풍선",
+      "빨대",
+      "점토 놀이 세트",
+      "케이크 시트",
+      "과일 주스",
+      "풍선 펌프",
+      "점토 도구",
+      "종이컵"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "아이 생일 파티 및 놀이",
+    "theme": "생일 파티"
+   },
+   "alternatives": [
+    "home_baking",
+    "kids_playdate"
+   ]
+  },
+  {
+   "case_ref": "d03d5468",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4cef27b6",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "추석 명절을 앞두고 제기, 차례상, 향, 송편과 찜기를 마련하여 명절 차례와 음식 상차림을 준비한다.",
+     "bundle_items": [
+      "향",
+      "제기",
+      "송편",
+      "찜기",
+      "차례상"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "추석",
+    "guests": null,
+    "activity": "차례 및 명절 음식 준비",
+    "theme": "명절"
+   },
+   "alternatives": [
+    "family_gathering"
+   ]
+  },
+  {
+   "case_ref": "3c681304",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "44ccb4e7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6179aff1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ae8b4255",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "99785ffb",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5c22ee08",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "강아지 한복과 포토존 소품을 준비하여 반려견 기념사진을 촬영한다",
+     "bundle_items": [
+      "강아지 한복",
+      "포토존 소품"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "반려견 사진 촬영",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "933ab72e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1424b774",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "73cf5cf2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6da5a6f8",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "기름때 세정제, 욕실 스퀴지, 바닥 세정제, 청소 솔, 고무장갑을 갖추어 집 안 여러 곳을 대청소한다",
+     "bundle_items": [
+      "기름때 세정제",
+      "욕실 스퀴지",
+      "고무장갑",
+      "청소 솔",
+      "바닥 세정제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "대청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1d041e43",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a4750614",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "acedc389",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "kimjang"
+   ]
+  },
+  {
+   "case_ref": "0e5a98d2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "family_gathering",
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "2a464788",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday",
+    "kid_birthday_party"
+   ]
+  },
+  {
+   "case_ref": "91433c73",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "절임배추와 김치 양념, 굴을 준비하고 김장 비닐, 김치통, 고무장갑을 갖추어 집에서 김장을 담근다",
+     "bundle_items": [
+      "김치 양념",
+      "김장 비닐",
+      "김치통",
+      "절임배추",
+      "고무장갑",
+      "굴"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김장 담그기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c19134f0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5dea1d03",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e0823398",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "new_dog"
+   ]
+  },
+  {
+   "case_ref": "71b038b8",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "응원 머플러와 응원봉을 준비하고 팝콘, 브라우니, 탄산음료를 곁들여 집에서 함께 경기를 관람하며 응원한다",
+     "bundle_items": [
+      "팝콘 통",
+      "브라우니",
+      "팝콘",
+      "응원 머플러",
+      "응원봉",
+      "탄산음료"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "경기 관람 및 응원",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "acc52f6a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2d8e823f",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "겨울철을 맞아 김장 매트, 절임배추, 김장 장갑, 고춧가루를 구비하여 집에서 김장을 담근다",
+     "bundle_items": [
+      "김장 매트",
+      "절임배추",
+      "김장 장갑",
+      "고춧가루"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김장 담그기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "147724d2",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "크리스마스 시즌을 맞아 어드벤트 캘린더와 전구 줄 조명으로 집을 꾸미고 파티 분위기를 준비한다",
+     "bundle_items": [
+      "어드벤트 캘린더",
+      "전구 줄 조명"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "크리스마스 장식 및 홈파티",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d1875e25",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "계절 변화에 맞춰 침구를 새로 교체하고 기존 이불을 압축 정리·보관하기 위해 이불 커버와 압축 펌프를 준비한다",
+     "bundle_items": [
+      "압축 펌프",
+      "이불 커버"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "옷·이불 교체",
+    "guests": null,
+    "activity": "침구 교체 및 압축 보관",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7594a630",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "비가 자주 오거나 장마철에 대비하여 신발 방수 스프레이로 신발을 보호하고 젖은 신발을 말리기 위해 신발 건조기를 구비한다",
+     "bundle_items": [
+      "신발 건조기",
+      "신발 방수 스프레이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "장마·비 대비",
+    "guests": null,
+    "activity": "신발 방수 및 건조 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a0951ea9",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "가족·친척 모임을 위해 과일 바구니 선물을 준비하고 소갈비, 산적 꼬치, 간장, 나무젓가락 등을 구비하여 식사를 대접한다",
+     "bundle_items": [
+      "산적 꼬치",
+      "과일 바구니",
+      "소갈비",
+      "나무젓가락",
+      "간장"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "가족 모임",
+    "guests": "가족·친척",
+    "activity": "식사 대접 및 선물",
+    "theme": null
+   },
+   "alternatives": [
+    "holiday_feast"
+   ]
+  },
+  {
+   "case_ref": "bc7b8fe6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0c49491a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "04a83b41",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b9a0be21",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5784a15e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e8affc82",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "크리스마스 시즌을 맞아 트리 가지와 눈송이 오너먼트, 장식 리본, 어드벤트 캘린더로 집안을 연말 분위기로 꾸민다.",
+     "bundle_items": [
+      "초콜릿 어드벤트 캘린더",
+      "트리 가지",
+      "눈송이 오너먼트",
+      "장식 리본"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "트리 및 연말 장식",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "92c42c96",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5798e0ed",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0e5b9e77",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7887008c",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "가족 모임 및 생일을 맞아 소갈비와 과일 바구니, 롤케이크와 생일 초 등을 준비해 가족 식사 대접을 준비한다.",
+     "bundle_items": [
+      "라이터",
+      "포크",
+      "롤케이크",
+      "보자기",
+      "생일 초",
+      "케이크 접시",
+      "소갈비",
+      "과일 바구니",
+      "갈비 양념"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "가족 모임",
+    "guests": "가족",
+    "activity": "가족 생일 식사 대접",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "391700ef",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "야외에서 하룻밤 묵는 캠핑을 가기 위해 돔 텐트와 침낭, 보냉백을 준비한다.",
+     "bundle_items": [
+      "보냉백",
+      "돔 텐트",
+      "침낭"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "da34c0b4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d060c201",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "332ab3b3",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "도착 당일 반려견 입양 일정에 맞춰 새로 데려올 강아지를 위해 켄넬, 배변패드, 사료, 장난감을 준비한다.",
+     "bundle_items": [
+      "강아지 사료",
+      "배변패드",
+      "켄넬",
+      "강아지 장난감"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "강아지 맞이 용품 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "db42ee22",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "도착 9일 뒤 목요일 설날 차례를 지내기 위해 차례상에 올릴 꼬치전과 식용유, 차례 향, 향로를 준비한다.",
+     "bundle_items": [
+      "식용유",
+      "꼬치전",
+      "차례 향",
+      "향로"
+     ]
+    },
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "가족의 생일을 축하하기 위해 접착 고리와 생일 가랜드를 설치하고, 케이크 시트와 생크림, 블루베리로 생일 케이크를 직접 만든다.",
+     "bundle_items": [
+      "접착 고리",
+      "생일 가랜드",
+      "생크림",
+      "케이크 시트",
+      "블루베리"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "설날, 생일",
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "da5bc30a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b75f9b6f",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "도착 11일 뒤 수요일 손님 방문 일정에 맞춰 손님들과 함께 즐길 카드게임, 카드 슬리브, 점수 기록용 A4용지와 함께 먹을 나초, 탄산음료, 종이컵을 준비한다.",
+     "bundle_items": [
+      "나초",
+      "카드 슬리브",
+      "종이컵",
+      "탄산음료",
+      "A4용지",
+      "카드게임"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "카드게임",
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
