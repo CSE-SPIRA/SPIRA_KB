@@ -1,0 +1,928 @@
+{
+ "job_id": "B4-3_label_1_014",
+ "labels": [
+  {
+   "case_ref": "bf08b102",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "집에서 운동을 시작하기 위해 요가매트, 폼롤러, 덤벨, 운동 장갑 등 홈트레이닝 용품을 갖춘다",
+     "bundle_items": [
+      "요가매트",
+      "폼롤러",
+      "덤벨",
+      "운동 장갑"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "27023b08",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "도착 다음 날 화요일 운동 일정에 맞춰 집에서 홈트레이닝을 시작하기 위해 줄넘기, 요가매트, 덤벨을 준비한다",
+     "bundle_items": [
+      "줄넘기",
+      "요가매트",
+      "덤벨"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "운동",
+    "guests": null,
+    "activity": "홈트레이닝",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fee90b93",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "계절 변화에 맞춰 침구류와 옷을 정리하고 보관하기 위해 리빙박스, 이불 커버, 방습제, 침대 시트, 압축팩을 준비한다",
+     "bundle_items": [
+      "리빙박스",
+      "이불 커버",
+      "방습제",
+      "침대 시트",
+      "압축팩"
+     ]
+    },
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "한국사 시험 공부에 집중하기 위해 공부 타이머, 한국사 교재, 컴퓨터용 사인펜을 준비한다",
+     "bundle_items": [
+      "공부 타이머",
+      "한국사 교재",
+      "컴퓨터용 사인펜"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "침구 정리 및 수험 공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d589209d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ccfa53b4",
+   "intents": [
+    {
+     "intent_id": "anniversary_dinner",
+     "intent_text": "집에서 둘만의 오붓하고 특별한 저녁 분위기를 내기 위해 와인잔, 와인 오프너, 촛대, 캔들, 레드 와인을 준비한다",
+     "bundle_items": [
+      "와인잔",
+      "와인 오프너",
+      "촛대",
+      "캔들",
+      "레드 와인"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "기념일 디너",
+    "guests": null,
+    "activity": "와인 및 홈 디너",
+    "theme": "로맨틱"
+   },
+   "alternatives": [
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "7153cfe9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking",
+    "deep_cleaning"
+   ]
+  },
+  {
+   "case_ref": "bccb49ad",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "겨울철 실내 추위와 건조에 대비하여 습도계, 단열 뽁뽁이, 가습기를 마련한다",
+     "bundle_items": [
+      "습도계",
+      "단열 뽁뽁이",
+      "가습기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "방한 및 습도 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "72ccfb38",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "도착 2일 뒤 토요일 여행 일정에 맞춰 집을 비우고 떠나기 위해 여행용 파우치, 캐리어 벨트, 휴대용 칫솔, 목베개를 챙긴다",
+     "bundle_items": [
+      "여행용 파우치",
+      "캐리어 벨트",
+      "휴대용 칫솔",
+      "목베개"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2d1daf2b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b90f98b5",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "도착 14일 뒤 시험 일정에 맞춰 집중해서 공부하기 위해 형광펜, 학습지, 귀마개, 노트, 독서대를 갖춘다",
+     "bundle_items": [
+      "형광펜",
+      "학습지",
+      "귀마개",
+      "노트",
+      "독서대"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "시험 공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b0a86ea8",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "집에서 사람들과 함께 와인과 안주를 즐기며 응원 수건을 들고 경기 관람을 함께 즐기기 위해 준비한다.",
+     "bundle_items": [
+      "냅킨",
+      "일회용 접시",
+      "와인 오프너",
+      "치즈",
+      "와인",
+      "응원 수건",
+      "방석",
+      "떡꼬치"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "경기 관람 및 응원",
+    "theme": null
+   },
+   "alternatives": [
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "ae4c7e2f",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "다가오는 크리스마스 시즌을 맞아 미니 트리와 전구 줄 조명, 트리 스타, 오너먼트로 실내를 장식한다.",
+     "bundle_items": [
+      "미니 트리",
+      "걸이용 후크",
+      "전구 줄 조명",
+      "트리 스타",
+      "오너먼트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "트리 꾸미기",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e6668f8a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f170f831",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "65508f85",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "제사상 차림을 위해 제사 초와 라이터, 제수용 음식인 약과, 곶감, 경단을 준비한다.",
+     "bundle_items": [
+      "약과",
+      "제사 초",
+      "곶감",
+      "경단",
+      "라이터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "제사",
+    "guests": null,
+    "activity": "제사 상차림",
+    "theme": null
+   },
+   "alternatives": [
+    "holiday_feast"
+   ]
+  },
+  {
+   "case_ref": "7b42d66e",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "당일 야외 나들이를 위해 앉을 돗자리와 음식을 시원하게 보관할 아이스박스, 아이스팩, 물티슈를 챙긴다.",
+     "bundle_items": [
+      "물티슈",
+      "아이스박스",
+      "돗자리",
+      "아이스팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "나들이",
+    "guests": null,
+    "activity": "야외 피크닉",
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "cc99f4a0",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "중학생 자녀의 생일을 맞아 생일 가랜드로 꾸미고 과자와 보드게임을 즐기며 파티를 연다.",
+     "bundle_items": [
+      "종이 접시",
+      "물티슈",
+      "과자",
+      "생일 가랜드",
+      "보드게임"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 파티",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "d0a2487d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8f7d3ed3",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "겨울철 추위에 대비하여 창문 단열 뽁뽁이를 붙이고 보조 난방을 위한 석영관 히터와 멀티탭을 마련한다.",
+     "bundle_items": [
+      "석영관 히터",
+      "멀티탭",
+      "단열 뽁뽁이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "겨울 추위 대비",
+    "guests": null,
+    "activity": "방한 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6ded04b6",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "야외 캠핑을 준비하기 위해 취사용 코펠과 조명 랜턴, 분위기를 낼 가랜드와 휴대용 선풍기를 구비한다.",
+     "bundle_items": [
+      "선풍기",
+      "랜턴",
+      "코펠",
+      "가랜드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "야외 캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "545f0cb2",
+   "intents": [
+    {
+     "intent_id": "school_start",
+     "intent_text": "도착 당일 화요일 초등 자녀의 입학·개학 일정에 맞춰 학교생활에 필요한 학용품과 학습지를 준비한다",
+     "bundle_items": [
+      "노트",
+      "연필깎이",
+      "지우개",
+      "연필",
+      "학습지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "입학·개학",
+    "guests": null,
+    "activity": "새 학기 학교생활 및 학습 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f867c31a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "52940486",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "크리스마스 트리와 조명, 오너먼트로 집을 꾸미고 선물 포장을 준비한다",
+     "bundle_items": [
+      "선물 포장지",
+      "크리스마스 트리",
+      "전구 줄 조명",
+      "트리 스커트",
+      "오너먼트"
+     ]
+    },
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "욕실 세제와 유리 세정제, 스퀴지, 걸레 등을 갖춰 집 안 곳곳을 대청소한다",
+     "bundle_items": [
+      "욕실 세제",
+      "스퀴지",
+      "극세사 걸레",
+      "고무장갑",
+      "유리 세정제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "트리 장식 및 실내 대청소",
+    "theme": "크리스마스·연말"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e5610aaa",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b81362a9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6ed1d140",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b60d61ae",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9df65288",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "picnic_lunchbox"
+   ]
+  },
+  {
+   "case_ref": "7e44f237",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "a7c7e549",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a31472aa",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ebff6ee0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_workout_start"
+   ]
+  },
+  {
+   "case_ref": "08bdafb9",
+   "intents": [
+    {
+     "intent_id": "school_start",
+     "intent_text": "도착 5일 뒤 금요일 입학·개학 일정에 맞춰 실내화, 실내화 주머니, 연필, 지우개, 연필깎이 등 학교생활 준비물을 마련한다.",
+     "bundle_items": [
+      "지우개",
+      "연필깎이",
+      "실내화 주머니",
+      "연필",
+      "실내화"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "입학·개학",
+    "guests": null,
+    "activity": "학교생활 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8deeea8f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "holiday_feast"
+   ]
+  },
+  {
+   "case_ref": "97469586",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "watch_party"
+   ]
+  },
+  {
+   "case_ref": "a33b55ea",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "겨울 추위에 대비하여 분무기를 이용해 창문에 단열 뽁뽁이를 부착하고 전기요와 전기요 커버를 갖춰 난방을 준비한다.",
+     "bundle_items": [
+      "분무기",
+      "단열 뽁뽁이",
+      "전기요 커버",
+      "전기요"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "방한 및 난방 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "closet_change"
+   ]
+  },
+  {
+   "case_ref": "249af493",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d73cf662",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "생일 일정에 맞춰 어른의 생신을 축하하기 위해 초코케이크와 딸기, 생일 초, 생일 카드, 카네이션, 일회용 포크 등을 준비한다.",
+     "bundle_items": [
+      "일회용 포크",
+      "생일 초",
+      "딸기",
+      "초코케이크",
+      "카네이션",
+      "콜드브루원액",
+      "생일 카드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5522e59c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "exam_focus"
+   ]
+  },
+  {
+   "case_ref": "8c929e45",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "스포츠 경기를 관람하며 응원하기 위해 페이스 스티커와 응원 수건을 챙기고 치킨, 콜라, 치킨무를 준비한다.",
+     "bundle_items": [
+      "페이스 스티커",
+      "치킨",
+      "콜라",
+      "치킨무",
+      "응원 수건"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "스포츠 경기 관람 및 응원",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9b52adac",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5193c8f2",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "도착 7일 뒤 일요일 손님 방문 일정에 맞춰, 손님들에게 잔치국수와 맥주를 대접하기 위해 일회용 접시와 냅킨 등을 준비한다",
+     "bundle_items": [
+      "잔치국수",
+      "냅킨",
+      "맥주",
+      "병따개",
+      "일회용 접시"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "식사 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ab776a73",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e8fd2556",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8b2edac6",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "집에서 경기나 공연을 시청하며 응원하기 위해 응원봉과 건전지, 캔맥주와 쥐포 안주를 준비한다",
+     "bundle_items": [
+      "캔맥주",
+      "응원봉",
+      "건전지",
+      "쥐포"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "경기·공연 시청 및 응원",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1b7a500e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "64ef4879",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "집에서 홈트레이닝을 시작하기 위해 덤벨, 요가매트, 운동 밴드, 요가 블록, 운동 장갑을 준비한다",
+     "bundle_items": [
+      "덤벨",
+      "요가매트",
+      "운동 밴드",
+      "운동 장갑",
+      "요가 블록"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0c2ef8a9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7a360fa6",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "식단 관리용 식사를 미리 조리하여 소분 보관하기 위해 닭가슴살, 고구마, 브로콜리, 가지와 밀폐 용기, 라벨 스티커를 준비한다",
+     "bundle_items": [
+      "고구마",
+      "닭가슴살",
+      "밀폐 용기",
+      "브로콜리",
+      "가지",
+      "라벨 스티커"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "밀프렙",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "93df0494",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bce3d07c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "504f60f8",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "집에서 운동을 시작하기 위해 탄력 밴드, 요가 블록, 접이식 매트, 짐볼 등 홈트레이닝 용품을 준비한다",
+     "bundle_items": [
+      "탄력 밴드",
+      "요가 블록",
+      "접이식 매트",
+      "짐볼"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "008e37fe",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
