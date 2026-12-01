@@ -57,8 +57,9 @@ def rule_level(types: list[str]) -> str | None:
     return None
 
 
-def fits_intent(types: list[str], intent_id: str) -> bool:
-    req = _lists().get("intent_requirements", {}).get(intent_id)
+def fits(types: list[str], req: dict | None) -> bool:
+    """가구 유형 목록이 조건(any_of · none_of)에 맞는지. 조건 안의 이름이 household.yaml의 목록 이름
+    (예: child_types)이면 그 목록으로 펼친다."""
     if not req:
         return True
     hh = _lists()
@@ -74,6 +75,15 @@ def fits_intent(types: list[str], intent_id: str) -> bool:
     if "none_of" in req and (t & expand(req["none_of"])):
         return False
     return True
+
+
+def fits_intent(types: list[str], intent_id: str) -> bool:
+    return fits(types, _lists().get("intent_requirements", {}).get(intent_id))
+
+
+def fits_tag(types: list[str], tag: str) -> bool:
+    """캘린더 태그를 이 가구의 주문에 붙여도 되는지 (calendar_tags.yaml의 tag_requirements)."""
+    return fits(types, config.load_list("calendar_tags").get("tag_requirements", {}).get(tag))
 
 
 def sample(rng: random.Random, intent_id: str | None = None, tries: int = 5000) -> list[str]:

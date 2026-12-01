@@ -94,6 +94,15 @@ def check(today: date | None = None) -> list[str]:
         for t in i.get("related_tags", []):
             if t not in tags:
                 problems.append(f"의도 {i['id']}의 관련 태그 '{t}'가 태그 목록에 없음")
+    hh_lists = load_list("household")
+    hh_names = {t for a in hh_lists.get("axes", {}).values() for t in a["types"]}
+    hh_names |= {k for k, v in hh_lists.items() if isinstance(v, list)}
+    for t, req in (load_list("calendar_tags").get("tag_requirements") or {}).items():
+        if t not in tags:
+            problems.append(f"가구 조건이 붙은 태그 '{t}'가 태그 목록에 없음")
+        for x in (req or {}).get("any_of", []) + (req or {}).get("none_of", []):
+            if x not in hh_names:
+                problems.append(f"태그 '{t}'의 가구 조건 '{x}'가 가구 유형 · 목록 이름에 없음")
     ids = {i["id"] for i in intents}
     for i in intents:
         target = i.get("merged_into")
