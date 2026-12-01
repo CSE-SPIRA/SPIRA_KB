@@ -1,0 +1,830 @@
+{
+ "job_id": "B5-3_label_2_001",
+ "labels": [
+  {
+   "case_ref": "2f4a3874",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "미세먼지를 측정하고 창문에 필터를 설치해 실내 공기를 대비한다.",
+     "bundle_items": [
+      "미세먼지 측정기",
+      "창문 미세먼지 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 측정 및 창문 필터 설치",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dcf254dc",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "제사용 초와 향을 준비하고 동태포로 전을 부쳐 제사를 준비한다.",
+     "bundle_items": [
+      "식용유",
+      "부침가루",
+      "제사용 초",
+      "제사용 향",
+      "동태포"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "제사",
+    "guests": null,
+    "activity": "제사와 전 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "holiday_feast"
+   ]
+  },
+  {
+   "case_ref": "6c3bdf7d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b15be344",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "496734f3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1f280d2a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4de31999",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "집에서 박력분과 베이킹 도구를 이용해 쿠키를 굽는다.",
+     "bundle_items": [
+      "베이킹 매트",
+      "반죽 밀대",
+      "박력분",
+      "쿠키 커터",
+      "오븐 트레이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "쿠키 굽기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4bae86c0",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "도착 3일 뒤 토요일 추석에 맞춰 제기를 갖추고 전과 산적 등 명절 음식을 준비한다.",
+     "bundle_items": [
+      "부침가루",
+      "동태포",
+      "산적 꼬치",
+      "제기",
+      "식혜"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "추석",
+    "guests": null,
+    "activity": "명절 상차림 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "093cd8c9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "385533a8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "45d2be29",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "창틀과 유리, 바닥 등 집 안 여러 곳을 청소 도구와 스팀 청소기로 한꺼번에 청소한다.",
+     "bundle_items": [
+      "창틀 솔",
+      "스퀴지",
+      "걸레 패드",
+      "유리 세정제",
+      "스팀 청소기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집 안 대청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "57a2679a",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "캐리어와 여행용 어댑터, 플래너 등을 갖춰 여행을 준비한다.",
+     "bundle_items": [
+      "보조배터리",
+      "캐리어",
+      "캐리어 벨트",
+      "멀티 어댑터",
+      "여행 플래너"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여행 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2bdb40e5",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "침낭과 에어매트리스, 캠핑 식기와 랜턴을 갖춰 야외에서 자고 오는 캠핑을 준비한다.",
+     "bundle_items": [
+      "침낭",
+      "에어매트리스",
+      "캠핑 식기",
+      "랜턴"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "캠핑 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5ae6707f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cd0cb4b3",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "도착 13일 뒤 금요일 집들이에 맞춰 파티 음식과 맥주, 일회용 컵을 준비한다.",
+     "bundle_items": [
+      "파티 플래터",
+      "일회용 컵",
+      "맥주",
+      "미니 꼬치",
+      "땅콩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "집들이",
+    "guests": null,
+    "activity": "집들이 음식과 음료 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9e782935",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fad3c321",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0d44304b",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "옷장의 습기와 곰팡이를 제습제와 곰팡이 제거제로 관리한다.",
+     "bundle_items": [
+      "옷장 제습제",
+      "곰팡이 제거제",
+      "청소 솔"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "습기와 곰팡이 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2561dd79",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8d26e33e",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "트리 전구와 스커트, 오너먼트와 리본으로 크리스마스트리를 꾸민다.",
+     "bundle_items": [
+      "장식 리본",
+      "트리 전구",
+      "트리 스커트",
+      "오너먼트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "트리 꾸미기",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "85641e80",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "34b70f16",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "응원 수건과 막대를 준비하고 맥주와 안주, 파티 음식을 곁들여 경기를 함께 응원하며 본다.",
+     "bundle_items": [
+      "맥주",
+      "응원 수건",
+      "파티 플래터",
+      "마른안주",
+      "응원 막대",
+      "맥주잔"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "경기 응원하며 함께 보기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c329e9c9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b1bba8e1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1ba250b9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1acb4e7e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b5eff010",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ba5559bd",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9678beaf",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "도착 4일 뒤 수요일 방문할 손님이 잘 수 있도록 에어매트리스와 베개, 수건과 손님용 슬리퍼를 준비한다.",
+     "bundle_items": [
+      "베개",
+      "손님용 슬리퍼",
+      "수건",
+      "에어매트리스",
+      "전동 펌프"
+     ]
+    },
+    {
+     "intent_id": "trip_away",
+     "intent_text": "대형 캐리어와 자물쇠, 커버, 멀티 어댑터와 여행 안내서를 갖춰 여행을 준비한다.",
+     "bundle_items": [
+      "캐리어 자물쇠",
+      "멀티 어댑터",
+      "캐리어 커버",
+      "여행 안내서",
+      "대형 캐리어"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 숙박 및 여행 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "794b17c0",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "요가매트와 운동 밴드, 덤벨과 장갑을 갖춰 집에서 운동할 준비를 한다.",
+     "bundle_items": [
+      "요가매트",
+      "운동 밴드",
+      "덤벨",
+      "덤벨 랙",
+      "운동 장갑"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집에서 운동",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "04033829",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a2e3bbd4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "69b296db",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ea19f3cd",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "19cab340",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7f553442",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "손님이 자고 갈 수 있도록 여분 이불과 커버, 손님용 수건과 칫솔, 치약을 준비한다.",
+     "bundle_items": [
+      "이불 커버",
+      "손님용 수건",
+      "일회용 칫솔",
+      "여분 이불",
+      "여행용 치약"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "손님",
+    "activity": "손님 숙박 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "85a892ae",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f2043da2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "73a54f53",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "aa2f9057",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8ee65f7a",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "전기 히터와 가습기, 습도계를 갖춰 실내 추위와 건조에 대비한다.",
+     "bundle_items": [
+      "전기 히터",
+      "멀티탭",
+      "가습기",
+      "습도계",
+      "화재 경보기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "실내 난방과 습도 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1da70446",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "제습제와 제습기 필터, 곰팡이 제거제로 실내 습기와 곰팡이에 대비한다.",
+     "bundle_items": [
+      "제습제",
+      "곰팡이 제거제",
+      "제습기 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "습기와 곰팡이 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "48d874a6",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "서큘레이터와 냉풍기, 얼음팩으로 더위를 식힐 준비를 한다.",
+     "bundle_items": [
+      "멀티탭",
+      "얼음팩",
+      "서큘레이터",
+      "냉풍기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2742a24f",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "도착 3일 뒤 토요일 시험에 대비해 공부 타이머와 스탠드, 독서대로 공부 환경을 갖춘다.",
+     "bundle_items": [
+      "공부 타이머",
+      "스탠드",
+      "독서대"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "시험공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d1c9b09f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c048a630",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "308fc799",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 다음 날 토요일 생일에 맞춰 영유아 자녀의 생일을 케이크와 초, 고깔모자, 풍선과 답례품 봉투를 준비해 축하한다.",
+     "bundle_items": [
+      "케이크",
+      "생일 초",
+      "고깔모자",
+      "풍선",
+      "답례품 봉투"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "아이 생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f29e17d6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b2305f70",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "옷걸이와 옷 커버, 방충제, 정리함과 압축팩으로 옷을 정리하고 보관한다.",
+     "bundle_items": [
+      "미끄럼방지 옷걸이",
+      "옷 커버",
+      "방충제",
+      "옷 정리함",
+      "압축팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "옷 정리와 보관",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "23efb6de",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8a99e569",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fad1db96",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "42e1a837",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
