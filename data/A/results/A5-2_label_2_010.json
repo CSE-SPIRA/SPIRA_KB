@@ -1,0 +1,796 @@
+{
+ "job_id": "A5-2_label_2_010",
+ "labels": [
+  {
+   "case_ref": "66446dcd",
+   "intents": [
+    {
+     "intent_id": "school_start",
+     "intent_text": "1인 대학생 가구가 수요일에 일한사전과 일본어 교재, 노트북 백팩·파우치, 파일 폴더, 포스트잇을 받아 새 학기 학교생활을 준비한다",
+     "bundle_items": [
+      "일한사전",
+      "노트북 파우치",
+      "일본어 교재",
+      "노트북 백팩",
+      "파일 폴더",
+      "포스트잇"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "새 학기",
+    "guests": null,
+    "activity": "학교생활 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "exam_focus"
+   ]
+  },
+  {
+   "case_ref": "fb5c4a94",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "맞벌이 부부 가구가 유리 도시락 용기와 냉동 라벨, 닭다리살, 냉동 혼합채소를 이용해 여러 끼니를 미리 만들어 나눠 담아 둔다",
+     "bundle_items": [
+      "유리 도시락 용기",
+      "냉동 혼합채소",
+      "닭다리살",
+      "냉동 라벨"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "밀프렙",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "53dade19",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dd442841",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4bea41e8",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "도착 14일 뒤 월요일 시험 일정에 맞춰 전공 교재와 회전 독서대, 인덱스 탭, 폼 귀마개를 갖추고 집중해서 공부할 환경을 만든다",
+     "bundle_items": [
+      "귀마개 케이스",
+      "인덱스 탭",
+      "전공 교재",
+      "회전 독서대",
+      "폼 귀마개"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "시험공부",
+    "theme": null
+   },
+   "alternatives": [
+    "school_start"
+   ]
+  },
+  {
+   "case_ref": "66de4944",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3e0067b1",
+   "intents": [
+    {
+     "intent_id": "wfh_start",
+     "intent_text": "1인 가구가 모니터와 높이조절 책상, 사무용 의자, 클램프 모니터암 및 보강판을 들여 집에서 일할 업무 공간을 갖춘다",
+     "bundle_items": [
+      "모니터",
+      "높이조절 책상",
+      "사무용 의자",
+      "모니터암 보강판",
+      "클램프 모니터암"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈오피스 세팅",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "87fc2203",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a7baf627",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c4beaff0",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "은퇴·노년 부부 가구가 손님용 면 슬리퍼와 이불 세트, 샤워 타월, 샴푸바, 비누 받침을 마련해 집에서 하룻밤 이상 자고 갈 손님을 맞을 준비를 한다",
+     "bundle_items": [
+      "손님용 면 슬리퍼",
+      "비누 받침",
+      "샴푸바",
+      "이불 세트",
+      "샤워 타월"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 숙박",
+    "guests": "손님",
+    "activity": "잠자리 및 세면 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "176e182b",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "1인 직장인 가구가 도착 1일 뒤 금요일 캠핑 일정에 맞춰 이소가스 버너와 이소가스, 코펠, 머미형 침낭, 침낭 라이너, 발포 매트를 준비한다",
+     "bundle_items": [
+      "이소가스 버너",
+      "머미형 침낭",
+      "침낭 라이너",
+      "발포 매트",
+      "코펠",
+      "이소가스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "야외 숙박 및 취사",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f9332ec9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3d673e86",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "701bd42f",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "1인 직장인 가구가 실내건조 분말세제와 걸이형 제습제, 빨래 건조망을 구입해 장마철 습기와 실내 빨래 건조에 대비한다",
+     "bundle_items": [
+      "실내건조 분말세제",
+      "걸이형 제습제",
+      "빨래 건조망"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "습기 및 빨래 건조 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "68b982e0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "023e8de4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f8761b43",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2c565998",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "초등 자녀가 있는 가구가 도착 4일 뒤 화요일 생일 일정에 맞춰 생일 현수막과 선물 포장지, 컵떡볶이, 아이스크림 콘으로 아이 생일 파티를 준비한다",
+     "bundle_items": [
+      "컵떡볶이",
+      "아이스크림 콘",
+      "선물 포장지",
+      "생일 현수막"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 파티 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4fd08920",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "59ebbf47",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d2daa6bd",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d2b78769",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "1인 대학생 가구가 도착 10일 뒤 금요일 여행 일정에 맞춰 여행용 백팩, 국내 여행 가이드북, 방수 파우치, 지도를 준비한다",
+     "bundle_items": [
+      "여행용 백팩",
+      "국내 여행 가이드북",
+      "방수 파우치",
+      "지도"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3d4c545a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0a77dc48",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "99e3f9e8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "644fc504",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1c350ae3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6714a4c5",
+   "intents": [
+    {
+     "intent_id": "moving_in",
+     "intent_text": "맞벌이 부부 가구가 도착 7일 뒤 화요일 이사 일정에 맞춰 분무형 밀대, 밀대 패드, 먼지 제거솔, 가구 광택제, 극세사 천·먼지떨이, 후크 등을 준비해 새집 입주 및 청소를 대비한다",
+     "bundle_items": [
+      "밀대 패드",
+      "먼지 제거솔",
+      "가구 광택제",
+      "극세사 천",
+      "극세사 먼지떨이",
+      "후크",
+      "분무형 밀대"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "이사",
+    "guests": null,
+    "activity": "입주 및 청소 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "deep_cleaning"
+   ]
+  },
+  {
+   "case_ref": "224d1453",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dc4b56b2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c0081c7a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1927dd26",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "02c0de7c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "af15cf17",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "63f7349e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c54495c1",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "날짜 라벨과 칸막이 도시락통, 고구마, 브로콜리, 닭안심을 이용해 여러 끼니를 미리 만들어 나눠 담아 둔다",
+     "bundle_items": [
+      "날짜 라벨",
+      "고구마",
+      "칸막이 도시락통",
+      "브로콜리",
+      "닭안심"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "밀프렙",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6e415d78",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "292f4c25",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c29f54a3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "044dbc05",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "1인 대학생 가구가 도착 1일 뒤 화요일 운동 일정에 맞춰 줄넘기, 요가매트, 덤벨, 생수를 준비해 집에서 운동을 시작한다",
+     "bundle_items": [
+      "줄넘기",
+      "요가매트",
+      "덤벨",
+      "생수"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "운동",
+    "guests": null,
+    "activity": "홈트레이닝",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b471ed49",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "공부 타이머, 오답 노트, 스터디 플래너, 자격증 기출문제집, 채점펜을 구입해 자격증 시험공부에 집중할 환경을 갖춘다",
+     "bundle_items": [
+      "공부 타이머",
+      "오답 노트",
+      "스터디 플래너",
+      "자격증 기출문제집",
+      "채점펜"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "자격증 시험",
+    "guests": null,
+    "activity": "시험공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5f228fa8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2fedde2a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "87f8fb3f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5e93c8ef",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "42fdef74",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4a106402",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "20952412",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "20639cc6",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "부모와 성인 자녀가 함께 사는 가구가 도착 10일 뒤 월요일 설날 일정에 맞춰 제기 보관함과 동태포를 준비해 명절 차례와 상차림을 대비한다",
+     "bundle_items": [
+      "제기 보관함",
+      "동태포"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "설날",
+    "guests": null,
+    "activity": "명절 상차림 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1ed01862",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d4d838b5",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "영유아 자녀가 있는 가구가 풍선 펌프, 풍선 끈, 숫자 풍선, 선물 상자, 원목 블록을 준비해 집에서 아이 생일 파티를 연다",
+     "bundle_items": [
+      "풍선 펌프",
+      "선물 상자",
+      "풍선 끈",
+      "원목 블록",
+      "숫자 풍선"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 파티 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fdbec4c0",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "2인 부부·커플 가구가 밀대, 별 깍지, 아이싱, 쿠키 반죽, 원형 쿠키 커터, 짤주머니와 생일 초를 준비해 어른 생일을 축하한다",
+     "bundle_items": [
+      "밀대",
+      "별 깍지",
+      "아이싱",
+      "쿠키 반죽",
+      "원형 쿠키 커터",
+      "생일 초",
+      "짤주머니"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "베이킹 및 생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "72249be2",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "맞벌이 부부 가구가 도착 2일 뒤 토요일 여행 일정에 맞춰 여행용 파우치, 캐리어 벨트, 휴대용 칫솔, 목베개를 준비한다",
+     "bundle_items": [
+      "여행용 파우치",
+      "캐리어 벨트",
+      "휴대용 칫솔",
+      "목베개"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 준비",
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
