@@ -1,0 +1,918 @@
+{
+ "job_id": "A5-1_label_1_020",
+ "labels": [
+  {
+   "case_ref": "268e3dfe",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "택배가 도착하는 수요일 친구 모임에 맞춰 집에서 등갈비와 파스타 같은 음식과 콜드브루, 포도주스, 애플사이다를 준비해 친구들을 대접한다.",
+     "bundle_items": [
+      "돼지 등갈비",
+      "토마토파스타소스",
+      "콜드브루원액",
+      "포도주스",
+      "애플사이다"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "친구 모임",
+    "guests": "친구들",
+    "activity": "집에서 음식과 음료 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "697f0499",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "집에 손님을 불러 아이스 버킷과 얼음, 하이볼 잔과 일회용 컵을 내놓고 감바스와 나초를 곁들여 대접한다.",
+     "bundle_items": [
+      "얼음",
+      "아이스 버킷",
+      "하이볼 잔",
+      "감바스 밀키트",
+      "일회용 컵",
+      "나초"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "홈파티",
+    "guests": null,
+    "activity": "음료와 안주 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "48dba045",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5d23c6a0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b8af4815",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "1인 가구에서 더위에 대비해 세정제와 필터로 에어컨을 정비하고 서큘레이터로 실내 공기를 순환시킨다.",
+     "bundle_items": [
+      "에어컨 세정제",
+      "에어컨 필터",
+      "서큘레이터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "에어컨 정비와 실내 냉방 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e3c7317f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "255f775b",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "자석창문닦이로 집의 창문 유리를 닦는다.",
+     "bundle_items": [
+      "자석창문닦이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "창문 유리 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ec6f4fca",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "도착 2일 뒤 토요일 캠핑에 맞춰 두 사람이 텐트와 캠핑 의자를 챙기고 야외에서 버너와 부탄가스로 라면을 끓여 먹을 준비를 한다.",
+     "bundle_items": [
+      "텐트",
+      "버너",
+      "부탄가스",
+      "캠핑 의자",
+      "라면"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "텐트 숙박과 야외 조리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b3afbe21",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b05b1bdd",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "영유아가 있는 가구에서 창문 미세먼지 필터를 설치하고 측정기로 미세먼지 농도를 확인하며 외출용 마스크를 준비한다.",
+     "bundle_items": [
+      "마스크",
+      "창문 미세먼지 필터",
+      "미세먼지 측정기"
+     ]
+    },
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "영유아가 있는 집에서 전기난로로 실내를 따뜻하게 하고 초음파 가습기로 건조함에 대비한다.",
+     "bundle_items": [
+      "초음파 가습기",
+      "컨벡터 전기난로"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 차단과 측정, 실내 난방과 가습",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "256b8a32",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "현미밥, 냉동 닭가슴살, 브로콜리와 또띠아로 여러 끼를 미리 만들고 다회용 도시락 용기에 나눠 담아 둔다.",
+     "bundle_items": [
+      "현미밥",
+      "냉동 닭가슴살",
+      "브로콜리",
+      "또띠아",
+      "올리브오일",
+      "다회용 도시락 용기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여러 끼를 미리 조리해 소분",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "445b5d7a",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "도착 5일 뒤 금요일 생일에 맞춰 1인 가구에서 밀가루, 버터와 우유로 케이크를 굽고 짤주머니로 휘핑크림을 짜서 장식한다.",
+     "bundle_items": [
+      "밀가루",
+      "버터",
+      "휘핑크림",
+      "짤주머니",
+      "우유"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 케이크 만들기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "80e2226d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "536f74c6",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "트리 오너먼트로 집을 꾸미고 와인과 치즈, 카나페 크래커를 일회용 접시와 컵에 차려 크리스마스 모임을 준비한다.",
+     "bundle_items": [
+      "일회용 접시",
+      "트리 오너먼트",
+      "와인",
+      "치즈",
+      "일회용 컵",
+      "카나페 크래커"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "트리 장식과 와인 및 안주 준비",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "47d56323",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "집에서 테이블 캔들을 켜고 와인잔과 와인을 내놓으며 폭립과 스테이크, 버터를 곁들인 아스파라거스로 특별한 저녁을 차린다.",
+     "bundle_items": [
+      "테이블 캔들",
+      "폭립",
+      "와인",
+      "스테이크용 소고기",
+      "와인잔",
+      "버터",
+      "아스파라거스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "스테이크와 와인을 곁들인 식사",
+    "theme": "촛불을 켠 저녁 식사"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2c7a6a15",
+   "intents": [
+    {
+     "intent_id": "new_cat",
+     "intent_text": "고양이를 맞이하려고 화장실에 모래를 깔고 모래 삽을 갖추며 스크래처와 캣닙을 준비한다.",
+     "bundle_items": [
+      "스크래처",
+      "고양이 화장실",
+      "고양이 모래",
+      "모래 삽",
+      "캣닙"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "고양이 맞이",
+    "guests": null,
+    "activity": "고양이 화장실과 놀이 공간 마련",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cf962c7c",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "두 사람이 사는 집에서 도착 14일 뒤 일요일 생일을 맞아 치즈 케이크에 생일 초를 꽂고 와인, 꽃바구니와 선물 가방을 준비해 축하한다.",
+     "bundle_items": [
+      "선물 가방",
+      "꽃바구니",
+      "치즈 케이크",
+      "생일 초",
+      "와인"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "케이크와 와인, 꽃과 선물로 생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6683d4f6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9ccefee6",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "도착 11일 뒤 금요일 반려동물 입양에 맞춰 강아지 방석과 배변 패드를 놓고 밥그릇에 줄 사료를 준비한다.",
+     "bundle_items": [
+      "강아지 방석",
+      "배변 패드",
+      "강아지 밥그릇",
+      "강아지 사료"
+     ]
+    },
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "창문에 문풍지와 단열 뽁뽁이를 붙여 찬바람을 막고 탄소매트와 수면 양말로 잠자리를 따뜻하게 한다.",
+     "bundle_items": [
+      "창문 문풍지",
+      "탄소매트",
+      "단열 뽁뽁이",
+      "수면 양말"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "강아지 생활용품 마련과 창문 단열 및 방한",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "17cc5fa2",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "가족이 함께 먹을 소갈비와 잡채를 준비하고 과일 선물세트도 마련한다.",
+     "bundle_items": [
+      "소갈비",
+      "과일 선물세트",
+      "잡채"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "가족 모임",
+    "guests": null,
+    "activity": "갈비와 잡채 차림 및 과일 선물 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "033d0000",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 9일 뒤 토요일에 초등 자녀의 생일을 집에서 축하하려고 생일 배너를 달고 생일 초와 로봇 장난감 선물을 준비한다.",
+     "bundle_items": [
+      "생일 배너",
+      "생일 초",
+      "쇼핑백",
+      "로봇 장난감",
+      "마스킹 테이프"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 장식과 로봇 장난감 선물 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c7d46837",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "1인 가구에서 먼지떨이와 청소포로 집 안의 먼지를 걷어내고 유리 세정제와 스퀴지로 창유리를 닦는 대청소를 준비한다.",
+     "bundle_items": [
+      "먼지떨이",
+      "청소포",
+      "유리 세정제",
+      "유리창 스퀴지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "실내 먼지 제거와 창유리 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a3a7e11a",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "집에서 자고 갈 손님을 위해 공기 주입기로 에어매트리스를 펴고 담요와 커버를 씌운 여분 베개, 욕실 용품 세트를 준비한다.",
+     "bundle_items": [
+      "담요",
+      "공기 주입기",
+      "에어매트리스",
+      "여분 베개",
+      "베개 커버",
+      "욕실 용품 세트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 숙박",
+    "guests": null,
+    "activity": "손님 잠자리와 욕실용품 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0229118c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d610fad7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "428b3a06",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "당일 나들이에 가져갈 음식을 일회용 도시락 용기에 담아 아이스팩과 함께 소형 아이스박스에 넣고, 현장에서 쓸 수저와 피크닉 담요를 챙긴다.",
+     "bundle_items": [
+      "소형 아이스박스",
+      "일회용 수저",
+      "일회용 도시락 용기",
+      "아이스팩",
+      "피크닉 담요"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "나들이·소풍",
+    "guests": null,
+    "activity": "도시락을 싸서 야외에서 먹기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f270c6fd",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "403ad9dc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "995f0fef",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "도착 11일 뒤 목요일 연말 모임에 맞춰 집에 크리스마스 트리와 전구를 달고 나눔접시를 내어 샐러드, 포카치아, 스테이크와 와인을 준비한다.",
+     "bundle_items": [
+      "샐러드",
+      "포카치아",
+      "크리스마스 트리",
+      "와인",
+      "나눔접시",
+      "스테이크",
+      "트리 전구"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "연말 모임",
+    "guests": null,
+    "activity": "트리 장식과 연말 식사 준비",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c82b2143",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "집에서 박력분 반죽을 핸드 믹서와 실리콘 주걱으로 만들고 쿠키 커터와 머핀 컵을 써서 쿠키와 머핀을 굽는다.",
+     "bundle_items": [
+      "핸드 믹서",
+      "쿠키 커터",
+      "머핀 컵",
+      "박력분",
+      "실리콘 주걱"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "쿠키와 머핀 굽기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8d3cfc95",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "649ce13a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "feb1492d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f34aa3cb",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "두 사람이 사는 집에서 여름 더위에 대비해 선풍기를 쓰고 에어컨 필터를 교체하며 쿨매트와 아이스크림을 마련한다.",
+     "bundle_items": [
+      "선풍기",
+      "쿨매트",
+      "에어컨 필터",
+      "아이스크림"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "실내 냉방과 더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6aba5586",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "430ff8d7",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "도착 12일 뒤 수요일 김장 일정에 맞춰 절임배추와 배추김치 양념에 넣을 새우젓을 마련한다.",
+     "bundle_items": [
+      "절임배추",
+      "새우젓"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "절임배추와 양념 재료 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5fae195f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1ee5bf27",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "두 사람이 사는 집에 크리스마스 트리를 세워 장식볼을 달고 테이블 러너를 깐 뒤 치킨너겟, 파티 핑거푸드와 타코야키, 허브차와 샴페인을 준비한다.",
+     "bundle_items": [
+      "테이블 러너",
+      "치킨너겟",
+      "크리스마스 트리",
+      "트리 장식볼",
+      "파티 핑거푸드",
+      "타코야키",
+      "허브차",
+      "샴페인"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "트리 장식과 파티 음식 및 음료 준비",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6cd5ac68",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "도착 6일 뒤 월요일 캠핑 일정에 가져갈 야외 숙박용 베개를 챙긴다.",
+     "bundle_items": [
+      "캠핑 베개"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "캠핑 잠자리 용품 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4ff73d79",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "아이가 크레파스로 그리고 어린이 가위로 오리는 미술 놀이를 할 수 있게 준비한다.",
+     "bundle_items": [
+      "유아 크레파스",
+      "어린이 가위"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "아이 미술 놀이",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1104f0e7",
+   "intents": [],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "50a4dcc3",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "쿠키 생지를 써서 집에서 쿠키를 굽는다.",
+     "bundle_items": [
+      "쿠키 생지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "쿠키 굽기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7818a0bf",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b86fa209",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "19f6d41f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dcda1a80",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "16c9d704",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "아기에게 줄 분유를 탈 물을 데우기 위해 분유 포트를 마련한다.",
+     "bundle_items": [
+      "분유 포트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "분유 수유 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "981dd053",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "아기에게 젖을 물리기 편하도록 수유 브라를 마련한다.",
+     "bundle_items": [
+      "수유 브라"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "모유 수유 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8632b7b1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "eb638c6c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6d8438ab",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5371e3c5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "449c9e7f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
