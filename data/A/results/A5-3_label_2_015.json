@@ -1,0 +1,858 @@
+{
+ "job_id": "A5-3_label_2_015",
+ "labels": [
+  {
+   "case_ref": "d7fd0e0c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0d62fe9f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3cfc2fa3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9b045632",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "초등 자녀의 생일을 집에서 축하하려고 식탁보를 깔고 파티 장식과 풍선을 준비하며, 로봇 장난감을 선물로 포장하고 루미큐브를 놀이로 마련한다.",
+     "bundle_items": [
+      "루미큐브",
+      "파티 장식 세트",
+      "식탁보",
+      "선물 포장지",
+      "로봇 장난감",
+      "풍선 펌프"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 파티와 선물·보드게임 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "10bda5e0",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "도착 9일 뒤 화요일에 방문하는 손님을 집에서 맞이하려고 손님용 슬리퍼를 갖추고, 곱창과 닭봉, 옥수수수염차와 대추차를 마련한다.",
+     "bundle_items": [
+      "옥수수수염차",
+      "냉동곱창",
+      "닭봉",
+      "대추차",
+      "손님용 슬리퍼"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "방문 손님",
+    "activity": "집에서 음식과 차 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1c087c42",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "950f4753",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "맞벌이 여부가 확인되지 않은 2인 가구에서 밥과 닭가슴살, 양배추 등으로 여러 끼를 미리 만들어 유리 밀폐용기에 나눠 담고 식품 라벨을 붙여 보관한다.",
+     "bundle_items": [
+      "양배추",
+      "전기밥솥",
+      "식품 라벨",
+      "유리 밀폐용기",
+      "닭가슴살"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여러 끼니를 조리해 소분하고 라벨을 붙여 보관",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fb7de8db",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "33ccc33f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6eb483f9",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "치킨과 치킨무, 콜라를 차려 놓고 응원 수건과 응원 풍선을 준비해 화면으로 경기를 보며 응원한다.",
+     "bundle_items": [
+      "콜라",
+      "응원 수건",
+      "응원 풍선",
+      "치킨무",
+      "치킨"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "치킨을 먹으며 경기 관람과 응원",
+    "theme": "스포츠 응원"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6bc24555",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "대학생이 집에서 시험을 준비할 수 있도록 스탠드와 독서대로 공부 자리를 갖추고, 수험서와 필기구, 형광펜을 마련한다.",
+     "bundle_items": [
+      "스탠드",
+      "필기구",
+      "독서대",
+      "형광펜",
+      "수험서"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "수험 공부 환경 마련",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8bcc90a5",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "도착 11일 뒤 목요일 시험에 대비해 수험서와 영어 사전으로 공부하고, 공부 타이머로 시간을 관리하며 형광펜과 바인더로 공부 내용을 정리한다.",
+     "bundle_items": [
+      "형광펜",
+      "영어 사전",
+      "수험서",
+      "바인더",
+      "공부 타이머"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "시간을 재며 수험 공부하고 자료 정리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f4ff3e42",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9b8d2453",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "17e619ec",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b7e1551f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6adf2a92",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8d9c6ad3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cf158951",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "계절 옷을 정리하면서 보관할 옷은 압축팩에 넣고, 꺼내 입을 옷은 슬림 옷걸이에 걸며 방습제로 옷장 습기를 관리한다.",
+     "bundle_items": [
+      "옷 압축팩",
+      "슬림 옷걸이",
+      "방습제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "옷을 교체하고 압축팩과 옷걸이로 정리·보관",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b1ecd8f2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "55a9f40e",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "집에서 자고 갈 손님을 위해 에어매트리스와 베개로 잠자리를 마련하고, 손님용 슬리퍼와 수건, 비누를 갖춘다.",
+     "bundle_items": [
+      "여행용 비누",
+      "손님용 슬리퍼",
+      "수건",
+      "베개",
+      "에어매트리스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 숙박",
+    "guests": "숙박 손님",
+    "activity": "손님용 잠자리와 세면용품 마련",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6b091163",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7914e630",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a4af91cd",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "더운 날 집에서 쿨매트를 깔아 쉴 때 시원하게 지낸다.",
+     "bundle_items": [
+      "쿨매트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "쿨매트로 더위에 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b1909d4c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a1dd9fc3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1c132663",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "267f446c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "763762bc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ff563c94",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "고등학생 자녀가 독서대에 수능 기출문제집을 놓고 영어 사전을 참고하며, 필기구와 형광펜, 포스트잇으로 표시하고 틀린 문제를 오답노트에 정리한다.",
+     "bundle_items": [
+      "오답노트",
+      "필기구",
+      "독서대",
+      "형광펜",
+      "포스트잇",
+      "수능 기출문제집",
+      "영어 사전"
+     ]
+    },
+    {
+     "intent_id": "school_start",
+     "intent_text": "고등학생 자녀가 학교에서 신을 실내화와 이를 들고 다닐 실내화 주머니를 갖춘다.",
+     "bundle_items": [
+      "실내화",
+      "실내화 주머니"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "고등학생 자녀의 수능 공부와 학교생활 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1f50ab38",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "도착 12일 뒤 수요일 크리스마스에 맞춰 초등 자녀가 있는 가족이 집에 트리를 세우고 전구와 오너먼트를 달아 꾸미며, 함께 먹을 치킨을 마련한다.",
+     "bundle_items": [
+      "크리스마스 트리",
+      "전구 장식",
+      "오너먼트",
+      "치킨"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "집에 트리를 꾸미고 가족과 치킨을 먹으며 크리스마스를 보냄",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "edfe0736",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "도착 7일 뒤 일요일 시험을 앞두고 고등학생 자녀가 독서대에 수험서를 놓고 포스트잇으로 학습 내용을 표시하며, 공부 중 먹을 컵밥과 에너지바를 마련한다.",
+     "bundle_items": [
+      "독서대",
+      "수험서",
+      "컵밥",
+      "에너지바",
+      "포스트잇"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "집에서 수험 공부를 하고 간편식과 간식을 챙김",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b3b1be99",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "집에 리스 고리로 크리스마스 리스를 걸고, 로스트 치킨과 와인잔에 따를 스파클링 와인을 마련해 크리스마스 분위기의 식사를 준비한다.",
+     "bundle_items": [
+      "스파클링 와인",
+      "크리스마스 리스",
+      "와인잔",
+      "리스 고리",
+      "로스트 치킨"
+     ]
+    },
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "고무장갑을 끼고 걸레와 먼지떨이로 집 안을 닦으며, 주방 세제와 욕실 세제로 주방과 욕실을 함께 청소한다.",
+     "bundle_items": [
+      "주방 세제",
+      "걸레",
+      "먼지떨이",
+      "욕실 세제",
+      "고무장갑"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "집 안 여러 곳 청소, 크리스마스 리스 장식과 식사 준비",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d6deb476",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fa65e76f",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "습도계로 집 안 습도를 확인하고, 신발 건조기로 젖은 신발을 말릴 수 있게 습기에 대비한다.",
+     "bundle_items": [
+      "습도계",
+      "신발 건조기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "실내 습도 확인과 젖은 신발 건조",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cd173714",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "크로와상 생지를 집에서 구워 크로와상을 만든다.",
+     "bundle_items": [
+      "크로와상 생지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집에서 크로와상 굽기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7bcf8f8e",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "계절에 맞게 옷과 침구를 정리하고, 옷은 옷걸이에 걸고 이불은 이불 보관함에 넣는다.",
+     "bundle_items": [
+      "옷걸이",
+      "이불 보관함"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "옷과 이불 정리·보관",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c2f6c4fc",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "당일 나들이에서 먹을 것을 피크닉 가방과 아이스팩을 넣은 소형 아이스박스에 챙기고, 야외에 앉을 피크닉 담요와 반려견 물그릇을 마련한다.",
+     "bundle_items": [
+      "피크닉 담요",
+      "아이스팩",
+      "피크닉 가방",
+      "반려견 물그릇",
+      "소형 아이스박스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "나들이·소풍",
+    "guests": null,
+    "activity": "야외에서 먹을 것과 앉을 자리 마련",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2cd117c5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3bf0c3d7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "404fc2b9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b1ed774d",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "빗자루세트와 로봇청소기 물걸레 패드로 집 안 바닥을 쓸고 닦으며, 욕실 청소솔로 욕실을 청소하고 산소계 표백제로 세탁물의 얼룩을 관리한다.",
+     "bundle_items": [
+      "산소계 표백제",
+      "빗자루세트",
+      "로봇청소기 물걸레 패드",
+      "욕실 청소솔"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집 안 바닥과 욕실 청소, 세탁물 얼룩 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "494b3bef",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f71b86aa",
+   "intents": [
+    {
+     "intent_id": "wfh_start",
+     "intent_text": "직장인이 집에서 일할 수 있도록 모니터암으로 모니터를 고정하고 HDMI 케이블로 연결하며, 발받침과 의자 쿠션을 갖춰 컴퓨터 작업 자리를 마련한다.",
+     "bundle_items": [
+      "발받침",
+      "HDMI 케이블",
+      "모니터암",
+      "의자 쿠션"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집에서 컴퓨터로 일할 자리 마련",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fa89de01",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4ca0c514",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "도착 8일 뒤 일요일 친구 모임을 앞두고 집에 손님용 슬리퍼를 두고, 새우와 아이스샌드, 뻥튀기를 마련해 친구들을 대접한다.",
+     "bundle_items": [
+      "아이스샌드",
+      "뻥튀기",
+      "새우",
+      "손님용 슬리퍼"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "친구 모임",
+    "guests": "친구들",
+    "activity": "집에서 음식과 간식 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e9a970bf",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f4d68476",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5008c534",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f6a5835e",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "도착 6일 뒤 토요일 캠핑을 위해 로프로 타프를 설치할 준비를 하고, 화로대에 숯과 착화제로 불을 피울 장비와 야외에서 잘 에어매트리스를 챙긴다.",
+     "bundle_items": [
+      "로프",
+      "타프",
+      "숯",
+      "화로대",
+      "착화제",
+      "에어매트리스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "타프 설치, 화로 준비, 야외 잠자리 마련",
+    "theme": null
+   },
+   "alternatives": [
+    "guest_overnight"
+   ]
+  },
+  {
+   "case_ref": "14fc386d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "797fe4c5",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "제사용 초와 향을 마련하고, 동태살과 계란, 부침가루로 동태전을 부치며 더덕도 준비해 제사상을 차린다.",
+     "bundle_items": [
+      "계란",
+      "동태살",
+      "제사용 초",
+      "제사용 향",
+      "부침가루",
+      "더덕"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "제사",
+    "guests": null,
+    "activity": "제사용 초와 향을 마련하고 제사 음식 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a80ba356",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
