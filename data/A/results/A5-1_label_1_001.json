@@ -1,0 +1,982 @@
+{
+ "job_id": "A5-1_label_1_001",
+ "labels": [
+  {
+   "case_ref": "ecff471e",
+   "intents": [
+    {
+     "intent_id": "anniversary_dinner",
+     "intent_text": "도착 3일 뒤 토요일 기념일에 부부나 커플이 집에서 테이블 캔들을 켜고 와인잔을 차려 둘만의 저녁을 보낸다.",
+     "bundle_items": [
+      "와인잔",
+      "테이블 캔들"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "기념일",
+    "guests": null,
+    "activity": "둘이 집에서 기념일 저녁 식사",
+    "theme": "촛불을 곁들인 기념일 식탁"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e05adb08",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a8739b7a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d8003957",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "집에서 초코 케이크 믹스와 우유, 달걀로 케이크를 만들고 생일 초와 배너를 더해 생일을 축하한다.",
+     "bundle_items": [
+      "우유",
+      "초코 케이크 믹스",
+      "생일 초",
+      "달걀",
+      "생일 배너"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "초코 케이크를 만들어 생일 축하",
+    "theme": "생일 배너와 초를 곁들인 생일 축하"
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "5c609735",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "극세사 이불과 전기요로 잠자리를 따뜻하게 하고, 온습도계로 실내 상태를 살피며 필터를 갖춘 가열식 가습기로 겨울철 건조에 대비한다.",
+     "bundle_items": [
+      "극세사 이불",
+      "가습기 필터",
+      "온습도계",
+      "전기요",
+      "가열식 가습기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "잠자리를 보온하고 실내 습도를 관리",
+    "theme": "겨울 추위·건조 대비"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3b53ef19",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "실내건조 세탁세제와 섬유유연제로 실내 빨래를 관리하고, 고무장갑과 청소 솔을 써서 욕실의 곰팡이를 없애고 배수구를 정리한다.",
+     "bundle_items": [
+      "욕실 곰팡이 제거제",
+      "수챗구멍 거름망",
+      "실내건조 세탁세제",
+      "청소 솔",
+      "섬유유연제",
+      "고무장갑"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "빨래를 실내에서 말리고 욕실 곰팡이와 배수구를 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2aef5989",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "집에서 탁상용 선풍기를 틀어 더위를 식힐 준비를 한다.",
+     "bundle_items": [
+      "탁상용 선풍기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "탁상용 선풍기로 더위 식히기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0c3c671e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d9b70a63",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "집에 요가매트를 깔고 운동 장갑과 아령, 튜빙 밴드로 운동을 시작하며 체중계로 체중을 확인한다.",
+     "bundle_items": [
+      "요가매트",
+      "운동 장갑",
+      "아령",
+      "체중계",
+      "튜빙 밴드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집에서 아령과 밴드로 운동하고 체중 확인",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8bf5a22d",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "쿨매트로 몸을 시원하게 하고 에어컨을 청소해 더위에 대비한다.",
+     "bundle_items": [
+      "쿨매트",
+      "에어컨 청소 스프레이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "쿨매트 사용과 에어컨 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d9a29e9b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "94b39be6",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "여권 케이스와 여행 가이드북을 챙기고, 보조배터리와 칫솔 세트를 여행용 파우치와 함께 꾸려 여행을 떠날 준비를 한다.",
+     "bundle_items": [
+      "여권 케이스",
+      "보조배터리",
+      "여행 가이드북",
+      "칫솔 세트",
+      "여행용 파우치"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여권과 여행 안내책, 세면도구 등 여행 짐 챙기기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f191c24a",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 14일 뒤 토요일 생일에 맞춰 초등 자녀의 생일 현수막과 테이블 러너로 집을 꾸미고, 풍선을 불 준비를 하며 블록 장난감을 포장한다.",
+     "bundle_items": [
+      "생일 현수막",
+      "풍선 펌프",
+      "테이블 러너",
+      "블록 장난감",
+      "포장지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "초등 자녀 생일 파티 장식과 선물 준비",
+    "theme": "생일 현수막과 풍선"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "533d5355",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "초등 자녀의 생일을 맞아 집을 가랜드와 생일 파티 세트로 꾸미고, 생일 초와 컵케이크, 종이 접시, 스파클링 주스에 비눗방울 놀이와 포장할 레고 블록 선물을 준비한다.",
+     "bundle_items": [
+      "파티 컵케이크",
+      "레고 블록",
+      "가랜드",
+      "종이 접시",
+      "스파클링 주스",
+      "생일 파티 세트",
+      "비눗방울",
+      "선물 포장지",
+      "생일 초"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "초등 자녀 생일 파티에서 컵케이크와 주스를 내고 비눗방울 놀이와 선물을 준비",
+    "theme": "가랜드로 꾸민 아이 생일 파티"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "950ebc3b",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "야외에서 자고 오는 캠핑을 위해 돔 텐트와 그라운드 시트로 잠자리를 갖추고 랜턴, 캠핑 의자, 코펠과 일회용 수저를 챙긴다.",
+     "bundle_items": [
+      "랜턴",
+      "캠핑 의자",
+      "그라운드 시트",
+      "코펠",
+      "일회용 수저",
+      "돔 텐트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "텐트를 설치하고 야외에서 조리하고 숙박",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f4261fb8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "094dc2d6",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "로봇청소기 물걸레로 바닥을 닦고 배수구를 세정하며 솔로 신발을 씻는 등 집안 청소를 한꺼번에 한다.",
+     "bundle_items": [
+      "로봇청소기 물걸레",
+      "신발세척솔",
+      "배수구 세정제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "바닥과 배수구를 청소하고 신발 세척",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "06d835e8",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "스팀 청소기와 걸레로 집안을 닦고 주방 세정제와 곰팡이 제거제, 청소 솔로 주방과 곰팡이가 핀 곳을 집중 청소한다.",
+     "bundle_items": [
+      "스팀 청소기",
+      "주방 세정제",
+      "곰팡이 제거제",
+      "걸레",
+      "청소 솔"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "스팀 청소와 주방 세정, 곰팡이 제거",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9bea478a",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "도착 14일 뒤 일요일 캠핑에 맞춰 돔 텐트와 타프를 설치하고 사계절 침낭과 캠핑 매트로 잠자리를 마련할 수 있도록 손전등과 장비를 챙긴다.",
+     "bundle_items": [
+      "사계절 침낭",
+      "손전등",
+      "캠핑 매트",
+      "돔 텐트",
+      "압축 파우치",
+      "타프"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "텐트와 타프 설치, 야외 잠자리 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "trip_away"
+   ]
+  },
+  {
+   "case_ref": "dcbdff0e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "214fa593",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "96053ec6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "881f7d55",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "초대장을 마련해 집으로 손님을 부르고 와인잔을 준비해 음료를 대접한다.",
+     "bundle_items": [
+      "와인잔",
+      "초대장"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 초대",
+    "guests": null,
+    "activity": "초대장을 마련하고 손님에게 낼 잔 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ee5adeab",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "도착 8일 뒤 월요일 캠핑에 맞춰 캠핑 랜턴과 테이블을 챙기고, 부탄가스로 야외에서 조리할 수 있도록 종이컵과 마시멜로, 곤약젤리도 준비한다.",
+     "bundle_items": [
+      "캠핑 랜턴",
+      "종이컵",
+      "마시멜로",
+      "캠핑 테이블",
+      "부탄가스",
+      "곤약젤리"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "캠핑 테이블과 조명, 야외 조리용 연료와 간식 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "41dc1872",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "창문 방진망으로 들어오는 먼지를 줄이고 공기청정기 필터를 교체하며 물걸레 청소포로 실내에 쌓인 먼지를 닦는다.",
+     "bundle_items": [
+      "물걸레 청소포",
+      "공기청정기 필터",
+      "창문 방진망"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "창문 방진망과 공기청정기 필터로 실내 먼지 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3063b67d",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "집에 손님을 불러 파티 플래터에 치즈와 크래커를 차리고 와인과 종이컵을 준비해 대접한다.",
+     "bundle_items": [
+      "치즈",
+      "크래커",
+      "와인",
+      "종이컵",
+      "파티 플래터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "홈파티",
+    "guests": null,
+    "activity": "치즈와 크래커를 플래터에 담아 와인과 함께 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5b51b66f",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "집에서 테이블 매트를 깔고 와인 오프너와 와인잔을 갖춰 와인과 소주를 치즈와 함께 즐긴다.",
+     "bundle_items": [
+      "테이블 매트",
+      "와인 오프너",
+      "와인",
+      "와인잔",
+      "치즈",
+      "소주"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집에서 치즈를 곁들여 술 마시기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "45a7d609",
+   "intents": [
+    {
+     "intent_id": "kids_vacation",
+     "intent_text": "방학 동안 아이가 집에서 방학 학습지를 풀고 색연필과 가위로 만들기 키트를 완성하도록 과자와 블랙베리를 간식으로 마련한다.",
+     "bundle_items": [
+      "블랙베리",
+      "색연필",
+      "과자",
+      "만들기 키트",
+      "방학 학습지",
+      "가위"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "방학",
+    "guests": null,
+    "activity": "방학 학습지를 풀고 만들기 활동과 간식 즐기기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ad17edb3",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "배수구를 세정하고 싱크대 거름망을 정리하며, 변기세정블록으로 화장실을 관리하고 청소기 헤파필터도 챙겨 집 안 여러 곳을 청소한다.",
+     "bundle_items": [
+      "배수구 세정제",
+      "싱크대 거름망",
+      "변기세정블록",
+      "청소기 헤파필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "싱크대와 배수구, 변기를 청소하고 청소기 필터 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9362f27c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "83dcf75f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a5439960",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3690a467",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "도착 5일 뒤 일요일 출장에 맞춰 짐을 압축 파우치에 정리해 기내용 캐리어에 넣고 떠날 준비를 한다.",
+     "bundle_items": [
+      "압축 파우치",
+      "기내용 캐리어"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "출장",
+    "guests": null,
+    "activity": "출장 짐을 압축 파우치와 기내용 캐리어에 꾸리기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3ce24e50",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "욕실 바닥솔로 욕실을 문질러 닦고 세탁조 세정제로 세탁기 내부를 청소한다.",
+     "bundle_items": [
+      "욕실 바닥솔",
+      "세탁조 세정제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "욕실 바닥과 세탁조 청소",
+    "theme": null
+   },
+   "alternatives": [
+    "summer_heat"
+   ]
+  },
+  {
+   "case_ref": "d0f99a5a",
+   "intents": [
+    {
+     "intent_id": "moving_in",
+     "intent_text": "새집증후군제거제를 써서 입주할 집의 실내 환경을 정비한다.",
+     "bundle_items": [
+      "새집증후군제거제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "새집 입주",
+    "guests": null,
+    "activity": "새집의 실내 환경 정비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "31309f3a",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "도착 4일 뒤 일요일 반려동물 입양에 맞춰 강아지 사료와 실내 배변 패드를 마련하고 산책에 쓸 하네스와 리드줄, 배변 봉투를 챙긴다.",
+     "bundle_items": [
+      "배변 봉투",
+      "하네스",
+      "강아지 사료",
+      "리드줄",
+      "배변 패드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "입양할 강아지의 먹이와 배변용품, 산책용품 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8cf16547",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "집에서 어른의 생일을 축하하려고 테이블 매트를 깔고 치즈 케이크에 생일 초를 꽂아 성냥으로 불을 붙이며 레드 와인과 장미 꽃다발, 선물 상자를 준비한다.",
+     "bundle_items": [
+      "선물 상자",
+      "레드 와인",
+      "성냥",
+      "치즈 케이크",
+      "테이블 매트",
+      "생일 초",
+      "장미 꽃다발"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "치즈 케이크에 생일 초를 켜고 와인과 꽃, 선물로 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9f128941",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "합격엿을 마련해 시험을 치르는 사람의 합격을 응원한다.",
+     "bundle_items": [
+      "합격엿"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "합격을 기원하며 합격엿 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5de376c1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "65e09224",
+   "intents": [
+    {
+     "intent_id": "kids_vacation",
+     "intent_text": "초등 자녀가 방학 일기장을 쓰고 색연필로 그림을 그리며 비치볼과 물총으로 놀 수 있도록 아이스크림도 간식으로 마련한다.",
+     "bundle_items": [
+      "비치볼",
+      "방학 일기장",
+      "아이스크림",
+      "물총",
+      "색연필"
+     ]
+    },
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "실내건조 세제와 세탁망, 건조기 시트로 빨래를 관리하고 고무장갑을 끼고 곰팡이 제거제로 집 안의 곰팡이를 없앤다.",
+     "bundle_items": [
+      "고무장갑",
+      "실내건조 세제",
+      "곰팡이 제거제",
+      "건조기 시트",
+      "세탁망"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "방학",
+    "guests": null,
+    "activity": "초등 자녀의 일기 쓰기와 물놀이를 준비하고 빨래 건조와 곰팡이 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6fb0c41d",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "도착 3일 뒤 금요일 대청소에 맞춰 고무장갑을 끼고 욕실 세제와 수세미, 스퀴지로 욕실을 닦고 배수구 클리너로 배수구를 청소한다.",
+     "bundle_items": [
+      "욕실 세제",
+      "스퀴지",
+      "고무장갑",
+      "배수구 클리너",
+      "수세미"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "욕실과 배수구 집중 청소",
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "a4e963dd",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4d36dc16",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "집에 파티 커튼을 걸고 산타 모자를 써서 크리스마스 파티 분위기를 낸다.",
+     "bundle_items": [
+      "파티 커튼",
+      "산타 모자"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "파티 커튼으로 꾸미고 산타 모자 착용",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d55d5b86",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cc6678cf",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e41875f5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3ca1d5f9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e5097819",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cd29c0ef",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "집에서 밀가루와 버터, 우유로 반죽을 만들어 굽고 짤주머니로 휘핑크림을 짜서 장식한다.",
+     "bundle_items": [
+      "밀가루",
+      "버터",
+      "휘핑크림",
+      "짤주머니",
+      "우유"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집에서 반죽을 굽고 휘핑크림으로 장식",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9d8af483",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "60f4e315",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "rainy_season"
+   ]
+  },
+  {
+   "case_ref": "34c19025",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 다음 날인 토요일 생일에 영유아 자녀를 위해 집을 풍선으로 꾸미고, 케이크에 생일 초를 꽂고 고깔모자와 손님에게 줄 답례품 봉투를 준비한다.",
+     "bundle_items": [
+      "케이크",
+      "생일 초",
+      "고깔모자",
+      "풍선",
+      "답례품 봉투"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "케이크로 아이 생일을 축하하고 답례품을 준비",
+    "theme": "풍선과 고깔모자로 꾸민 아이 생일 파티"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d7d048d5",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "도착 12일 뒤 수요일 크리스마스에 맞춰 초등 자녀가 있는 집에 크리스마스 트리를 세우고 전구 장식과 오너먼트로 꾸민다.",
+     "bundle_items": [
+      "크리스마스 트리",
+      "전구 장식",
+      "오너먼트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "크리스마스 트리에 전구와 오너먼트 달기",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  }
+ ]
+}
