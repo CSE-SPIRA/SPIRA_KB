@@ -1,0 +1,877 @@
+{
+ "job_id": "A5-2_label_1_014",
+ "labels": [
+  {
+   "case_ref": "4064e98d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "01f4d9c5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2f82180d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4c962619",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "강아지를 처음 맞이하며 배변판·배변패드와 안전문으로 강아지가 지낼 공간과 배변 환경을 마련한다",
+     "bundle_items": [
+      "강아지 배변판",
+      "강아지 안전문",
+      "배변패드",
+      "안전문 확장패널"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "강아지와 함께 살 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "06734343",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "도착 4일 뒤 수요일 가족 모임에 맞춰, 찜용 소갈비와 갈비 양념으로 음식을 만들고 앞접시와 배 선물세트를 준비해 가족을 대접한다",
+     "bundle_items": [
+      "찜용 소갈비",
+      "갈비 양념",
+      "앞접시",
+      "배 선물세트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "가족 모임",
+    "guests": "가족",
+    "activity": "갈비찜 식사 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0168273f",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "도착 7일 뒤 금요일 대청소 일정에 맞춰, 얼룩 제거제·유리창 닦이·카펫 청소기로 집 안 여러 곳을 한꺼번에 청소한다",
+     "bundle_items": [
+      "얼룩 제거제",
+      "유리창 닦이",
+      "카펫 청소기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "집 안 여러 곳 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e646faf8",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "이불 압축팩과 펌프, 옷 행거, 유아 옷걸이로 옷과 이불을 정리·보관하며 계절 옷·이불을 바꾼다",
+     "bundle_items": [
+      "압축팩 펌프",
+      "이불 압축팩",
+      "옷 행거",
+      "유아 옷걸이",
+      "이불 제습제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "옷·이불 정리와 압축 보관",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c664d912",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "공기청정기 필터를 교체하고 KF94 마스크와 보관함을 갖춰 미세먼지에 대비해 실내 공기와 외출을 챙긴다",
+     "bundle_items": [
+      "공기청정기 헤파 필터",
+      "공기청정기 탈취 필터",
+      "KF94 새부리형 마스크",
+      "마스크 보관함"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "23a3f420",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "도착 7일 뒤 금요일 대청소 일정에 맞춰, 카펫 스폿 클리너와 바닥 세정제로 집 안을 청소한다",
+     "bundle_items": [
+      "카펫 스폿 클리너",
+      "바닥 세정제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "카펫·바닥 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ddff5545",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "24af0fe2",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "도착 8일 뒤 수요일 손님 방문에 맞춰, 이불·베개·침대 패드와 양치컵·칫솔 치약 세트로 손님이 하룻밤 자고 갈 잠자리와 씻을 거리를 마련한다",
+     "bundle_items": [
+      "차렵이불",
+      "베개",
+      "침대 패드",
+      "양치컵",
+      "칫솔 치약 세트",
+      "사각 침낭",
+      "자충 매트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "집에서 숙박",
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "d8f0154c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "98804050",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "공기청정기 헤파·탈취 필터를 교체하고 KF94 마스크와 케이스를 갖춰 미세먼지에 대비한다",
+     "bundle_items": [
+      "공기청정기 헤파 필터",
+      "공기청정기 탈취 필터",
+      "KF94 마스크",
+      "마스크 케이스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "51708cf3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a7751c73",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "냉감 매트와 인견 베갯잇을 들이고 에어컨 필터와 세정제로 에어컨을 정비해 여름 더위를 식힌다",
+     "bundle_items": [
+      "냉감 매트",
+      "인견 베갯잇",
+      "에어컨 세정제",
+      "벽걸이 에어컨 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여름 더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "101f1142",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "이동식 냉풍기와 냉매팩, 벽걸이 선풍기와 벽면 브래킷을 설치해 여름 더위를 식힌다",
+     "bundle_items": [
+      "이동식 냉풍기",
+      "냉풍기 냉매팩",
+      "벽걸이 선풍기",
+      "벽면 브래킷"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여름 더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "882f78fe",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "도착 4일 뒤 일요일 시험에 맞춰, 기출문제집·독서대·공부 타이머·형광펜으로 집중해서 공부할 환경을 갖춘다",
+     "bundle_items": [
+      "기출문제집",
+      "접이식 독서대",
+      "공부 타이머",
+      "형광펜"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "시험 공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e3450fee",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b6469246",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "도착 7일 뒤 화요일 캠핑 일정에 맞춰, 돔 텐트·에어매트리스·그라운드시트와 버너·코펠·이소가스로 야외 캠핑을 준비한다",
+     "bundle_items": [
+      "돔 텐트",
+      "에어매트리스",
+      "그라운드시트",
+      "이소가스 버너",
+      "이소가스",
+      "캠핑 코펠"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "야외 캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0f230a1a",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "요가매트·덤벨·폼롤러를 갖춰 집에서 운동을 새로 시작한다",
+     "bundle_items": [
+      "요가매트",
+      "덤벨",
+      "폼롤러"
+     ]
+    },
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "제습제·곰팡이 제거제·제습기 필터로 장마철 습기와 곰팡이에 대비한다",
+     "bundle_items": [
+      "제습제",
+      "곰팡이 제거제",
+      "제습기 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝과 습기 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "168e301e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0acafe93",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "79495566",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "38dd06c1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ac7e5284",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "10d6cace",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "도착 5일 뒤 월요일 크리스마스에 맞춰, 탁상용 트리·트리 전구·미니 오너먼트로 집을 꾸미고 로스트 치킨과 그레이비 소스, 감자로 크리스마스 식사를 준비한다",
+     "bundle_items": [
+      "탁상용 트리",
+      "트리 전구",
+      "미니 오너먼트",
+      "로스트 치킨",
+      "그레이비 소스",
+      "감자"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "집 장식과 크리스마스 식사",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8abfc536",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "도착 1일 뒤 수요일 캠핑 일정에 맞춰, 돔 텐트·그라운드시트·캠핑 테이블·코펠·수저와 보냉 도시락 가방으로 야외 캠핑을 준비한다",
+     "bundle_items": [
+      "돔 텐트",
+      "그라운드시트",
+      "팩 망치",
+      "캠핑 테이블",
+      "캠핑 코펠",
+      "캠핑 수저",
+      "보냉 도시락 가방"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "야외 캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cf214206",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b939bcaf",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "32730ec9",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "줄넘기·요가매트·덤벨을 갖춰 집에서 운동을 새로 시작한다",
+     "bundle_items": [
+      "줄넘기",
+      "요가매트",
+      "덤벨"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "운동",
+    "guests": null,
+    "activity": "집에서 운동",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "719ea7ae",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b246367c",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "도착 5일 뒤 수요일 생일 일정에 맞춰, 치즈케이크와 숫자 초, 케이크 칼, 디저트 접시로 집에서 생일을 축하한다",
+     "bundle_items": [
+      "치즈케이크",
+      "숫자 초",
+      "성냥",
+      "케이크 칼",
+      "디저트 접시"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "케이크로 생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9cba8e1e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "db8fe31d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ab306fa6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9d734f74",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "38116b9d",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "탄소 전기요와 커버를 들이고 모헤어 문풍지로 외풍을 막아 겨울 추위에 대비한다",
+     "bundle_items": [
+      "탄소 전기요",
+      "전기요 커버",
+      "모헤어 문풍지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "겨울 추위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dc22dc33",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ad64b763",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7bcaa6a5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "240446df",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "타워형 냉풍기를 들이고 이동식 에어컨 필터와 에어컨 세정제로 에어컨을 정비해 여름 더위를 식힌다",
+     "bundle_items": [
+      "타워형 냉풍기",
+      "이동식 에어컨 필터",
+      "에어컨 세정제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여름 더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5a9f3fa6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "63e2567c",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "휴대용 미세먼지 측정기와 어린이 KF94 마스크, 마스크 스트랩을 갖춰 초등 자녀의 외출을 포함해 미세먼지에 대비한다",
+     "bundle_items": [
+      "휴대용 미세먼지 측정기",
+      "측정기 파우치",
+      "어린이 KF94 마스크",
+      "마스크 스트랩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "780afa7c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "wfh_start"
+   ]
+  },
+  {
+   "case_ref": "740b74b1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "01233037",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "도착 1일 뒤 토요일 김장 일정에 맞춰, 절임배추·고춧가루·마늘과 김장 매트, 대용량 통으로 겨울 김치를 한꺼번에 담근다",
+     "bundle_items": [
+      "절임배추",
+      "고춧가루",
+      "마늘",
+      "김장 매트",
+      "대용량 통"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김치 담그기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1eed31f8",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "캐리어·여행용 압축 파우치·여권 지갑·수하물 태그·세탁물 주머니를 챙겨 여행을 떠나 며칠 집을 비운다",
+     "bundle_items": [
+      "캐리어",
+      "여행용 압축 파우치",
+      "여권 지갑",
+      "수하물 태그",
+      "세탁물 주머니"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여행 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5b1fc895",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9deac08b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e29e5549",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "접이식 돗자리와 고정핀, 샌드위치, 아이스팩을 넣은 보냉 도시락 가방을 챙겨 당일 나들이를 간다",
+     "bundle_items": [
+      "접이식 돗자리",
+      "돗자리 고정핀",
+      "샌드위치",
+      "보냉 도시락 가방",
+      "아이스팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "나들이 도시락과 돗자리 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9769ea7f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "new_cat",
+    "exam_focus"
+   ]
+  },
+  {
+   "case_ref": "28e83898",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "05c9a4fa",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "도착 6일 뒤 월요일 가족 모임에 맞춰, 불고기용 소고기와 불고기 양념으로 식사를 차리고 앞접시와 배 선물세트, 선물 보자기를 준비해 가족을 대접한다",
+     "bundle_items": [
+      "불고기용 소고기",
+      "불고기 양념",
+      "앞접시",
+      "배 선물세트",
+      "선물 보자기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "가족 모임",
+    "guests": "가족",
+    "activity": "불고기 식사 대접",
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
