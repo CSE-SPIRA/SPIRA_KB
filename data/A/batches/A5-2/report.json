@@ -1,0 +1,190 @@
+{
+ "metrics": {
+  "cases": 1000,
+  "items": {
+   "none_ratio": {
+    "value": 0.674,
+    "target": [
+     0.6,
+     0.75
+    ],
+    "ok": true
+   },
+   "calendar_shortcut": {
+    "value": 0.007109873434713583,
+    "target": [
+     0,
+     0.05
+    ],
+    "ok": true,
+    "by_type": {
+     "A": {
+      "diff": 0.006172839506172839,
+      "unrelated": 162,
+      "no_calendar": 288
+     },
+     "B": {
+      "diff": -0.016704740148486552,
+      "unrelated": 68,
+      "no_calendar": 103
+     },
+     "C": {
+      "diff": 0.08181818181818179,
+      "unrelated": 10,
+      "no_calendar": 22
+     },
+     "D": {
+      "diff": 0.02232327408019842,
+      "unrelated": 41,
+      "no_calendar": 59
+     },
+     "E": {
+      "diff": 0.04761904761904767,
+      "unrelated": 7,
+      "no_calendar": 21
+     },
+     "W": {
+      "diff": -0.0008944543828264678,
+      "unrelated": 26,
+      "no_calendar": 43
+     }
+    }
+   },
+   "label_agreement": {
+    "value": 0.931,
+    "target": [
+     0.85,
+     0.97
+    ],
+    "ok": true
+   },
+   "b_recall": {
+    "value": 0.844,
+    "target": [
+     0.85,
+     1
+    ],
+    "ok": false
+   },
+   "w_seen": {
+    "value": 0.55,
+    "target": [
+     0.3,
+     0.7
+    ],
+    "ok": true
+   },
+   "per_intent": {
+    "value": 2,
+    "low": [
+     "kids_playdate",
+     "moving_in"
+    ],
+    "ok": false
+   },
+   "checks": {
+    "value": 1,
+    "total": 120,
+    "ok": false
+   }
+  },
+  "unseen_intent": 161,
+  "unclassified": 1,
+  "frequent_splits": [
+   [
+    "deep_cleaning ↔ none",
+    5
+   ],
+   [
+    "family_gathering ↔ none",
+    5
+   ],
+   [
+    "none ↔ school_start",
+    3
+   ],
+   [
+    "moving_in ↔ none",
+    3
+   ],
+   [
+    "home_party ↔ none",
+    3
+   ],
+   [
+    "adult_birthday ↔ none",
+    2
+   ],
+   [
+    "guest_overnight ↔ none",
+    2
+   ],
+   [
+    "none ↔ summer_heat",
+    2
+   ],
+   [
+    "none ↔ unclassified",
+    2
+   ],
+   [
+    "kid_birthday_party ↔ kid_birthday_party+meal_prep",
+    2
+   ]
+  ],
+  "intent_counts": {
+   "summer_heat": 20,
+   "trip_away": 20,
+   "camping_trip": 19,
+   "guest_overnight": 18,
+   "christmas_party": 18,
+   "home_party": 18,
+   "kid_birthday_party": 17,
+   "winter_dry_cold": 17,
+   "deep_cleaning": 16,
+   "holiday_feast": 15,
+   "exam_focus": 14,
+   "watch_party": 13,
+   "meal_prep": 12,
+   "adult_birthday": 12,
+   "rainy_season": 12,
+   "home_baking": 11,
+   "picnic_lunchbox": 11,
+   "new_dog": 10,
+   "closet_change": 10,
+   "kids_vacation": 10,
+   "family_gathering": 9,
+   "fine_dust": 9,
+   "school_start": 9,
+   "kimjang": 8,
+   "home_workout_start": 7,
+   "anniversary_dinner": 6,
+   "new_cat": 5,
+   "wfh_start": 4,
+   "kids_playdate": 2,
+   "moving_in": 2
+  },
+  "diversity": {
+   "top_with": {
+    "checked": 1,
+    "over": 1,
+    "max": 0.4,
+    "worst": [
+     {
+      "cue": "스파클링 와인",
+      "with": "얼음",
+      "share": 0.6,
+      "bundles": 10
+     }
+    ]
+   },
+   "hints_used": 0.42735042735042733,
+   "hinted_goals": 234,
+   "hints_over_one": 1,
+   "kind_followed": 0.5654648956356736,
+   "kind_slots": 527
+  }
+ },
+ "review": null,
+ "verdict": null
+}
