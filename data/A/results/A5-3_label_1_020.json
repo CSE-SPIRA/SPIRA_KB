@@ -1,0 +1,929 @@
+{
+ "job_id": "A5-3_label_1_020",
+ "labels": [
+  {
+   "case_ref": "4f4e72cd",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "1인 가구가 스팀청소기와 물때 제거제, 베이킹소다, 세탁기 먼지 거름망 등을 구매해 집 안 대청소를 한다",
+     "bundle_items": [
+      "스팀청소기",
+      "세탁기 먼지 거름망",
+      "베이킹소다",
+      "물때 제거제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "집 안 청소",
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "fb29f6ab",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "부부·커플 가구가 도착 8일 뒤 화요일 친구 모임 일정에 맞춰 와인, 아이스 버킷, 얼음, 일회용 접시 등을 준비해 집에서 지인 초대 홈파티를 연다",
+     "bundle_items": [
+      "아이스 버킷",
+      "일회용 접시",
+      "와인 오프너",
+      "와인",
+      "얼음"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "친구 모임",
+    "guests": "친구",
+    "activity": "와인 홈파티",
+    "theme": null
+   },
+   "alternatives": [
+    "guest_overnight"
+   ]
+  },
+  {
+   "case_ref": "119996ad",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e7bc5401",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "부모와 성인 자녀 가구가 와인, 와인 오프너, 모둠 치즈, 일회용 접시, 냅킨을 구매해 집에서 지인 초대 홈파티를 연다",
+     "bundle_items": [
+      "와인",
+      "일회용 접시",
+      "와인 오프너",
+      "냅킨",
+      "모둠 치즈"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "와인 홈파티",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "104cb09d",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "부부·커플 가구가 도착 2일 뒤 토요일 생일 일정에 맞춰 케이크, 생일 초, 꽃다발, 와인을 준비해 집에서 어른 생일을 축하한다",
+     "bundle_items": [
+      "케이크",
+      "생일 초",
+      "꽃다발",
+      "와인"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b8b23f2b",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "3~4인 가구가 KF94 마스크, 마스크 케이스, 미세먼지 측정기를 구매해 미세먼지에 대비한다",
+     "bundle_items": [
+      "KF94 마스크",
+      "마스크 케이스",
+      "미세먼지 측정기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "미세먼지 대비",
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f2d28d89",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "1인 직장인 가구가 닭가슴살, 브로콜리, 고구마와 도시락 용기, 지퍼백을 구매해 여러 끼니를 미리 만들어 두는 밀프렙을 준비한다",
+     "bundle_items": [
+      "닭가슴살",
+      "지퍼백",
+      "브로콜리",
+      "도시락 용기",
+      "고구마"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "밀프렙",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a594253b",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "3~4인 부부·커플 가구가 도착 당일 수요일 이사 일정에 맞춰 와인, 핑거푸드, 냉동피자, 과일 바구니, 아이스 버킷, 얼음을 구매해 집들이 홈파티를 연다",
+     "bundle_items": [
+      "냉동피자",
+      "아이스 버킷",
+      "얼음",
+      "과일 바구니",
+      "와인",
+      "핑거푸드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "이사",
+    "guests": null,
+    "activity": "홈파티",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "81cf2d49",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3922d4b9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "summer_heat"
+   ]
+  },
+  {
+   "case_ref": "10989bbf",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "1인 재택근무 가구가 냉풍기, 냉감 베개커버, 얼음팩, 쿨매트를 구매해 여름 더위에 대비한다",
+     "bundle_items": [
+      "냉풍기",
+      "냉감 베개커버",
+      "얼음팩",
+      "쿨매트"
+     ]
+    },
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "1인 재택근무 가구가 방수 스프레이와 곰팡이 제거제를 구매해 장마와 습기에 대비한다",
+     "bundle_items": [
+      "방수 스프레이",
+      "곰팡이 제거제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여름 더위·장마 대비",
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a156cb4c",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "2인 부부·커플 가구가 카펫 청소기, 카펫 세정제, 유리 세정제, 청소 솔, 스퀴지를 구매해 집 안 대청소를 한다",
+     "bundle_items": [
+      "청소 솔",
+      "스퀴지",
+      "카펫 세정제",
+      "유리 세정제",
+      "카펫 청소기"
+     ]
+    },
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "2인 부부·커플 가구가 도착 5일 뒤 월요일 나들이·소풍 일정에 맞춰 소형 아이스박스, 보냉팩, 일회용 도시락 용기, 일회용 젓가락을 준비한다",
+     "bundle_items": [
+      "보냉팩",
+      "일회용 도시락 용기",
+      "소형 아이스박스",
+      "일회용 젓가락"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "나들이·소풍",
+    "guests": null,
+    "activity": "대청소 및 나들이 도시락 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8e196343",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0046fb3a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3e648c12",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "1인 재택근무 가구가 도착 5일 뒤 일요일 여행 일정에 맞춰 여행 지도와 여행용 어댑터를 구매해 여행 준비를 한다",
+     "bundle_items": [
+      "여행 지도",
+      "여행용 어댑터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7b2bde25",
+   "intents": [
+    {
+     "intent_id": "school_start",
+     "intent_text": "3~4인 가구가 도착 6일 뒤 월요일 입학·개학 일정에 맞춰 실내화, 실내화 주머니, 연필깎이, 도화지를 구매해 새 학기를 준비한다",
+     "bundle_items": [
+      "실내화",
+      "연필깎이",
+      "실내화 주머니",
+      "도화지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "입학·개학",
+    "guests": null,
+    "activity": "새 학기 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4d7d5bba",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "3~4인 부부·커플 가구가 침낭과 코펠을 구매해 야외 캠핑을 준비한다",
+     "bundle_items": [
+      "침낭",
+      "코펠"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "캠핑 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "831f4349",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "efe18fa4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2b38e7bc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c88eca19",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "ab106d92",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4281d003",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "picnic_lunchbox"
+   ]
+  },
+  {
+   "case_ref": "bf58cbff",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "0964a9e8",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "고등학생 자녀가 있는 3~4인 가구가 도착 당일 화요일 시험 일정에 맞춰 수험서, 오답노트, 인덱스 스티커, 귀마개, 귀마개 파우치를 구매해 시험·수험 기간 공부 환경을 갖춘다",
+     "bundle_items": [
+      "인덱스 스티커",
+      "귀마개",
+      "오답노트",
+      "수험서",
+      "귀마개 파우치"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "시험 공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "82f49359",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "32c608ce",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "school_start",
+    "exam_focus"
+   ]
+  },
+  {
+   "case_ref": "cbdae63d",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "3~4인 부부·커플 가구가 도착 4일 뒤 목요일 캠핑 일정에 맞춰 돔 텐트와 즉석밥을 구매해 캠핑을 준비한다",
+     "bundle_items": [
+      "즉석밥",
+      "돔 텐트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "캠핑 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4f0444f0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "51617501",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "케이크, 생일 초, 케이크 칼, 라이터, 일회용 접시를 구매해 집에서 생일을 축하한다",
+     "bundle_items": [
+      "라이터",
+      "일회용 접시",
+      "생일 초",
+      "케이크",
+      "케이크 칼"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "89d82ae8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "new_dog"
+   ]
+  },
+  {
+   "case_ref": "7f318215",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "05b1acc4",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "1인 직장인 가구가 스팀 청소기, 욕실 세제, 스퀴지, 극세사 패드, 창틀 청소 솔을 구매해 집 안 대청소를 한다",
+     "bundle_items": [
+      "욕실 세제",
+      "스퀴지",
+      "극세사 패드",
+      "창틀 청소 솔",
+      "스팀 청소기"
+     ]
+    },
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "1인 직장인 가구가 도착 당일 일요일 추석 일정에 맞춰 동태포, 부침가루, 식용유, 계란, 약과를 구매해 명절 상차림을 준비한다",
+     "bundle_items": [
+      "계란",
+      "식용유",
+      "부침가루",
+      "동태포",
+      "약과"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "추석",
+    "guests": null,
+    "activity": "대청소 및 명절 음식 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6b02dc90",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dd9ba132",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "49eae862",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "3~4인 가구가 닭가슴살, 브로콜리, 유리 도시락 용기를 구매해 여러 끼니를 미리 만들어 두는 밀프렙을 준비한다",
+     "bundle_items": [
+      "닭가슴살",
+      "브로콜리",
+      "유리 도시락 용기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "밀프렙",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4b2f704b",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "1인 은퇴·노년 가구가 도착 13일 뒤 목요일 경기 관람 일정에 맞춰 응원봉, 맥주, 맥주잔, 땅콩 안주를 구매해 집에서 경기를 함께 본다",
+     "bundle_items": [
+      "응원봉",
+      "맥주잔",
+      "맥주",
+      "땅콩 안주"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "경기 시청",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b71852c3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3d16a613",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "177d4991",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1d7df034",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "new_dog",
+    "new_cat"
+   ]
+  },
+  {
+   "case_ref": "76b38163",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "1인 직장인 가구가 하네스, 강아지 이름표, 리드줄, 배변 봉투, 간식 파우치를 구매해 강아지를 맞이할 준비를 한다",
+     "bundle_items": [
+      "하네스",
+      "강아지 이름표",
+      "리드줄",
+      "배변 봉투",
+      "간식 파우치"
+     ]
+    },
+    {
+     "intent_id": "home_party",
+     "intent_text": "1인 직장인 가구가 크림치즈, 올리브, 카나페 크래커, 냅킨, 일회용 접시를 구매해 지인 초대 홈파티를 준비한다",
+     "bundle_items": [
+      "크림치즈",
+      "올리브",
+      "카나페 크래커",
+      "냅킨",
+      "일회용 접시"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "지인",
+    "activity": "강아지 맞이 및 홈파티 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "66946c1c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7c18ef24",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b0e3c8c3",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "3~4인 가구가 도착 3일 뒤 수요일 손님 방문 일정에 맞춰 에어매트리스, 전동 펌프, 담요, 손님용 슬리퍼, 일회용 칫솔을 구매해 손님 숙박을 준비한다",
+     "bundle_items": [
+      "손님용 슬리퍼",
+      "일회용 칫솔",
+      "담요",
+      "전동 펌프",
+      "에어매트리스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 숙박 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f930ff96",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "31516649",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "도착 하루 전 수요일 생일 일정과 맞물려 생크림 케이크, 생일 카드, 꽃바구니, 성냥, 접시를 구매해 어른 생일을 축하한다",
+     "bundle_items": [
+      "생일 카드",
+      "꽃바구니",
+      "접시",
+      "성냥",
+      "생크림 케이크"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0f9e823c",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "3~4인 부모와 성인 자녀 가구가 도착 1일 뒤 토요일 김장 일정에 맞춰 절임배추, 고춧가루, 마늘, 김장 매트, 대용량 통을 구매해 김장을 준비한다",
+     "bundle_items": [
+      "절임배추",
+      "고춧가루",
+      "김장 매트",
+      "대용량 통",
+      "마늘"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김장 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "69e36107",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "1인 직장인 가구가 도착 당일 토요일 반려동물 입양 일정에 맞춰 강아지 사료, 배변패드, 켄넬, 강아지 장난감을 구매해 강아지를 맞이할 준비를 한다",
+     "bundle_items": [
+      "강아지 사료",
+      "배변패드",
+      "켄넬",
+      "강아지 장난감"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "강아지 맞이",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c6c12df5",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "1인 직장인 가구가 에어매트리스, 여분 이불, 이불 커버, 매트리스 커버를 구매해 손님 숙박을 준비한다",
+     "bundle_items": [
+      "이불 커버",
+      "여분 이불",
+      "매트리스 커버",
+      "에어매트리스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "손님",
+    "activity": "손님 숙박 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c6ec1b3b",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "2인 부부·커플 가구가 도착 2일 뒤 일요일 설날 일정에 맞춰 제수용 향, 향로, 동태포, 부침가루, 식용유를 구매해 명절 상차림을 준비한다",
+     "bundle_items": [
+      "제수용 향",
+      "부침가루",
+      "동태포",
+      "향로",
+      "식용유"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "설날",
+    "guests": null,
+    "activity": "명절 상차림",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "25d20004",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6d5b646c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
