@@ -1,0 +1,852 @@
+{
+ "job_id": "A6-1_label_2_003",
+ "labels": [
+  {
+   "case_ref": "cbbd027f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b95896c3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "34b2d309",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "90440e86",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2ba59c32",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c8b89cf9",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "닭가슴살, 양배추, 현미밥 등을 한꺼번에 조리해 도시락 용기에 나눠 담아 여러 끼니를 미리 준비해 둔다",
+     "bundle_items": [
+      "도시락 용기",
+      "닭가슴살",
+      "현미밥",
+      "양배추",
+      "랩",
+      "소스 유리병"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여러 끼니 분량을 미리 만들어 나눠 담기",
+    "theme": null
+   },
+   "alternatives": [
+    "picnic_lunchbox"
+   ]
+  },
+  {
+   "case_ref": "161243fc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4f622729",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "손님이 하룻밤 자고 갈 수 있도록 에어매트리스와 에어 펌프, 베개, 여분 침구, 수건으로 잠자리와 씻을 거리를 마련한다",
+     "bundle_items": [
+      "에어매트리스",
+      "에어 펌프",
+      "베개",
+      "여분 침구",
+      "수건"
+     ]
+    },
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "더운 날씨에 쿨매트, 쿨베개 커버, 선풍기, 부채로 더위를 식힌다",
+     "bundle_items": [
+      "쿨매트",
+      "쿨베개 커버",
+      "선풍기",
+      "부채"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "자고 갈 손님",
+    "activity": "손님 잠자리 마련과 더위 식히기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e77a2dd6",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "제수용품과 가자미, 식용유로 제사(차례) 음식을 준비한다",
+     "bundle_items": [
+      "제수용품",
+      "가자미",
+      "식용유"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "제사 음식 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b1de8800",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d0731779",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "도착 하루 뒤 목요일 나들이·소풍 일정에 맞춰, 피크닉 돗자리를 깔고 아이스박스와 아이스팩으로 과일 도시락을 시원하게 챙겨 간다",
+     "bundle_items": [
+      "피크닉 돗자리",
+      "소형 아이스박스",
+      "아이스팩",
+      "과일 도시락",
+      "보온병"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "나들이·소풍",
+    "guests": null,
+    "activity": "당일 나들이에서 도시락 먹기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5642a687",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "장마철 눅눅함에 대비해 실내 빨래 건조대와 옷걸이, 실내건조 세제, 제습제로 빨래를 말리고 습기를 잡는다",
+     "bundle_items": [
+      "실내건조 세제",
+      "옷걸이",
+      "빨래 건조대",
+      "제습제",
+      "섬유유연제"
+     ]
+    },
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "미세먼지가 심한 시기에 창문 미세먼지 필터와 KF94 마스크로 실내 공기와 외출에 대비한다",
+     "bundle_items": [
+      "창문 미세먼지 필터",
+      "KF94 마스크"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "실내 빨래 건조와 미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6a7a7bac",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "49bc8d0b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "014a5969",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3067b009",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a8c0c0cc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "62c67282",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "도착 당일 토요일 경기 관람 일정에 맞춰, 응원봉을 들고 맥주와 치킨, 감자칩, 나초를 먹으며 경기를 함께 본다",
+     "bundle_items": [
+      "맥주",
+      "치킨",
+      "응원봉",
+      "감자칩",
+      "나초"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "경기를 보며 먹고 마시며 응원",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b3dd0719",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "계절이 바뀌어 이불과 옷을 교체하고, 방충제와 옷 압축팩으로 정리·보관하며 옷걸이 정리대로 옷장을 정돈한다",
+     "bundle_items": [
+      "방충제",
+      "섬유 탈취제",
+      "계절 이불 커버",
+      "옷 압축팩",
+      "옷걸이",
+      "옷걸이 정리대"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "계절 옷·이불 교체와 보관",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "373f9a93",
+   "intents": [],
+   "situation": {
+    "event": "집들이",
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8614f187",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 7일 뒤 토요일 생일 일정에 맞춰, 영유아 자녀가 있는 집에서 케이크 시트와 생크림, 딸기로 케이크를 만들고 풍선과 파티 꽃가루, 생일 초로 생일을 축하한다",
+     "bundle_items": [
+      "풍선",
+      "딸기",
+      "파티 꽃가루",
+      "생크림",
+      "생일 초",
+      "케이크 시트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "케이크를 만들어 집에서 생일 축하",
+    "theme": "파티"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "011a06ae",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "779a567a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "827ba0ed",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a9d6ebde",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0ce42fd0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ace9dcb6",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "맥주와 콜라, 팝콘을 종이컵에 나눠 마시고 먹으며 응원 타월을 두르고 여럿이 경기를 함께 본다",
+     "bundle_items": [
+      "맥주",
+      "종이컵",
+      "콜라",
+      "팝콘",
+      "응원 타월"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "여럿",
+    "activity": "응원하며 경기 보기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9bc5bc4c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ed0e57a7",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 7일 뒤 수요일 생일 일정에 맞춰, 초등 자녀의 생일을 집에서 케이크 시트와 생크림, 딸기로 케이크를 만들고 고깔모자로 축하하며 생일 답례품을 선물 봉투에 담아 준비한다",
+     "bundle_items": [
+      "선물 봉투",
+      "케이크 시트",
+      "생크림",
+      "생일 답례품",
+      "고깔모자",
+      "딸기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "케이크를 만들어 집에서 생일 축하하고 답례품 준비",
+    "theme": "파티"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1b9e9da3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ca51d74f",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "겨울 추위와 실내 건조에 대비해 초음파 가습기와 가습기 세정제로 습도를 관리하고 온수 매트로 몸을 따뜻하게 한다",
+     "bundle_items": [
+      "초음파 가습기",
+      "가습기 세정제",
+      "온수 매트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "가습과 보온으로 겨울 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f6f83850",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5f3a26de",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "도착 하루 뒤 월요일 생일 일정에 맞춰, 작은 꽃다발과 조각 케이크, 생일 초, 미니 와인으로 간단히 생일을 축하한다",
+     "bundle_items": [
+      "작은 꽃다발",
+      "생일 초",
+      "미니 와인",
+      "조각 케이크",
+      "성냥"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "조각 케이크에 초를 켜고 생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "685f1b9f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "11558ee5",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "도착 11일 뒤 월요일 손님 방문 일정에 맞춰, 파티 플래터와 카나페 크래커, 치즈, 와인을 일회용 접시와 종이컵에 내어 손님을 대접한다",
+     "bundle_items": [
+      "종이컵",
+      "와인",
+      "치즈",
+      "파티 플래터",
+      "카나페 크래커",
+      "일회용 접시"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "음식과 와인으로 손님 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "689446e5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dad257ba",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "620eb97f",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "도착 하루 뒤 월요일 대청소 일정에 맞춰, 물걸레청소기와 걸레, 먼지떨이, 주방·욕실 세정제로 집 안 여러 곳을 한꺼번에 청소한다",
+     "bundle_items": [
+      "걸레",
+      "물걸레청소기",
+      "주방 세제",
+      "정전기 먼지떨이",
+      "욕실 세정제",
+      "고무장갑"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "집 안 여러 곳 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "58bc6ab7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "af31a109",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "여름 더위를 식히기 위해 선풍기와 쿨매트를 들이고 에어컨 필터를 챙기며 아이스크림을 준비한다",
+     "bundle_items": [
+      "선풍기",
+      "쿨매트",
+      "에어컨 필터",
+      "아이스크림"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "더위 식히기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "05a95e42",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4e812fff",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4d2ec61f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bd639ba7",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "겨울 추위와 실내 건조에 대비해 가열식 가습기와 구연산으로 습도를 관리하고 극세사 이불과 온수 매트로 따뜻하게 지낸다",
+     "bundle_items": [
+      "가열식 가습기",
+      "구연산",
+      "극세사 이불",
+      "온수 매트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "가습과 보온으로 겨울 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c1007019",
+   "intents": [],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f255516a",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "강력분과 드라이 이스트, 핸드 믹서, 식빵 틀로 집에서 식빵을 직접 구워 먹는다",
+     "bundle_items": [
+      "실리콘 주걱",
+      "식빵 틀",
+      "핸드 믹서",
+      "드라이 이스트",
+      "강력분"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집에서 식빵 굽기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0c7a8e6a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7e4a7994",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "도착 3일 뒤 토요일 추석에 맞춰, 부침가루와 동태포, 산적 꼬치, 제기로 차례 음식을 준비하고 식혜를 마련한다",
+     "bundle_items": [
+      "부침가루",
+      "동태포",
+      "산적 꼬치",
+      "제기",
+      "식혜"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "추석",
+    "guests": null,
+    "activity": "차례 음식 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "09893bc1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "05fec98f",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "돔 텐트와 타프, 침낭, 발포 매트를 챙기고 팩 망치로 텐트를 쳐서 야외에서 자고 오는 캠핑을 떠난다",
+     "bundle_items": [
+      "침낭",
+      "타프",
+      "발포 매트",
+      "돔 텐트",
+      "팩 망치"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "야외 캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7ad50e75",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "93cd8d9a",
+   "intents": [
+    {
+     "intent_id": "kids_vacation",
+     "intent_text": "방학 동안 집에 있을 중학생 자녀를 위해 방학 학습지와 필기구, 색연필로 공부를 준비하고 과자와 음료수를 챙긴다",
+     "bundle_items": [
+      "방학 학습지",
+      "필기구",
+      "과자 세트",
+      "음료수",
+      "색연필"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "방학 중 공부와 간식",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bea21a60",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "kimjang"
+   ]
+  }
+ ]
+}
