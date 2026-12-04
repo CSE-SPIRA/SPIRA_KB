@@ -1,0 +1,961 @@
+{
+ "job_id": "A6-2_label_2_014",
+ "labels": [
+  {
+   "case_ref": "696c39c7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bd79f59c",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "2인 대학생 가구가 계절 변화에 맞춰 이불 보관팩과 옷 행거, 옷걸이, 제습제로 옷과 이불을 정리하고 보관한다",
+     "bundle_items": [
+      "제습제",
+      "이불 보관팩",
+      "옷 행거",
+      "옷걸이 고정 링",
+      "벨벳 옷걸이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "옷·이불 정리 및 보관",
+    "theme": null
+   },
+   "alternatives": [
+    "rainy_season"
+   ]
+  },
+  {
+   "case_ref": "e2714e5b",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "자격시험을 앞두고 문제집과 오답 노트, 형광펜, 폼 귀마개를 준비해 집중해서 공부할 환경을 갖춘다",
+     "bundle_items": [
+      "자격시험 문제집",
+      "폼 귀마개",
+      "귀마개 케이스",
+      "형광펜",
+      "오답 노트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "자격시험",
+    "guests": null,
+    "activity": "시험 공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d9bc2400",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "도착 당일 수요일 집들이 일정에 맞춰 일회용 와인잔과 스파클링 와인, 얼음통, 크림소스를 준비해 지인을 초대한다",
+     "bundle_items": [
+      "얼음",
+      "크림소스",
+      "일회용 와인잔",
+      "얼음통",
+      "얼음 집게",
+      "스파클링 와인"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "집들이",
+    "guests": "지인",
+    "activity": "홈파티",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d6737013",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "미니 트리와 트리 장식 볼, 전구 줄 조명, 초콜릿 어드벤트 캘린더, 핫초코로 크리스마스 분위기를 꾸민다",
+     "bundle_items": [
+      "초콜릿 어드벤트 캘린더",
+      "미니 트리",
+      "핫초코",
+      "전구 줄 조명",
+      "트리 장식 볼"
+     ]
+    },
+    {
+     "intent_id": "home_baking",
+     "intent_text": "강력분과 인스턴트 이스트, 무염버터, 식빵 틀, 유산지로 집에서 식빵을 굽는다",
+     "bundle_items": [
+      "인스턴트 이스트",
+      "강력분",
+      "무염버터",
+      "식빵 틀",
+      "유산지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "크리스마스 장식 및 홈베이킹",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5f787028",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "하드 캐리어와 여행용 압축팩, 캐리어 벨트, 여행용 저울을 챙겨 여행을 떠날 준비를 한다",
+     "bundle_items": [
+      "하드 캐리어",
+      "여행용 압축팩",
+      "캐리어 벨트",
+      "여행용 저울"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 짐 싸기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3f924b05",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "사과 선물세트와 잡채용 당면, 돼지고기, 파프리카, 앞접시를 준비해 가족을 모시고 식사를 대접한다",
+     "bundle_items": [
+      "잡채용 당면",
+      "앞접시",
+      "사과 선물세트",
+      "잡채용 돼지고기",
+      "파프리카"
+     ]
+    },
+    {
+     "intent_id": "wfh_start",
+     "intent_text": "USB-C 모니터와 웹캠, 웹캠 거치대, 헤드셋, USB-C 케이블을 갖춰 집에서 재택근무할 업무 공간을 마련한다",
+     "bundle_items": [
+      "헤드셋",
+      "웹캠 거치대",
+      "USB-C 모니터",
+      "USB-C 케이블",
+      "USB 웹캠"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "가족",
+    "activity": "식사 대접 및 재택근무 환경 구축",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "29ff2302",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "도착 당일 토요일 경기 관람 일정에 맞춰 치킨, 맥주, 감자칩, 나초, 응원봉을 준비해 경기를 함께 본다",
+     "bundle_items": [
+      "맥주",
+      "치킨",
+      "응원봉",
+      "감자칩",
+      "나초"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "응원하며 경기 관람",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1051598b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ba2a9e29",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bded0dc1",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "초등 자녀가 있는 2인 가구가 전기 라디에이터와 기화식 가습기, 가습 필터, 습도계로 겨울 추위와 실내 건조에 대비한다",
+     "bundle_items": [
+      "습도계",
+      "전기 라디에이터",
+      "기화식 가습기",
+      "라디에이터 바퀴",
+      "가습 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "겨울 추위 및 실내 건조 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "97d40667",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "718d659d",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "2인 부부·커플 가구가 도착 2일 뒤 토요일 여행 일정에 맞춰 여행용 파우치, 캐리어 벨트, 휴대용 칫솔, 목베개를 준비한다",
+     "bundle_items": [
+      "여행용 파우치",
+      "캐리어 벨트",
+      "휴대용 칫솔",
+      "목베개"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 짐 싸기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "19e0df98",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "63b03398",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e385b592",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "95d154e7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d23ca77b",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "도착 7일 뒤 일요일 손님 방문 일정에 맞춰 공기침대와 전동 펌프, 매트리스 커버, 일회용 실내화를 준비해 손님 숙박을 대비한다",
+     "bundle_items": [
+      "일회용 실내화",
+      "전동 펌프",
+      "매트리스 커버",
+      "공기침대"
+     ]
+    },
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "스탠드 선풍기와 선풍기 안전망, 벽걸이 에어컨 필터, 에어컨 세정제를 준비해 여름 더위에 대비한다",
+     "bundle_items": [
+      "벽걸이 에어컨 필터",
+      "선풍기 안전망",
+      "에어컨 세정제",
+      "스탠드 선풍기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 숙박 준비 및 여름 냉방 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b046c162",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5db81475",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b7791192",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "37cb8367",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "창문 미세먼지 필터와 필터 고정 테이프, KF94 마스크, 마스크 보관 케이스, 방충망 청소솔로 미세먼지에 대비한다",
+     "bundle_items": [
+      "마스크 보관 케이스",
+      "필터 고정 테이프",
+      "창문 미세먼지 필터",
+      "KF94 마스크",
+      "방충망 청소솔"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "22233855",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1f648dcb",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b845f83c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2dacfad8",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "도착 2일 뒤 월요일 대청소 일정에 맞춰 습식 카펫 청소기와 핸디 스팀 청소기, 스팀 브러시, 카펫 세정액, 얼룩 제거제로 대청소를 준비한다",
+     "bundle_items": [
+      "카펫 세정액",
+      "스팀 분사 노즐",
+      "얼룩 제거제",
+      "스팀 브러시",
+      "핸디 스팀 청소기",
+      "습식 카펫 청소기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "집 안 대청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2562201a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1a056161",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "생일 가랜드 세트와 채끝 스테이크, 레드 와인, 테이블 캔들, 케이크 시트, 생크림을 준비해 집에서 어른 생일을 축하한다",
+     "bundle_items": [
+      "채끝 스테이크",
+      "로즈마리",
+      "생일 가랜드 세트",
+      "레드 와인",
+      "벽면 접착 테이프",
+      "테이블 캔들",
+      "생크림",
+      "캔들 홀더",
+      "케이크 시트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하 식사 및 케이크 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "anniversary_dinner",
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "80a48242",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "도착 9일 뒤 월요일 설날 일정에 맞춰 제기 세트와 향로, 제사용 향, 동태포, 부침가루로 명절 차례와 음식을 준비한다",
+     "bundle_items": [
+      "제사용 향",
+      "동태포",
+      "제기 세트",
+      "부침가루",
+      "향로"
+     ]
+    },
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "KF94 마스크와 마스크 케이스, 공기청정기 프리필터·탈취필터·집진필터를 준비해 미세먼지에 대비한다",
+     "bundle_items": [
+      "KF94 마스크",
+      "프리필터",
+      "마스크 케이스",
+      "공기청정기 탈취필터",
+      "공기청정기 집진필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "설날",
+    "guests": null,
+    "activity": "설날 차례·명절 음식 준비 및 미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a66cee50",
+   "intents": [
+    {
+     "intent_id": "new_cat",
+     "intent_text": "도착 5일 뒤 화요일 반려동물 입양 일정에 맞춰 캣닢과 골판지 스크래처를 준비해 고양이를 맞이한다",
+     "bundle_items": [
+      "캣닢",
+      "골판지 스크래처"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "고양이 맞이 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ac6cd544",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "도착 10일 뒤 금요일 손님 방문 일정에 맞춰 펌프 내장 에어매트리스와 매트리스 커버, 베개, 일회용 슬리퍼, 슬리퍼 거치대를 준비해 손님 숙박을 대비한다",
+     "bundle_items": [
+      "일회용 슬리퍼",
+      "베개",
+      "슬리퍼 거치대",
+      "펌프 내장 에어매트리스",
+      "매트리스 커버"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 숙박 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "85c84ec8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "66a26a73",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d0936426",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "trip_away",
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "28ca6d49",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fffdc317",
+   "intents": [
+    {
+     "intent_id": "new_cat",
+     "intent_text": "1인 대학생 가구가 두부 모래와 평판형 화장실, 모래 매트, 모래 탈취제, 모래삽을 준비해 고양이를 맞이한다",
+     "bundle_items": [
+      "두부 모래",
+      "평판형 화장실",
+      "모래 매트",
+      "모래 탈취제",
+      "모래삽"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "고양이 맞이 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8776c183",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "크리스마스 트리와 트리 별 장식, 장식 리본, 티백 어드벤트 캘린더, 버터 쿠키, 미니 버거, 일회용 접시를 준비해 크리스마스 파티를 연다",
+     "bundle_items": [
+      "티백 어드벤트 캘린더",
+      "버터 쿠키",
+      "크리스마스 트리",
+      "일회용 접시",
+      "미니 버거",
+      "트리 별 장식",
+      "장식 리본"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "크리스마스 트리 장식 및 파티",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4da20735",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "93bb58b3",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "영유아·초등 자녀가 있는 부부·커플 가구가 방수 돗자리와 돗자리 고정핀, 휴대용 아이스박스, 아이스팩, 김밥 도시락으로 나들이를 준비한다",
+     "bundle_items": [
+      "돗자리 고정핀",
+      "방수 돗자리",
+      "휴대용 아이스박스",
+      "아이스팩",
+      "김밥 도시락"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "나들이",
+    "guests": null,
+    "activity": "소풍·나들이 도시락 및 자리 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0e356067",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "984bc5c9",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "도착 9일 뒤 일요일 가족 모임 일정에 맞춰 배 선물세트와 소불고기, 버섯, 과일 접시, 수저 세트를 준비해 가족 식사를 대접한다",
+     "bundle_items": [
+      "버섯",
+      "과일 접시",
+      "배 선물세트",
+      "소불고기",
+      "수저 세트"
+     ]
+    },
+    {
+     "intent_id": "closet_change",
+     "intent_text": "의류 방진커버와 면 이불커버, 코트 옷걸이, 침구 세탁망, 옷장 방향제로 계절에 맞게 옷과 이불을 정리하고 보관한다",
+     "bundle_items": [
+      "의류 방진커버",
+      "면 이불커버",
+      "코트 옷걸이",
+      "침구 세탁망",
+      "옷장 방향제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "가족 모임",
+    "guests": "가족",
+    "activity": "가족 식사 대접 및 옷·이불 교체",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "48f8055b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b0208bab",
+   "intents": [
+    {
+     "intent_id": "kids_vacation",
+     "intent_text": "방학 영어 문제집과 보석 십자수 키트, 클레이 세트, 클레이 도장, 놀이 매트, 라볶이, 사과 주스를 준비해 아이 방학을 대비한다",
+     "bundle_items": [
+      "종이컵",
+      "보석 십자수 키트",
+      "라볶이",
+      "사과 주스",
+      "클레이 세트",
+      "방학 영어 문제집",
+      "빨대",
+      "놀이 매트",
+      "클레이 도장"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "방학",
+    "guests": null,
+    "activity": "아이 방학 공부·놀이·간식 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c1ad0715",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "제습제와 곰팡이 제거제, 제습기 필터를 준비해 장마철 습기와 곰팡이에 대비한다",
+     "bundle_items": [
+      "제습제",
+      "곰팡이 제거제",
+      "제습기 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "습기 및 곰팡이 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "527bdd4c",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "2인 부부·커플 가구가 도착 4일 뒤 화요일 생일 일정에 맞춰 레터링 케이크와 생일 케이크 토퍼, 튤립 꽃다발을 준비해 생일을 축하한다",
+     "bundle_items": [
+      "레터링 케이크",
+      "생일 케이크 토퍼",
+      "디저트 포크",
+      "튤립 꽃다발",
+      "꽃가위"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 케이크와 꽃다발로 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3ffc4b5d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "96825bbc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "242f6f15",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f92e5e56",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "1인 가구가 도착 7일 뒤 토요일 손님 방문 일정에 맞춰 접이식 요와 베개, 차렵이불, 일회용 칫솔, 휴대용 치약을 준비해 손님 숙박을 대비한다",
+     "bundle_items": [
+      "접이식 요",
+      "휴대용 치약",
+      "베개",
+      "차렵이불",
+      "일회용 칫솔"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 숙박 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e50626c8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "5b4127f1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "summer_heat",
+    "kids_vacation"
+   ]
+  },
+  {
+   "case_ref": "99a51d92",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "45e157a3",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "초등 자녀가 있는 가구가 도착 12일 뒤 월요일 생일 일정에 맞춰 생일 고깔모자와 풍선, 선물 포장지, 리본, 조립 블록을 준비해 아이 생일 파티를 연다",
+     "bundle_items": [
+      "리본",
+      "조립 블록",
+      "풍선",
+      "선물 포장지",
+      "생일 고깔모자"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "아이 생일 파티 및 선물 준비",
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
