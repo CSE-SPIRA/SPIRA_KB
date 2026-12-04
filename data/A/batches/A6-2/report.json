@@ -1,0 +1,182 @@
+{
+ "metrics": {
+  "cases": 1000,
+  "items": {
+   "none_ratio": {
+    "value": 0.672,
+    "target": [
+     0.6,
+     0.75
+    ],
+    "ok": true
+   },
+   "calendar_shortcut": {
+    "value": 0.0056245289417407454,
+    "target": [
+     0,
+     0.05
+    ],
+    "ok": true,
+    "by_type": {
+     "A": {
+      "diff": 0.0,
+      "unrelated": 152,
+      "no_calendar": 298
+     },
+     "B": {
+      "diff": -0.028992628992629,
+      "unrelated": 55,
+      "no_calendar": 111
+     },
+     "C": {
+      "diff": 0.0,
+      "unrelated": 11,
+      "no_calendar": 19
+     },
+     "D": {
+      "diff": 0.0346797225622195,
+      "unrelated": 43,
+      "no_calendar": 57
+     },
+     "E": {
+      "diff": 0.13333333333333341,
+      "unrelated": 12,
+      "no_calendar": 20
+     },
+     "W": {
+      "diff": 0.02581926514399205,
+      "unrelated": 19,
+      "no_calendar": 53
+     }
+    }
+   },
+   "label_agreement": {
+    "value": 0.921,
+    "target": [
+     0.85,
+     0.97
+    ],
+    "ok": true
+   },
+   "b_recall": {
+    "value": 0.824,
+    "target": [
+     0.85,
+     1
+    ],
+    "ok": false
+   },
+   "w_seen": {
+    "value": 0.58,
+    "target": [
+     0.3,
+     0.7
+    ],
+    "ok": true
+   },
+   "per_intent": {
+    "value": 1,
+    "low": [
+     "kids_playdate"
+    ],
+    "ok": false
+   },
+   "checks": {
+    "value": 1,
+    "total": 120,
+    "ok": false
+   }
+  },
+  "unseen_intent": 167,
+  "unclassified": 0,
+  "frequent_splits": [
+   [
+    "adult_birthday ↔ none",
+    7
+   ],
+   [
+    "home_party ↔ none",
+    7
+   ],
+   [
+    "none ↔ unclassified",
+    5
+   ],
+   [
+    "family_gathering ↔ none",
+    5
+   ],
+   [
+    "moving_in ↔ none",
+    4
+   ],
+   [
+    "deep_cleaning ↔ none",
+    4
+   ],
+   [
+    "holiday_feast ↔ unclassified",
+    3
+   ],
+   [
+    "none ↔ rainy_season",
+    2
+   ],
+   [
+    "kimjang ↔ none",
+    2
+   ],
+   [
+    "exam_focus ↔ none",
+    2
+   ]
+  ],
+  "intent_counts": {
+   "home_party": 20,
+   "camping_trip": 19,
+   "trip_away": 19,
+   "winter_dry_cold": 18,
+   "adult_birthday": 17,
+   "closet_change": 17,
+   "picnic_lunchbox": 16,
+   "deep_cleaning": 16,
+   "home_baking": 16,
+   "summer_heat": 16,
+   "exam_focus": 15,
+   "watch_party": 15,
+   "fine_dust": 14,
+   "guest_overnight": 13,
+   "holiday_feast": 12,
+   "christmas_party": 12,
+   "rainy_season": 12,
+   "kid_birthday_party": 11,
+   "kids_vacation": 10,
+   "family_gathering": 9,
+   "meal_prep": 9,
+   "new_dog": 8,
+   "anniversary_dinner": 8,
+   "moving_in": 8,
+   "new_cat": 8,
+   "school_start": 8,
+   "wfh_start": 7,
+   "home_workout_start": 7,
+   "kimjang": 6,
+   "kids_playdate": 1
+  },
+  "diversity": {
+   "top_with": {
+    "checked": 0,
+    "over": 0,
+    "max": 0.4,
+    "worst": []
+   },
+   "hints_used": 0.4660633484162896,
+   "hinted_goals": 221,
+   "hints_over_one": 3,
+   "kind_followed": 0.5232323232323233,
+   "kind_slots": 495
+  }
+ },
+ "review": null,
+ "verdict": null
+}
