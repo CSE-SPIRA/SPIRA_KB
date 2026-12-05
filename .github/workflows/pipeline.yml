@@ -1,5 +1,6 @@
 # 자동 진행: 결과가 올라올 때마다 + 30분마다 `spira tick`으로 단계를 한 칸씩 진행하고,
-# 품질 관문을 통과한 배치가 있으면 임베딩해서 DB(Neon)에 올린다.
+# 품질 관문을 통과한 배치가 있으면 임베딩해서 DB(Neon)에 올린다. 새 KB 태그가 붙으면 AWS RDS로 옮기는 워크플로
+# (CSE-SPIRA/SPIRA_deploy의 kb-to-rds)를 부르고, 그 워크플로는 environment rds의 승인을 기다린다.
 name: pipeline
 on:
   push:
@@ -41,6 +42,8 @@ jobs:
     needs: tick
     if: needs.tick.outputs.ready_to_load != ''
     runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.load.outputs.tag }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -58,10 +61,23 @@ jobs:
         run: |
           git config user.name "spira-pipeline"
           git config user.email "actions@users.noreply.github.com"
-      - run: python -m spira.runner load --commit
+      - id: load
+        run: |
+          python -m spira.runner load --commit | tee load.log
+          echo "tag=$(sed -n 's/^✓ 태그 //p' load.log | sort -V | tail -1)" >> "$GITHUB_OUTPUT"
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
       - name: 현황 갱신
         run: bash scripts/publish_status.sh
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  to-rds:
+    needs: load
+    if: needs.load.outputs.tag != ''
+    uses: CSE-SPIRA/SPIRA_deploy/.github/workflows/kb-to-rds.yml@main
+    with:
+      version: ${{ needs.load.outputs.tag }}
+    permissions:
+      id-token: write
+      contents: read
