@@ -8,22 +8,25 @@
  "prompt_version": "label@v3",
  "model_config": null,
  "models_seen": [],
- "usage": {},
- "total_tokens": null,
- "quota": {
-  "weekly_left_after": 92.0,
-  "weekly_used_pct": 1.0,
-  "five_h_used_pct": 2.0
+ "usage": {
+  "input_tokens": 352722,
+  "cached_input_tokens": 310656,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 5443,
+  "reasoning_output_tokens": 302
  },
- "attempts": 2,
- "ok": false,
- "errors": [
-  "[1회] 에이전트 실행 실패: Reading additional input from stdin...\n2026-12-04T16:05:13.335019Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown\n",
-  "[2회] 에이전트 실행 실패: Reading additional input from stdin...\n2026-12-04T16:07:34.980547Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest(\"http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)\")))\n2026-12-04T16:07:35.111449Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown\n2026-12-04T16:07:35.235148Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest(\"http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)\")))\n2026-12-04T16:07:36.241446Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest(\"http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)\")))\n2026-12-04T16:07:36.245751Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest(\"http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)\")))\n2026-12-04T16:07:36.504653Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest(\"http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)\")))\n2026-12-04T16:07:37.513673Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest(\"http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)\")))\n"
- ],
- "started_at": "2026-12-05T01:05:12+09:00",
- "finished_at": "2026-12-05T01:09:35+09:00",
- "seconds": 263,
+ "total_tokens": 669123,
+ "quota": {
+  "weekly_left_after": 81.0,
+  "weekly_used_pct": 1.0,
+  "five_h_used_pct": 6.0
+ },
+ "attempts": 1,
+ "ok": true,
+ "errors": [],
+ "started_at": "2026-12-05T16:13:50+09:00",
+ "finished_at": "2026-12-05T16:15:48+09:00",
+ "seconds": 118,
  "local_date": "2026-12-05",
  "fake": false
 }
