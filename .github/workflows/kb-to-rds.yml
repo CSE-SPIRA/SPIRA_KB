@@ -1,0 +1,82 @@
+# 새 KB 태그(kb-vN)를 AWS RDS로 옮긴다: 비교 → 승인 → EC2에서 kb-cut.sh → 서버 KB_VERSION → api 재시작.
+# pipeline이 GITHUB_TOKEN으로 push한 태그는 다른 워크플로를 시작하지 않으므로, pipeline이 끝날 때마다 비교한다.
+name: kb-to-rds
+on:
+  workflow_run:
+    workflows: [pipeline]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "옮길 KB 버전 (예: kb-v5). 비우면 가장 최근 태그"
+        required: false
+concurrency:
+  group: kb-to-rds
+permissions:
+  id-token: write
+  contents: read
+env:
+  AWS_REGION: ap-northeast-2
+  ROLE_ARN: ${{ vars.AWS_KB_CUT_ROLE_ARN }}
+
+jobs:
+  compare:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    outputs:
+      target: ${{ steps.cmp.outputs.target }}
+      current: ${{ steps.cmp.outputs.current }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - id: cmp
+        run: |
+          TARGET="${{ inputs.version }}"
+          [ -n "$TARGET" ] || TARGET=$(git tag --list 'kb-v*' | sort -V | tail -1)
+          CURRENT=$(aws ssm get-parameter --name /spira/KB_VERSION --query Parameter.Value --output text)
+          echo "RDS: $CURRENT · 최신 태그: $TARGET"
+          if [ "$TARGET" = "$CURRENT" ] && [ "${{ github.event_name }}" != workflow_dispatch ]; then TARGET=""; fi
+          echo "target=$TARGET" >> "$GITHUB_OUTPUT"
+          echo "current=$CURRENT" >> "$GITHUB_OUTPUT"
+
+  cut:
+    needs: compare
+    if: needs.compare.outputs.target != ''
+    runs-on: ubuntu-latest
+    environment: rds          # 승인자가 누르면 진행
+    steps:
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - name: EC2에서 컷 → KB_VERSION → api 재시작
+        env:
+          TARGET: ${{ needs.compare.outputs.target }}
+        run: |
+          INSTANCE=$(aws ec2 describe-instances \
+            --filters 'Name=tag:project,Values=spira' 'Name=tag:Name,Values=spira-server' 'Name=instance-state-name,Values=running' \
+            --query 'Reservations[].Instances[].InstanceId' --output text)
+          case "$INSTANCE" in ''|None|*[[:space:]]*) echo "서버를 하나로 정하지 못함: '$INSTANCE'"; exit 1;; esac
+          on_ec2() {
+            ID=$(aws ssm send-command --instance-ids "$INSTANCE" --document-name AWS-RunShellScript \
+              --parameters "$(python3 -c 'import json,sys;print(json.dumps({"commands":[sys.argv[1]],"executionTimeout":["1800"]}))' "$1")" \
+              --query Command.CommandId --output text)
+            while :; do
+              S=$(aws ssm get-command-invocation --command-id "$ID" --instance-id "$INSTANCE" --query Status --output text 2>/dev/null || echo Pending)
+              case "$S" in Pending|InProgress|Delayed) sleep 10;; *) break;; esac
+            done
+            aws ssm get-command-invocation --command-id "$ID" --instance-id "$INSTANCE" --query '[StandardOutputContent,StandardErrorContent]' --output text | tail -30
+            [ "$S" = Success ] || { echo "실패: $S"; exit 1; }
+          }
+          on_ec2 "set -e; cd /opt/spira/deploy; ./kb-cut.sh $TARGET"
+          aws ssm put-parameter --name /spira/KB_VERSION --value "$TARGET" --type String --overwrite >/dev/null
+          on_ec2 "set -e; cd /opt/spira/deploy; ./make-env.sh; docker compose up -d api; grep '^KB_VERSION=' .env"
+      - name: health
+        run: |
+          for i in $(seq 1 30); do curl -fsS -m 5 https://api.spirademo.click/health && exit 0; sleep 3; done
+          exit 1
