@@ -68,21 +68,18 @@ jobs:
       cancel-in-progress: false
     runs-on: ubuntu-latest
     environment: rds
-    timeout-minutes: 90
+    timeout-minutes: 45
     env:
       AWS_REGION: ap-northeast-2
       AWS_PAGER: ""
       TARGET: ${{ needs.check.outputs.target }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: arn:aws:iam::124623493838:role/spira-deploy-gha
           aws-region: ap-northeast-2
           role-duration-seconds: 7200
-      - name: Reconcile RDS, Parameter Store and the API
+      - name: Prepare SSM helper
         shell: bash
         run: |
           instance=$(aws ec2 describe-instances \
@@ -93,8 +90,10 @@ jobs:
             exit 1
           fi
 
+          printf 'instance=%s\n' "$instance" > "$RUNNER_TEMP/on-ec2.sh"
+          cat >> "$RUNNER_TEMP/on-ec2.sh" <<'SSM'
           on_ec2() {
-            local execution_timeout=2400
+            local execution_timeout=1800
             local params id deadline remaining response status
             local errors=0 seen=0 sent
             params=$(jq -nc --arg command "$1" --arg execution_timeout "$execution_timeout" \
@@ -144,83 +143,85 @@ jobs:
             printf 'SSM %s did not finish within %s seconds.\n' "$id" "$((execution_timeout + 300))" >&2
             return 1
           }
+          SSM
 
-          parameter_version() {
-            aws ssm get-parameter --name /spira/KB_VERSION --query Parameter.Value --output text
-          }
-
-          current=$(parameter_version)
-          printf 'Parameter Store KB_VERSION: %s; target: %s\n' "$current" "$TARGET"
-          on_ec2 "TARGET=$TARGET; $(cat <<'REMOTE'
-          set -eu
+      - name: sync
+        shell: bash
+        run: |
+          source "$RUNNER_TEMP/on-ec2.sh"
+          on_ec2 "bash -s -- $TARGET <<'SYNC'
+          $(cat <<'REMOTE'
+          set -euo pipefail
+          TARGET=$1
+          git -C /opt/spira/SPIRA fetch -q origin &&
+            git -C /opt/spira/SPIRA show origin/develop:deploy/aws/kb-sync.sh > /opt/spira/deploy/kb-sync.sh &&
+            chmod +x /opt/spira/deploy/kb-sync.sh || exit 1
           cd /opt/spira/deploy
-          running=$(docker compose ps --status running -q api)
-          if [ -n "$running" ]; then
-            current=$(docker compose exec -T api printenv KB_VERSION) || current=
-          else
-            current=
-          fi
-          printf 'API KB_VERSION: %s\n' "${current:-unavailable}"
-
-          run_api() {
-            if [ -n "$running" ]; then
-              docker compose exec -T api "$@"
-            else
-              docker compose run --rm --no-deps -T api "$@"
-            fi
-          }
-
-          rds_counts() {
-            run_api python - <<'PY'
-          from sqlalchemy import text
-          from spira_server.db.engine import server_engine
-
-          with server_engine().connect() as conn:
-              conn.execute(text("SET LOCAL statement_timeout = '20s'"))
-              rows = conn.execute(text(
-                  "SELECT kb_version, count(*) FROM cases WHERE source = 'synthetic' "
-                  "GROUP BY kb_version ORDER BY kb_version"
-              ))
-              for version, count in rows:
-                  print(version, count)
-          PY
-          }
-
-          has_target() {
-            awk -v tag="$TARGET" '$1 == tag && $2 > 0 { found = 1 } END { exit !found }'
-          }
-
-          counts=$(rds_counts)
-          printf 'RDS synthetic counts:\n%s\n' "$counts"
-          if ! printf '%s\n' "$counts" | has_target; then
-            ./kb-cut.sh "$TARGET"
-            counts=$(rds_counts)
-            printf 'RDS synthetic counts after cut:\n%s\n' "$counts"
-            if ! printf '%s\n' "$counts" | has_target; then
-              echo "RDS has no synthetic rows for $TARGET after the cut." >&2
-              exit 1
-            fi
-          fi
+          stamp=$(date -u +'%Y%m%dT%H%M%SZ')
+          ./kb-sync.sh "$TARGET" 2>&1 | tee "kb-sync-$TARGET-$stamp.log"
           REMOTE
-          )"
+          )
+          SYNC"
 
+      - name: version
+        shell: bash
+        run: |
+          current=$(aws ssm get-parameter --name /spira/KB_VERSION --query Parameter.Value --output text)
+          printf 'Parameter Store KB_VERSION: %s, target: %s\n' "$current" "$TARGET"
+          if [[ ! "$current" =~ ^kb-v[0-9]+$ ]]; then
+            echo 'Parameter Store KB_VERSION must be of the form kb-vN.' >&2
+            exit 1
+          fi
+          if awk -v current="${current#kb-v}" -v target="${TARGET#kb-v}" 'BEGIN {exit !(current+0 > target+0)}'; then
+            echo "Cannot lower KB_VERSION from $current to $TARGET." >&2
+            exit 1
+          fi
           if [[ "$current" != "$TARGET" ]]; then
             aws ssm put-parameter --name /spira/KB_VERSION --value "$TARGET" --type String --overwrite >/dev/null
           fi
 
+      - name: restart
+        shell: bash
+        run: |
+          source "$RUNNER_TEMP/on-ec2.sh"
           on_ec2 "TARGET=$TARGET; $(cat <<'REMOTE'
           set -eu
           cd /opt/spira/deploy
           current=$(docker compose exec -T api printenv KB_VERSION) || current=
           if [ "$current" != "$TARGET" ]; then
-            bash -o pipefail ./make-env.sh
-            if ! grep -Fxq "KB_VERSION=$TARGET" .env; then
-              echo "Generated .env does not contain KB_VERSION=$TARGET." >&2
-              exit 1
-            fi
-            docker compose up -d --force-recreate api
+            ./make-env.sh >/dev/null && docker compose up -d --force-recreate api
           fi
+          REMOTE
+          )"
 
+      - name: verify
+        shell: bash
+        run: |
+          deadline=$((SECONDS + 120))
+          http=
+          while (( SECONDS < deadline )); do
+            remaining=$((deadline - SECONDS))
+            (( remaining > 0 )) || break
+            http=$(curl -sS --max-time "$((remaining < 5 ? remaining : 5))" \
+              -o /dev/null -w '%{http_code}' https://api.spirademo.click/health) || http=
+            if [[ "$http" == 200 ]]; then
+              break
+            fi
+            remaining=$((deadline - SECONDS))
+            if (( remaining > 0 )); then
+              sleep "$((remaining < 3 ? remaining : 3))"
+            fi
+          done
+          if [[ "$http" != 200 ]]; then
+            echo "API health did not return 200 (last status: ${http:-unavailable})." >&2
+            exit 1
+          fi
+          echo 'API health: HTTP 200'
+
+          source "$RUNNER_TEMP/on-ec2.sh"
+          on_ec2 "TARGET=$TARGET; $(cat <<'REMOTE'
+          set -eu
+          cd /opt/spira/deploy
           actual=$(docker compose exec -T api printenv KB_VERSION)
           if [ "$actual" != "$TARGET" ]; then
             echo "API KB_VERSION is $actual, expected $TARGET." >&2
@@ -228,42 +229,36 @@ jobs:
           fi
           printf 'API KB_VERSION: %s\n' "$actual"
 
-          docker compose exec -T api python - "$TARGET" <<'PY'
+          docker compose exec -T api python -c "$(cat <<'PY'
           import sys
 
           from sqlalchemy import text
-          from spira_server.db.engine import kb_engine, server_engine
+          from spira_server.db.engine import kb_engine
+          from spira_server.settings import get_settings
 
           target = sys.argv[1]
-          query = text(
-              "SELECT count(*) FROM cases WHERE source = 'synthetic' AND kb_version = :target"
-          )
-          for label, engine in (("RDS", server_engine()), ("API kb_engine", kb_engine())):
-              with engine.connect() as conn:
-                  conn.execute(text("SET LOCAL statement_timeout = '20s'"))
-                  count = conn.execute(query, {"target": target}).scalar_one()
-              if not count:
-                  raise SystemExit(f"{label} has no synthetic rows for {target}")
-              print(f"{label}: {target}, {count} synthetic rows")
+          settings = get_settings()
+          query = text("""
+              SELECT kb_version, count(*)
+              FROM cases
+              WHERE source = 'synthetic'
+                AND substring(kb_version from '^kb-v([0-9]+)$')::int <= :kb_version_number
+                AND (:sample >= 1.0 OR ('x' || substr(encode(sha256(convert_to(case_id, 'UTF8')), 'hex'), 1, 8))::bit(32)::bigint
+                                      < :sample * 4294967296)
+              GROUP BY kb_version
+              ORDER BY substring(kb_version from '^kb-v([0-9]+)$')::int
+          """)
+          with kb_engine().connect() as conn:
+              conn.execute(text("SET LOCAL statement_timeout = '20s'"))
+              counts = dict(conn.execute(query, {
+                  "kb_version_number": settings.kb_version_number,
+                  "sample": settings.kb_sample,
+              }).all())
+          for version, count in counts.items():
+              print(f"{version}: {count} synthetic rows")
+          if not counts.get(target):
+              raise SystemExit(f"API KB connection has no synthetic rows for {target}")
           PY
+          )" "$TARGET"
           REMOTE
           )"
-
-          for attempt in $(seq 1 40); do
-            if http=$(curl -sS -m 5 -o /dev/null -w '%{http_code}' https://api.spirademo.click/health) &&
-               [ "$http" = 200 ]; then
-              break
-            fi
-            if [ "$attempt" = 40 ]; then
-              echo "API health did not return 200 (last status: ${http:-unavailable})." >&2
-              exit 1
-            fi
-            sleep 3
-          done
-          echo 'API health: HTTP 200'
-          actual=$(parameter_version)
-          if [[ "$actual" != "$TARGET" ]]; then
-            echo "Parameter Store KB_VERSION is $actual, expected $TARGET." >&2
-            exit 1
-          fi
-          printf 'Parameter Store KB_VERSION verified: %s\n' "$actual"
