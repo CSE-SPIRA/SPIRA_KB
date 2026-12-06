@@ -1,0 +1,913 @@
+{
+ "job_id": "A7-1_label_1_001",
+ "labels": [
+  {
+   "case_ref": "1e7f5941",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "집 안은 전기히터로 데우고 전기요와 담요로 잠자리를 따뜻하게 해 추위에 대비한다.",
+     "bundle_items": [
+      "전기히터",
+      "전기요",
+      "담요"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "실내와 잠자리 보온",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8c0e2ddb",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "집에 묵을 손님을 위해 에어매트리스를 전동 펌프로 부풀리고 담요와 여분 베개, 베개 커버, 핸드타월을 준비한다.",
+     "bundle_items": [
+      "담요",
+      "핸드타월",
+      "베개 커버",
+      "에어매트리스",
+      "여분 베개",
+      "전동 펌프"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "숙박 손님",
+    "activity": "손님용 잠자리와 세면용품 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7cb6edc0",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "도착 5일 뒤 금요일에 방문하는 손님이 묵을 수 있도록 여분 이불과 베개 커버를 챙기고 수건, 일회용 칫솔, 여행용 샴푸를 준비한다.",
+     "bundle_items": [
+      "수건",
+      "여분 이불",
+      "일회용 칫솔",
+      "베개 커버",
+      "여행용 샴푸"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "숙박 손님",
+    "activity": "손님용 침구와 세면용품 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cb8f2e0b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6deb4535",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "512ac3e6",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "집에 묵을 손님을 위해 베개 커버와 여분 이불로 잠자리를 마련하고 일회용 칫솔과 수건을 준비한다.",
+     "bundle_items": [
+      "베개 커버",
+      "여분 이불",
+      "일회용 칫솔",
+      "수건"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "숙박 손님",
+    "activity": "손님용 침구와 세면용품 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1458b7be",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "도착 4일 뒤 월요일 대청소 일정에 맞춰 유리 세정제와 스퀴지로 유리를 닦고, 수세미와 걸레, 스팀 청소기로 집 안 여러 곳을 청소한다.",
+     "bundle_items": [
+      "수세미",
+      "유리 세정제",
+      "걸레",
+      "스팀 청소기",
+      "스퀴지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "유리와 집 안 여러 곳 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f4a1d3cb",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "76604b9a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d5712ad3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "925e68cc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c12f2596",
+   "intents": [
+    {
+     "intent_id": "moving_in",
+     "intent_text": "도착 9일 뒤 화요일 이사에 맞춰 창틀 청소솔과 물걸레청소기로 새집을 청소하고 샤워커튼을 달아 욕실을 갖춘다.",
+     "bundle_items": [
+      "샤워커튼",
+      "창틀 청소솔",
+      "물걸레청소기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "이사",
+    "guests": null,
+    "activity": "창틀과 바닥 청소, 욕실 정비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8f2214cc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "046d8d8e",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "아이와 당일 나들이를 가기 위해 미아방지 가방을 챙기고 피크닉 바구니에 먹을 것을 담아 간다.",
+     "bundle_items": [
+      "미아방지 가방",
+      "피크닉 바구니"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "나들이",
+    "guests": null,
+    "activity": "아이와 피크닉",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "336a3011",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9e2b941d",
+   "intents": [
+    {
+     "intent_id": "school_start",
+     "intent_text": "도착 9일 뒤 목요일 입학·개학 일정에 맞춰 초등 자녀의 메쉬 실내화와 노트, 형광펜을 챙기고 준비물에 붙일 네임 스티커와 초등 학습지를 마련한다.",
+     "bundle_items": [
+      "형광펜",
+      "메쉬 실내화",
+      "초등 학습지",
+      "네임 스티커",
+      "노트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "입학·개학",
+    "guests": null,
+    "activity": "초등 자녀의 학교생활 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1fffaa0a",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "도착 6일 뒤 화요일 생일에 맞춰 생일 케이크를 접시에 내고 안개꽃 다발과 와인을 준비해 어른의 생일을 축하한다.",
+     "bundle_items": [
+      "안개꽃 다발",
+      "접시",
+      "와인",
+      "생일 케이크"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "케이크와 꽃다발, 와인으로 생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "af3a2c29",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c5edcd49",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "440c9288",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "87da0a8d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8a7fe290",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "08c96a39",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "492788af",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "도착 9일 뒤 화요일 캠핑을 위해 화로대와 장작을 챙기고, 캠핑 코펠과 집게를 가지고 가서 삼겹살을 구워 먹을 준비를 한다.",
+     "bundle_items": [
+      "화로대",
+      "장작",
+      "삼겹살",
+      "캠핑 코펠",
+      "집게"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "캠핑장에서 불 피우기와 야외 조리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "75bedee7",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "도착 14일 뒤 목요일 나들이·소풍에 맞춰 먹을 것을 일회용 도시락 용기에 담아 아이스팩을 넣은 캠핑 아이스박스에 보관하고, 피크닉 돗자리와 나무 젓가락을 챙긴다.",
+     "bundle_items": [
+      "캠핑 아이스박스",
+      "아이스팩",
+      "피크닉 돗자리",
+      "일회용 도시락 용기",
+      "나무 젓가락"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "나들이·소풍",
+    "guests": null,
+    "activity": "도시락을 싸서 야외에서 먹기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d26a03ee",
+   "intents": [
+    {
+     "intent_id": "unclassified",
+     "intent_text": "아기의 백일을 축하하려고 백일 상차림을 마련하고 풍선 펌프로 장식용 풍선을 준비한다.",
+     "bundle_items": [
+      "풍선 펌프",
+      "백일 상차림"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "백일",
+    "guests": null,
+    "activity": "백일상 차리기와 풍선 장식 준비",
+    "theme": "아기 백일 축하"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "48bb7c76",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "도착 12일 뒤 화요일에 떠나는 여행을 앞두고 여행 책자를 챙기고, 짐은 여행용 압축팩에 담아 캐리어 자물쇠로 잠그며 보조배터리와 멀티 어댑터를 준비한다.",
+     "bundle_items": [
+      "여행용 압축팩",
+      "여행 책자",
+      "보조배터리",
+      "캐리어 자물쇠",
+      "멀티 어댑터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 짐과 전자기기 충전용품 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ba3d7eaf",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "가족 식사 자리에 쓸 수저 세트와 앞접시, 당면과 자몽주스를 챙기고 한우 선물세트를 마련한다.",
+     "bundle_items": [
+      "수저 세트",
+      "마카로니",
+      "자몽주스",
+      "앞접시",
+      "한우 선물세트",
+      "당면"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "가족 모임",
+    "guests": null,
+    "activity": "식사 대접과 한우 선물 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3ace8f95",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c43ab106",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "34ace97a",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "도착 3일 뒤 토요일 추석에 맞춰 부침가루와 동태포로 전을 부치고 산적 꼬치와 식혜를 준비해 제기로 명절 상을 차린다.",
+     "bundle_items": [
+      "부침가루",
+      "동태포",
+      "산적 꼬치",
+      "제기",
+      "식혜"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "추석",
+    "guests": null,
+    "activity": "동태전과 산적 준비 및 명절 상차림",
+    "theme": "추석 명절 음식"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b93c3d8c",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "도착 2일 뒤 토요일 생일에 맞춰 부부·커플 가구에서 케이크에 생일 초를 꽂고 꽃다발과 와인을 곁들여 어른의 생일을 축하한다.",
+     "bundle_items": [
+      "케이크",
+      "생일 초",
+      "꽃다발",
+      "와인"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "케이크와 꽃다발, 와인으로 생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "da5af32f",
+   "intents": [
+    {
+     "intent_id": "kids_playdate",
+     "intent_text": "아이 친구들이 집에 놀러 오면 컬러 클레이와 조각판으로 만들기 놀이를 하고 개별 포장 과자와 캔 음료, 일회용 빨대를 내준다.",
+     "bundle_items": [
+      "일회용 빨대",
+      "개별 포장 과자",
+      "컬러 클레이",
+      "조각판",
+      "캔 음료"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "아이 친구들",
+    "activity": "클레이 만들기와 간식 나누기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e359d10a",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "도착 10일 뒤 일요일 친구 모임에 맞춰 집에서 감바스 밀키트를 조리해 바게트와 맥주를 내고 일회용 포크를 준비한다.",
+     "bundle_items": [
+      "맥주",
+      "감바스 밀키트",
+      "바게트",
+      "일회용 포크"
+     ]
+    },
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "집에 묵을 손님을 위해 에어매트리스로 잠자리를 마련하고 손님용 슬리퍼를 준비한다.",
+     "bundle_items": [
+      "에어매트리스",
+      "손님용 슬리퍼"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "친구 모임",
+    "guests": "친구와 숙박 손님",
+    "activity": "음식과 맥주 대접, 손님용 잠자리 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "edb43250",
+   "intents": [
+    {
+     "intent_id": "school_start",
+     "intent_text": "대학생이 학교에 다닐 준비로 대학생 백팩을 마련하고 수업 자료를 정리할 파일 폴더와 노트, 볼펜 세트, 수정테이프를 챙긴다.",
+     "bundle_items": [
+      "볼펜 세트",
+      "파일 폴더",
+      "대학생 백팩",
+      "수정테이프",
+      "노트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "대학 수업에 쓸 가방과 문구 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a8af04d0",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "야외에서 지낼 수 있도록 거실형 텐트를 마련하고, 캠핑 테이블과 스테인리스 캠핑 식기, 구급함을 챙긴다.",
+     "bundle_items": [
+      "구급함",
+      "캠핑 테이블",
+      "거실형 텐트",
+      "스테인리스 캠핑 식기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "텐트 설치와 야외 식사 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "559ec06d",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "문풍지로 문틈의 찬바람을 막고 전기난로로 실내를 데울 준비를 한다.",
+     "bundle_items": [
+      "문풍지",
+      "전기난로"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "외풍 차단과 실내 난방",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "694af940",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "도착 12일 뒤 월요일 설날에 맞춰 제수용 양초를 마련하고 상에 올릴 음식에 쓸 참기름을 챙긴다.",
+     "bundle_items": [
+      "제수용 양초",
+      "참기름"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "설날",
+    "guests": null,
+    "activity": "설 차례상 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6b9e0ba1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "332586e0",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "크리스마스를 맞아 집에 미니 크리스마스트리를 놓고 트리 오너먼트와 전구 줄 조명, 장식 인형으로 꾸민다.",
+     "bundle_items": [
+      "장식 인형",
+      "전구 줄 조명",
+      "미니 크리스마스트리",
+      "트리 오너먼트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "집과 트리 장식",
+    "theme": "크리스마스 장식"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c5cf076c",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "시험을 대비해 각도조절 독서대와 스탠드로 공부할 자리를 마련하고, 필기구로 기출 문제집과 학습지를 풀며 공부한다.",
+     "bundle_items": [
+      "각도조절 독서대",
+      "필기구",
+      "스탠드",
+      "기출 문제집",
+      "학습지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "기출 문제와 학습지를 풀며 시험공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3783acb8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "15074f9f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "029fe43e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1d3e844a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0f64a998",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "집에 지인을 불러 아이스 버킷에 하이볼을 시원하게 준비하고, 일회용 접시에 감자칩과 카나페 크래커를 내준다.",
+     "bundle_items": [
+      "아이스 버킷",
+      "감자칩",
+      "일회용 접시",
+      "카나페 크래커",
+      "하이볼"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "홈파티",
+    "guests": "지인",
+    "activity": "하이볼과 간단한 안주 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4814397a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5e41b110",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d61eb683",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8302881f",
+   "intents": [
+    {
+     "intent_id": "meal_prep",
+     "intent_text": "양상추와 고구마, 닭가슴살로 먹을 것을 미리 손질하고 조리해 믹싱볼에서 준비한 뒤 밀폐 용기에 나눠 담아 둔다.",
+     "bundle_items": [
+      "양상추",
+      "고구마",
+      "밀폐 용기",
+      "닭가슴살",
+      "믹싱볼"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미리 만든 식사를 밀폐 용기에 나눠 보관하기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "433f5cbf",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "도착 다음 날 토요일 김장에 맞춰 김장 매트를 깔고 절임배추에 고춧가루와 마늘로 만든 양념을 버무려 대용량 통에 담는다.",
+     "bundle_items": [
+      "절임배추",
+      "고춧가루",
+      "김장 매트",
+      "대용량 통",
+      "마늘"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "배추김치를 한꺼번에 담가 보관",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9b19308d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e6c7bedd",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "크리스마스를 맞아 집에 크리스마스트리와 어드벤트 캘린더를 두고 캔들과 테이블 러너로 식탁을 꾸며 와인과 샐러드를 내놓을 준비를 한다.",
+     "bundle_items": [
+      "와인",
+      "크리스마스트리",
+      "샐러드볼",
+      "어드벤트 캘린더",
+      "캔들",
+      "테이블 러너"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "집과 식탁을 꾸미고 와인과 음식 준비",
+    "theme": "크리스마스 장식"
+   },
+   "alternatives": []
+  }
+ ]
+}
