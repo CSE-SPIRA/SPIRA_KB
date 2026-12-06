@@ -1,0 +1,232 @@
+name: to-rds
+on:
+  workflow_run:
+    workflows: [pipeline]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: KB tag (defaults to the highest kb-vN tag)
+        type: string
+        required: false
+concurrency:
+  group: aws-server
+  cancel-in-progress: false
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  to-rds:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment: rds
+    timeout-minutes: 90
+    env:
+      AWS_REGION: ap-northeast-2
+      AWS_PAGER: ""
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Choose KB tag
+        shell: bash
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          target=${INPUT_TAG:-$(git tag -l 'kb-v*' | sort -V | tail -1)}
+          if [[ ! "$target" =~ ^kb-v[0-9]+$ ]]; then
+            echo "Expected a KB tag of the form kb-vN." >&2
+            exit 1
+          fi
+          git show-ref --verify --quiet "refs/tags/$target"
+          echo "TARGET=$target" >> "$GITHUB_ENV"
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::124623493838:role/spira-deploy-gha
+          aws-region: ap-northeast-2
+          role-duration-seconds: 7200
+      - name: Reconcile RDS, Parameter Store and the API
+        shell: bash
+        run: |
+          instance=$(aws ec2 describe-instances \
+            --filters 'Name=tag:Name,Values=spira-server' 'Name=instance-state-name,Values=running' \
+            --query 'Reservations[].Instances[].InstanceId' --output text)
+          if [[ ! "$instance" =~ ^i-[a-f0-9]+$ ]]; then
+            echo "Expected exactly one running spira-server instance." >&2
+            exit 1
+          fi
+
+          on_ec2() {
+            local execution_timeout=2400
+            local params id deadline remaining response status
+            local errors=0 seen=0 sent
+            params=$(jq -nc --arg command "$1" --arg execution_timeout "$execution_timeout" \
+              '{commands: [$command], executionTimeout: [$execution_timeout]}')
+            id=$(aws ssm send-command --instance-ids "$instance" --document-name AWS-RunShellScript \
+              --timeout-seconds 300 --parameters "$params" --query Command.CommandId --output text)
+            printf 'SSM CommandId: %s\n' "$id"
+            sent=$SECONDS
+            deadline=$((sent + execution_timeout + 300))
+            while (( SECONDS < deadline )); do
+              remaining=$((deadline - SECONDS))
+              if response=$(timeout "${remaining}s" aws ssm get-command-invocation \
+                --command-id "$id" --instance-id "$instance" --output json \
+                --cli-connect-timeout 10 --cli-read-timeout 30 2>&1); then
+                seen=1
+                errors=0
+                status=$(jq -er '.Status' <<<"$response")
+                case "$status" in
+                  Pending|InProgress|Delayed|Cancelling) ;;
+                  *)
+                    printf 'SSM %s: %s\n' "$id" "$status"
+                    if [[ "$status" == Success ]]; then
+                      jq -r '.StandardOutputContent // empty' <<<"$response"
+                      jq -r '.StandardErrorContent // empty' <<<"$response" >&2
+                      return 0
+                    fi
+                    jq -r '.StandardOutputContent // empty' <<<"$response" | tail -60
+                    jq -r '.StandardErrorContent // empty' <<<"$response" | tail -60 >&2
+                    return 1
+                    ;;
+                esac
+              else
+                printf 'SSM %s poll error: %s\n' "$id" "$response" >&2
+                if (( seen || SECONDS - sent >= 60 )) || [[ "$response" != *'(InvocationDoesNotExist)'* ]]; then
+                  errors=$((errors + 1))
+                  if (( errors >= 3 )); then
+                    echo 'SSM polling failed three times in a row.' >&2
+                    return 1
+                  fi
+                fi
+              fi
+              remaining=$((deadline - SECONDS))
+              if (( remaining > 0 )); then
+                sleep "$((remaining < 10 ? remaining : 10))"
+              fi
+            done
+            printf 'SSM %s did not finish within %s seconds.\n' "$id" "$((execution_timeout + 300))" >&2
+            return 1
+          }
+
+          parameter_version() {
+            aws ssm get-parameter --name /spira/KB_VERSION --query Parameter.Value --output text
+          }
+
+          current=$(parameter_version)
+          printf 'Parameter Store KB_VERSION: %s; target: %s\n' "$current" "$TARGET"
+          on_ec2 "TARGET=$TARGET; $(cat <<'REMOTE'
+          set -eu
+          cd /opt/spira/deploy
+          running=$(docker compose ps --status running -q api)
+          if [ -n "$running" ]; then
+            current=$(docker compose exec -T api printenv KB_VERSION) || current=
+          else
+            current=
+          fi
+          printf 'API KB_VERSION: %s\n' "${current:-unavailable}"
+
+          run_api() {
+            if [ -n "$running" ]; then
+              docker compose exec -T api "$@"
+            else
+              docker compose run --rm --no-deps -T api "$@"
+            fi
+          }
+
+          rds_counts() {
+            run_api python - <<'PY'
+          from sqlalchemy import text
+          from spira_server.db.engine import server_engine
+
+          with server_engine().connect() as conn:
+              conn.execute(text("SET LOCAL statement_timeout = '20s'"))
+              rows = conn.execute(text(
+                  "SELECT kb_version, count(*) FROM cases WHERE source = 'synthetic' "
+                  "GROUP BY kb_version ORDER BY kb_version"
+              ))
+              for version, count in rows:
+                  print(version, count)
+          PY
+          }
+
+          has_target() {
+            awk -v tag="$TARGET" '$1 == tag && $2 > 0 { found = 1 } END { exit !found }'
+          }
+
+          counts=$(rds_counts)
+          printf 'RDS synthetic counts:\n%s\n' "$counts"
+          if ! printf '%s\n' "$counts" | has_target; then
+            ./kb-cut.sh "$TARGET"
+            counts=$(rds_counts)
+            printf 'RDS synthetic counts after cut:\n%s\n' "$counts"
+            if ! printf '%s\n' "$counts" | has_target; then
+              echo "RDS has no synthetic rows for $TARGET after the cut." >&2
+              exit 1
+            fi
+          fi
+          REMOTE
+          )"
+
+          if [[ "$current" != "$TARGET" ]]; then
+            aws ssm put-parameter --name /spira/KB_VERSION --value "$TARGET" --type String --overwrite >/dev/null
+          fi
+
+          on_ec2 "TARGET=$TARGET; $(cat <<'REMOTE'
+          set -eu
+          cd /opt/spira/deploy
+          current=$(docker compose exec -T api printenv KB_VERSION) || current=
+          if [ "$current" != "$TARGET" ]; then
+            bash -o pipefail ./make-env.sh
+            if ! grep -Fxq "KB_VERSION=$TARGET" .env; then
+              echo "Generated .env does not contain KB_VERSION=$TARGET." >&2
+              exit 1
+            fi
+            docker compose up -d --force-recreate api
+          fi
+
+          actual=$(docker compose exec -T api printenv KB_VERSION)
+          if [ "$actual" != "$TARGET" ]; then
+            echo "API KB_VERSION is $actual, expected $TARGET." >&2
+            exit 1
+          fi
+          printf 'API KB_VERSION: %s\n' "$actual"
+
+          docker compose exec -T api python - "$TARGET" <<'PY'
+          import sys
+
+          from sqlalchemy import text
+          from spira_server.db.engine import kb_engine, server_engine
+
+          target = sys.argv[1]
+          query = text(
+              "SELECT count(*) FROM cases WHERE source = 'synthetic' AND kb_version = :target"
+          )
+          for label, engine in (("RDS", server_engine()), ("API kb_engine", kb_engine())):
+              with engine.connect() as conn:
+                  conn.execute(text("SET LOCAL statement_timeout = '20s'"))
+                  count = conn.execute(query, {"target": target}).scalar_one()
+              if not count:
+                  raise SystemExit(f"{label} has no synthetic rows for {target}")
+              print(f"{label}: {target}, {count} synthetic rows")
+          PY
+          REMOTE
+          )"
+
+          for attempt in $(seq 1 40); do
+            if http=$(curl -sS -m 5 -o /dev/null -w '%{http_code}' https://api.spirademo.click/health) &&
+               [ "$http" = 200 ]; then
+              break
+            fi
+            if [ "$attempt" = 40 ]; then
+              echo "API health did not return 200 (last status: ${http:-unavailable})." >&2
+              exit 1
+            fi
+            sleep 3
+          done
+          echo 'API health: HTTP 200'
+          actual=$(parameter_version)
+          if [[ "$actual" != "$TARGET" ]]; then
+            echo "Parameter Store KB_VERSION is $actual, expected $TARGET." >&2
+            exit 1
+          fi
+          printf 'Parameter Store KB_VERSION verified: %s\n' "$actual"
