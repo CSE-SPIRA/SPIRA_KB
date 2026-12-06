@@ -1,0 +1,871 @@
+{
+ "job_id": "A7-1_label_2_008",
+ "labels": [
+  {
+   "case_ref": "62f80851",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "도착 13일 뒤 화요일 경기 관람 일정에 맞춰, 응원봉을 준비하고 맥주와 오징어, 땅콩 같은 안주를 곁들여 경기를 함께 본다",
+     "bundle_items": [
+      "응원봉",
+      "맥주",
+      "땅콩",
+      "오징어",
+      "얼음컵"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "응원하며 맥주와 안주를 먹는다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "31d61310",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "42893988",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4adf60c3",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "도착 당일 토요일 반려동물 입양 일정에 맞춰, 사료와 배변패드, 켄넬, 장난감을 갖춰 강아지를 처음 맞이한다",
+     "bundle_items": [
+      "강아지 사료",
+      "배변패드",
+      "켄넬",
+      "강아지 장난감"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "강아지를 데려와 함께 살 준비를 한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e8f5b6e4",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "캐리어에 여행 파우치와 목베개, 귀마개, 안대를 챙겨 여행을 떠나 며칠 집을 비운다",
+     "bundle_items": [
+      "여행 파우치",
+      "목베개",
+      "귀마개",
+      "안대",
+      "하드 캐리어"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 짐을 꾸린다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0246eeab",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "기내용 캐리어와 여권 지갑, 세면도구 파우치, 일회용 칫솔, 수면 안대를 챙겨 비행기로 여행을 떠난다",
+     "bundle_items": [
+      "세면도구 파우치",
+      "일회용 칫솔",
+      "기내용 캐리어",
+      "수면 안대",
+      "여권 지갑"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "비행기 여행 짐을 꾸린다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "52a969d1",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "도착 12일 뒤 일요일 집들이 일정에 맞춰, 파티 플래터와 맥주, 감자칩, 나초를 종이컵에 내며 손님을 대접한다",
+     "bundle_items": [
+      "파티 플래터",
+      "맥주",
+      "감자칩",
+      "종이컵",
+      "나초",
+      "뒤집개"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "집들이",
+    "guests": "초대한 지인들",
+    "activity": "음식과 음료로 대접한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1409c16d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0ce85af4",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "도착 5일 뒤 목요일 반려동물 입양 일정에 맞춰, 사료와 밥그릇, 물그릇, 배변패드, 배변 봉투를 갖춰 강아지를 처음 맞이한다",
+     "bundle_items": [
+      "강아지 사료",
+      "밥그릇",
+      "배변 봉투",
+      "배변패드",
+      "물그릇"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "강아지를 데려올 준비를 한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b988599a",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "공기청정기 필터와 마스크, 창문 방진망, 정전기 청소포로 미세먼지에 대비해 실내 공기와 외출을 챙긴다",
+     "bundle_items": [
+      "공기청정기 필터",
+      "마스크",
+      "창문 방진망",
+      "정전기 청소포"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지에 대비한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d95efa34",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0b892405",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d86bac1b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "33b443df",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c26b0fcc",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "도착 1일 뒤 토요일 김장 일정에 맞춰, 절임배추와 고춧가루, 마늘을 김장 매트와 대용량 통으로 한꺼번에 담근다",
+     "bundle_items": [
+      "절임배추",
+      "고춧가루",
+      "김장 매트",
+      "대용량 통",
+      "마늘"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김치를 한꺼번에 담근다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a092b083",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b8fd9b2c",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "도착 1일 뒤 수요일 연말 모임 일정에 맞춰, 트리 오너먼트로 집을 꾸미고 사과주스를 준비해 연말 분위기를 낸다",
+     "bundle_items": [
+      "트리 오너먼트",
+      "사과주스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "연말 모임",
+    "guests": null,
+    "activity": "트리를 꾸민다",
+    "theme": "크리스마스·연말"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ad53b378",
+   "intents": [
+    {
+     "intent_id": "new_cat",
+     "intent_text": "고양이 화장실과 모래, 밥그릇, 스크래처, 모래 탈취제를 갖춰 고양이를 처음 맞이한다",
+     "bundle_items": [
+      "고양이 모래",
+      "고양이 밥그릇",
+      "고양이 화장실",
+      "모래 탈취제",
+      "스크래처"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "고양이와 함께 살 준비를 한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "757c7171",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "75bb7f62",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "39f05974",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "압축팩과 이불 보관함으로 이불을 정리·보관하고 이불 커버와 베개 커버를 바꿔 계절에 맞게 침구를 교체한다",
+     "bundle_items": [
+      "압축팩",
+      "이불 보관함",
+      "이불 커버",
+      "베개 커버"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "이불을 정리·보관하고 침구를 바꾼다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "91ecf621",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "수험서와 공부 타이머, 필기구, 포스트잇을 갖춰 시험 준비에 집중할 공부 환경을 만든다",
+     "bundle_items": [
+      "수험서",
+      "공부 타이머",
+      "필기구",
+      "포스트잇"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "시험 공부를 한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d4036de8",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "강아지 사료와 밥그릇, 배변패드, 하네스, 리드줄을 갖춰 강아지를 처음 맞이한다",
+     "bundle_items": [
+      "강아지 사료",
+      "배변패드",
+      "밥그릇",
+      "강아지 하네스",
+      "리드줄"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "강아지와 함께 살 준비를 한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cc3cb2ab",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 1일 뒤 토요일 생일 일정에 맞춰, 영유아 자녀의 생일을 케이크와 생일 초, 고깔모자, 풍선으로 집에서 축하하고 답례품을 준비한다",
+     "bundle_items": [
+      "케이크",
+      "생일 초",
+      "고깔모자",
+      "풍선",
+      "답례품 봉투"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "케이크와 파티 소품으로 생일을 축하한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "acffed96",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a69ecf15",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "건조대와 습도계, 실내건조 세제로 장마철 습기와 빨래 건조에 대비한다",
+     "bundle_items": [
+      "건조대",
+      "습도계",
+      "실내건조 세제"
+     ]
+    },
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "이동식 냉풍기와 선풍기, 인견 쿨매트, 아이스팩으로 여름 더위를 식힌다",
+     "bundle_items": [
+      "이동식 냉풍기",
+      "아이스팩",
+      "인견 쿨매트",
+      "선풍기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "장마 습기와 여름 더위에 대비한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "948b8845",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "91b61089",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "도착 9일 뒤 토요일 반려동물 입양 일정에 맞춰, 밥그릇과 켄넬, 배변패드, 배변 봉투, 간식을 갖춰 강아지를 처음 맞이한다",
+     "bundle_items": [
+      "강아지 밥그릇",
+      "켄넬",
+      "배변패드",
+      "배변 봉투",
+      "강아지 간식"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "강아지를 데려올 준비를 한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fdee4a56",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7c48c561",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bdf5e92a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "13eebc5f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "467dd121",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c284fef5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "17025f35",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2c704536",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ea34c13c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c8ef7907",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3912f63e",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "도착 1일 뒤 일요일 캠핑 일정에 맞춰, 캠핑 테이블과 부탄가스 버너, 이소가스, 일회용 접시를 챙겨 삼겹살을 구워 먹는 캠핑을 간다",
+     "bundle_items": [
+      "일회용 접시",
+      "부탄가스 버너",
+      "삼겹살",
+      "이소가스",
+      "캠핑 테이블"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "야외에서 삼겹살을 구워 먹는다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "377798b9",
+   "intents": [
+    {
+     "intent_id": "new_cat",
+     "intent_text": "도착 13일 뒤 수요일 반려동물 입양 일정에 맞춰, 고양이 화장실과 모래 삽을 갖춰 고양이를 처음 맞이한다",
+     "bundle_items": [
+      "모래 삽",
+      "고양이 화장실"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "고양이를 데려올 준비를 한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6ed7edbb",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a066d9e8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "768022a2",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "도착 6일 뒤 일요일 김장 일정에 맞춰, 절임배추와 고춧가루를 김장 매트와 김장 비닐, 김치통으로 한꺼번에 담근다",
+     "bundle_items": [
+      "김치통",
+      "절임배추",
+      "김장 비닐",
+      "김장 매트",
+      "고춧가루"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김치를 한꺼번에 담근다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7a799b79",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "초음파 가습기와 가습기 세정제, 전기요, 이불, 보습 크림으로 겨울 추위와 실내 건조에 대비한다",
+     "bundle_items": [
+      "보습 크림",
+      "이불",
+      "가습기 세정제",
+      "전기요",
+      "초음파 가습기"
+     ]
+    },
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "KF94 마스크와 공기청정기 필터로 미세먼지에 대비해 실내 공기와 외출을 챙긴다",
+     "bundle_items": [
+      "KF94 마스크",
+      "공기청정기 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "겨울 추위·건조와 미세먼지에 대비한다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ab5a64a8",
+   "intents": [
+    {
+     "intent_id": "wfh_start",
+     "intent_text": "노트북 거치대와 무선 키보드, 웹캠, USB 허브, 의자 쿠션을 갖춰 집에서 일할 홈오피스를 마련한다",
+     "bundle_items": [
+      "USB 허브",
+      "노트북 거치대",
+      "웹캠",
+      "의자 쿠션",
+      "무선 키보드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집에서 업무 공간을 갖춘다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fcf7ec50",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "기내용 캐리어와 여권 케이스, 자물쇠, 네임택, 여행용 압축팩을 챙겨 여행을 떠나 며칠 집을 비운다",
+     "bundle_items": [
+      "여권 케이스",
+      "자물쇠",
+      "기내용 캐리어",
+      "네임택",
+      "여행용 압축팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 짐을 꾸린다",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "57b2beb3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2ade5e12",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0e9537e8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0152ed8f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f9cd52be",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "00bfccd0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "695259ac",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "도착 13일 뒤 월요일 대청소 일정에 맞춰, 세정제와 카펫 청소기, 유리창 스퀴지, 극세사 걸레, 고무장갑으로 집 안 여러 곳을 한꺼번에 청소한다",
+     "bundle_items": [
+      "세정제",
+      "카펫 청소기",
+      "유리창 스퀴지",
+      "고무장갑",
+      "극세사 걸레"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "집 안 여러 곳을 청소한다",
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
