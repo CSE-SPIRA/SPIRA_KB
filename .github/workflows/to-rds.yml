@@ -9,37 +9,74 @@ on:
         description: KB tag (defaults to the highest kb-vN tag)
         type: string
         required: false
-concurrency:
-  group: aws-server
-  cancel-in-progress: false
 permissions:
   id-token: write
   contents: read
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      target: ${{ steps.tag.outputs.target }}
+      new: ${{ steps.tag.outputs.new }}
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+        with:
+          fetch-depth: 0
+      - name: Check KB tag
+        id: tag
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_TAG: ${{ inputs.tag }}
+          RUN_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_CREATED_AT: ${{ github.event.workflow_run.created_at }}
+        run: |
+          if [[ "$EVENT_NAME" == workflow_run && "$RUN_CONCLUSION" != success ]]; then
+            echo 'new=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          target=${INPUT_TAG:-$(git tag -l 'kb-v*' | sort -V | tail -1)}
+          if [[ ! "$target" =~ ^kb-v[0-9]+$ ]]; then
+            if [[ "$EVENT_NAME" == workflow_run ]]; then
+              echo 'new=false' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Expected a KB tag of the form kb-vN." >&2
+            exit 1
+          fi
+          git show-ref --verify --quiet "refs/tags/$target"
+          echo "target=$target" >> "$GITHUB_OUTPUT"
+
+          new=true
+          if [[ "$EVENT_NAME" == workflow_run ]]; then
+            tag_created_at=$(git for-each-ref --format='%(creatordate:unix)' "refs/tags/$target")
+            run_created_at=$(date -d "$RUN_CREATED_AT" +%s)
+            if (( tag_created_at < run_created_at )); then
+              new=false
+            fi
+          fi
+          echo "new=$new" >> "$GITHUB_OUTPUT"
   to-rds:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    needs: check
+    if: needs.check.outputs.new == 'true'
+    concurrency:
+      group: aws-server
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     environment: rds
     timeout-minutes: 90
     env:
       AWS_REGION: ap-northeast-2
       AWS_PAGER: ""
+      TARGET: ${{ needs.check.outputs.target }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Choose KB tag
-        shell: bash
-        env:
-          INPUT_TAG: ${{ inputs.tag }}
-        run: |
-          target=${INPUT_TAG:-$(git tag -l 'kb-v*' | sort -V | tail -1)}
-          if [[ ! "$target" =~ ^kb-v[0-9]+$ ]]; then
-            echo "Expected a KB tag of the form kb-vN." >&2
-            exit 1
-          fi
-          git show-ref --verify --quiet "refs/tags/$target"
-          echo "TARGET=$target" >> "$GITHUB_ENV"
       - uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: arn:aws:iam::124623493838:role/spira-deploy-gha
