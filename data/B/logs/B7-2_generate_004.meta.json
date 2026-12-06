@@ -1,0 +1,30 @@
+{
+ "job_id": "B7-2_generate_004",
+ "scope": "B",
+ "batch": "B7-2",
+ "role": "generate",
+ "company": "codex",
+ "person": "Y",
+ "prompt_version": "generate_bundle@v4",
+ "model_config": null,
+ "models_seen": [],
+ "usage": {
+  "input_tokens": 110669,
+  "cached_input_tokens": 68608,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 2514,
+  "reasoning_output_tokens": 24
+ },
+ "total_tokens": 181815,
+ "quota": null,
+ "attempts": 2,
+ "ok": true,
+ "errors": [
+  "[1회] 에이전트 실행 실패: Reading additional input from stdin...\n2026-12-06T12:59:26.236093Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown\n"
+ ],
+ "started_at": "2026-12-06T21:59:23+09:00",
+ "finished_at": "2026-12-06T22:03:04+09:00",
+ "seconds": 221,
+ "local_date": "2026-12-06",
+ "fake": false
+}
