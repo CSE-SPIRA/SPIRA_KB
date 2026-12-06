@@ -63,6 +63,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
       - id: load
         run: |
+          set -o pipefail
           python -m spira.runner load --commit | tee load.log
           echo "tag=$(sed -n 's/^✓ 태그 //p' load.log | sort -V | tail -1)" >> "$GITHUB_OUTPUT"
         env:
@@ -71,46 +72,3 @@ jobs:
         run: bash scripts/publish_status.sh
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-  to-rds:
-    needs: load
-    if: needs.load.outputs.tag != ''
-    runs-on: ubuntu-latest
-    environment: rds
-    concurrency:
-      group: aws-server
-      cancel-in-progress: false
-    permissions:
-      id-token: write
-      contents: read
-    env:
-      AWS_REGION: ap-northeast-2
-      TARGET: ${{ needs.load.outputs.tag }}
-    steps:
-      - uses: aws-actions/configure-aws-credentials@v4
-        with:
-          role-to-assume: arn:aws:iam::124623493838:role/spira-deploy-gha
-          aws-region: ap-northeast-2
-      - name: EC2에서 컷 → KB_VERSION → api 재시작
-        run: |
-          on_ec2() {
-            I=$(aws ec2 describe-instances --filters 'Name=tag:Name,Values=spira-server' 'Name=instance-state-name,Values=running' \
-              --query 'Reservations[].Instances[].InstanceId' --output text)
-            ID=$(aws ssm send-command --instance-ids "$I" --document-name AWS-RunShellScript \
-              --parameters "$(python3 -c 'import json,sys;print(json.dumps({"commands":[sys.argv[1]],"executionTimeout":["3600"]}))' "$1")" \
-              --query Command.CommandId --output text)
-            while :; do
-              S=$(aws ssm get-command-invocation --command-id "$ID" --instance-id "$I" --query Status --output text 2>/dev/null || echo Pending)
-              case "$S" in Pending|InProgress|Delayed) sleep 10;; *) break;; esac
-            done
-            aws ssm get-command-invocation --command-id "$ID" --instance-id "$I" --query '[StandardOutputContent,StandardErrorContent]' --output text | tail -30
-            [ "$S" = Success ]
-          }
-          CURRENT=$(aws ssm get-parameter --name /spira/KB_VERSION --query Parameter.Value --output text)
-          echo "RDS: $CURRENT · 새 태그: $TARGET"
-          [ "$CURRENT" != "$TARGET" ] || exit 0
-          on_ec2 "set -e; cd /opt/spira/deploy; ./kb-cut.sh $TARGET"
-          aws ssm put-parameter --name /spira/KB_VERSION --value "$TARGET" --type String --overwrite >/dev/null
-          on_ec2 "set -e; cd /opt/spira/deploy; ./make-env.sh >/dev/null; docker compose up -d api; grep '^KB_VERSION=' .env"
-          for i in $(seq 1 40); do curl -fsS -m 5 https://api.spirademo.click/health && exit 0; sleep 3; done
-          exit 1

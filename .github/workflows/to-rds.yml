@@ -1,0 +1,264 @@
+name: to-rds
+on:
+  workflow_run:
+    workflows: [pipeline]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: KB tag (defaults to the highest kb-vN tag)
+        type: string
+        required: false
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      target: ${{ steps.tag.outputs.target }}
+      new: ${{ steps.tag.outputs.new }}
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+        with:
+          fetch-depth: 0
+      - name: Check KB tag
+        id: tag
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_TAG: ${{ inputs.tag }}
+          RUN_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_CREATED_AT: ${{ github.event.workflow_run.created_at }}
+        run: |
+          if [[ "$EVENT_NAME" == workflow_run && "$RUN_CONCLUSION" != success ]]; then
+            echo 'new=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          target=${INPUT_TAG:-$(git tag -l 'kb-v*' | sort -V | tail -1)}
+          if [[ ! "$target" =~ ^kb-v[0-9]+$ ]]; then
+            if [[ "$EVENT_NAME" == workflow_run ]]; then
+              echo 'new=false' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Expected a KB tag of the form kb-vN." >&2
+            exit 1
+          fi
+          git show-ref --verify --quiet "refs/tags/$target"
+          echo "target=$target" >> "$GITHUB_OUTPUT"
+
+          new=true
+          if [[ "$EVENT_NAME" == workflow_run ]]; then
+            tag_created_at=$(git for-each-ref --format='%(creatordate:unix)' "refs/tags/$target")
+            run_created_at=$(date -d "$RUN_CREATED_AT" +%s)
+            if (( tag_created_at < run_created_at )); then
+              new=false
+            fi
+          fi
+          echo "new=$new" >> "$GITHUB_OUTPUT"
+  to-rds:
+    needs: check
+    if: needs.check.outputs.new == 'true'
+    concurrency:
+      group: aws-server
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    environment: rds
+    timeout-minutes: 45
+    env:
+      AWS_REGION: ap-northeast-2
+      AWS_PAGER: ""
+      TARGET: ${{ needs.check.outputs.target }}
+    steps:
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::124623493838:role/spira-deploy-gha
+          aws-region: ap-northeast-2
+          role-duration-seconds: 7200
+      - name: Prepare SSM helper
+        shell: bash
+        run: |
+          instance=$(aws ec2 describe-instances \
+            --filters 'Name=tag:Name,Values=spira-server' 'Name=instance-state-name,Values=running' \
+            --query 'Reservations[].Instances[].InstanceId' --output text)
+          if [[ ! "$instance" =~ ^i-[a-f0-9]+$ ]]; then
+            echo "Expected exactly one running spira-server instance." >&2
+            exit 1
+          fi
+
+          printf 'instance=%s\n' "$instance" > "$RUNNER_TEMP/on-ec2.sh"
+          cat >> "$RUNNER_TEMP/on-ec2.sh" <<'SSM'
+          on_ec2() {
+            local execution_timeout=1800
+            local params id deadline remaining response status
+            local errors=0 seen=0 sent
+            params=$(jq -nc --arg command "$1" --arg execution_timeout "$execution_timeout" \
+              '{commands: [$command], executionTimeout: [$execution_timeout]}')
+            id=$(aws ssm send-command --instance-ids "$instance" --document-name AWS-RunShellScript \
+              --timeout-seconds 300 --parameters "$params" --query Command.CommandId --output text)
+            printf 'SSM CommandId: %s\n' "$id"
+            sent=$SECONDS
+            deadline=$((sent + execution_timeout + 300))
+            while (( SECONDS < deadline )); do
+              remaining=$((deadline - SECONDS))
+              if response=$(timeout "${remaining}s" aws ssm get-command-invocation \
+                --command-id "$id" --instance-id "$instance" --output json \
+                --cli-connect-timeout 10 --cli-read-timeout 30 2>&1); then
+                seen=1
+                errors=0
+                status=$(jq -er '.Status' <<<"$response")
+                case "$status" in
+                  Pending|InProgress|Delayed|Cancelling) ;;
+                  *)
+                    printf 'SSM %s: %s\n' "$id" "$status"
+                    if [[ "$status" == Success ]]; then
+                      jq -r '.StandardOutputContent // empty' <<<"$response"
+                      jq -r '.StandardErrorContent // empty' <<<"$response" >&2
+                      return 0
+                    fi
+                    jq -r '.StandardOutputContent // empty' <<<"$response" | tail -60
+                    jq -r '.StandardErrorContent // empty' <<<"$response" | tail -60 >&2
+                    return 1
+                    ;;
+                esac
+              else
+                printf 'SSM %s poll error: %s\n' "$id" "$response" >&2
+                if (( seen || SECONDS - sent >= 60 )) || [[ "$response" != *'(InvocationDoesNotExist)'* ]]; then
+                  errors=$((errors + 1))
+                  if (( errors >= 3 )); then
+                    echo 'SSM polling failed three times in a row.' >&2
+                    return 1
+                  fi
+                fi
+              fi
+              remaining=$((deadline - SECONDS))
+              if (( remaining > 0 )); then
+                sleep "$((remaining < 10 ? remaining : 10))"
+              fi
+            done
+            printf 'SSM %s did not finish within %s seconds.\n' "$id" "$((execution_timeout + 300))" >&2
+            return 1
+          }
+          SSM
+
+      - name: sync
+        shell: bash
+        run: |
+          source "$RUNNER_TEMP/on-ec2.sh"
+          on_ec2 "bash -s -- $TARGET <<'SYNC'
+          $(cat <<'REMOTE'
+          set -euo pipefail
+          TARGET=$1
+          git -C /opt/spira/SPIRA fetch -q origin &&
+            git -C /opt/spira/SPIRA show origin/develop:deploy/aws/kb-sync.sh > /opt/spira/deploy/kb-sync.sh &&
+            chmod +x /opt/spira/deploy/kb-sync.sh || exit 1
+          cd /opt/spira/deploy
+          stamp=$(date -u +'%Y%m%dT%H%M%SZ')
+          ./kb-sync.sh "$TARGET" 2>&1 | tee "kb-sync-$TARGET-$stamp.log"
+          REMOTE
+          )
+          SYNC"
+
+      - name: version
+        shell: bash
+        run: |
+          current=$(aws ssm get-parameter --name /spira/KB_VERSION --query Parameter.Value --output text)
+          printf 'Parameter Store KB_VERSION: %s, target: %s\n' "$current" "$TARGET"
+          if [[ ! "$current" =~ ^kb-v[0-9]+$ ]]; then
+            echo 'Parameter Store KB_VERSION must be of the form kb-vN.' >&2
+            exit 1
+          fi
+          if awk -v current="${current#kb-v}" -v target="${TARGET#kb-v}" 'BEGIN {exit !(current+0 > target+0)}'; then
+            echo "Cannot lower KB_VERSION from $current to $TARGET." >&2
+            exit 1
+          fi
+          if [[ "$current" != "$TARGET" ]]; then
+            aws ssm put-parameter --name /spira/KB_VERSION --value "$TARGET" --type String --overwrite >/dev/null
+          fi
+
+      - name: restart
+        shell: bash
+        run: |
+          source "$RUNNER_TEMP/on-ec2.sh"
+          on_ec2 "TARGET=$TARGET; $(cat <<'REMOTE'
+          set -eu
+          cd /opt/spira/deploy
+          current=$(docker compose exec -T api printenv KB_VERSION) || current=
+          if [ "$current" != "$TARGET" ]; then
+            ./make-env.sh >/dev/null && docker compose up -d --force-recreate api
+          fi
+          REMOTE
+          )"
+
+      - name: verify
+        shell: bash
+        run: |
+          deadline=$((SECONDS + 120))
+          http=
+          while (( SECONDS < deadline )); do
+            remaining=$((deadline - SECONDS))
+            (( remaining > 0 )) || break
+            http=$(curl -sS --max-time "$((remaining < 5 ? remaining : 5))" \
+              -o /dev/null -w '%{http_code}' https://api.spirademo.click/health) || http=
+            if [[ "$http" == 200 ]]; then
+              break
+            fi
+            remaining=$((deadline - SECONDS))
+            if (( remaining > 0 )); then
+              sleep "$((remaining < 3 ? remaining : 3))"
+            fi
+          done
+          if [[ "$http" != 200 ]]; then
+            echo "API health did not return 200 (last status: ${http:-unavailable})." >&2
+            exit 1
+          fi
+          echo 'API health: HTTP 200'
+
+          source "$RUNNER_TEMP/on-ec2.sh"
+          on_ec2 "TARGET=$TARGET; $(cat <<'REMOTE'
+          set -eu
+          cd /opt/spira/deploy
+          actual=$(docker compose exec -T api printenv KB_VERSION)
+          if [ "$actual" != "$TARGET" ]; then
+            echo "API KB_VERSION is $actual, expected $TARGET." >&2
+            exit 1
+          fi
+          printf 'API KB_VERSION: %s\n' "$actual"
+
+          docker compose exec -T api python -c "$(cat <<'PY'
+          import sys
+
+          from sqlalchemy import text
+          from spira_server.db.engine import kb_engine
+          from spira_server.settings import get_settings
+
+          target = sys.argv[1]
+          settings = get_settings()
+          query = text("""
+              SELECT kb_version, count(*)
+              FROM cases
+              WHERE source = 'synthetic'
+                AND substring(kb_version from '^kb-v([0-9]+)$')::int <= :kb_version_number
+                AND (:sample >= 1.0 OR ('x' || substr(encode(sha256(convert_to(case_id, 'UTF8')), 'hex'), 1, 8))::bit(32)::bigint
+                                      < :sample * 4294967296)
+              GROUP BY kb_version
+              ORDER BY substring(kb_version from '^kb-v([0-9]+)$')::int
+          """)
+          with kb_engine().connect() as conn:
+              conn.execute(text("SET LOCAL statement_timeout = '20s'"))
+              counts = dict(conn.execute(query, {
+                  "kb_version_number": settings.kb_version_number,
+                  "sample": settings.kb_sample,
+              }).all())
+          for version, count in counts.items():
+              print(f"{version}: {count} synthetic rows")
+          if not counts.get(target):
+              raise SystemExit(f"API KB connection has no synthetic rows for {target}")
+          PY
+          )" "$TARGET"
+          REMOTE
+          )"
