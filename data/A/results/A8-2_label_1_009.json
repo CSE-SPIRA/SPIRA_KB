@@ -1,0 +1,866 @@
+{
+ "job_id": "A8-2_label_1_009",
+ "labels": [
+  {
+   "case_ref": "373594d0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4e72ae0b",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "도착 당일 토요일 출장 일정에 맞춰, 여권 지갑·여행용 유심·워시백·공병·칫솔 캡을 챙겨 해외로 떠나며 집을 비울 준비를 한다",
+     "bundle_items": [
+      "여권 지갑",
+      "칫솔 캡",
+      "공병 세트",
+      "여행용 유심",
+      "여행용 워시백"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "출장",
+    "guests": null,
+    "activity": "해외 출장 짐 챙기기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ef7d84af",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "혼자 사는 어르신 가구가 옷장 제습제와 리필, 신발 건조기, 신발 탈취제로 옷장과 신발의 습기·냄새를 잡는 대비를 한다",
+     "bundle_items": [
+      "신발 탈취제",
+      "옷장 제습제",
+      "제습제 리필",
+      "신발 건조기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "옷장·신발 습기 제거",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "de967bde",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "스팀 밀대와 패드, 청소 솔, 고무장갑, 청소 세제 세트를 갖춰 집 안 여러 곳을 한꺼번에 대청소한다",
+     "bundle_items": [
+      "청소 솔",
+      "스팀 밀대",
+      "고무장갑",
+      "청소 세제 세트",
+      "스팀 밀대 패드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "대청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "493779dc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ce2d07db",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "trip_away"
+   ]
+  },
+  {
+   "case_ref": "1b134c61",
+   "intents": [
+    {
+     "intent_id": "new_cat",
+     "intent_text": "도착 2일 뒤 수요일 반려동물 입양 일정에 맞춰, 후드형 화장실·벤토나이트 모래·모래삽·스크래처·캣닢을 갖추고 고양이를 맞이한다",
+     "bundle_items": [
+      "모래삽",
+      "벤토나이트 모래",
+      "골판지 스크래처",
+      "후드형 고양이 화장실",
+      "캣닢 가루"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "고양이 맞이 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "db750bc3",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "보쌈 고기와 쌈채소를 보쌈 접시에 차리고 하이볼을 아이스 버킷과 함께 내어 집에서 지인을 대접한다",
+     "bundle_items": [
+      "쌈채소",
+      "하이볼",
+      "보쌈 고기",
+      "보쌈 접시",
+      "아이스 버킷"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "보쌈과 술 대접",
+    "theme": null
+   },
+   "alternatives": [
+    "family_gathering"
+   ]
+  },
+  {
+   "case_ref": "ed2caec9",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "미세먼지 방충망을 고무줄과 롤러로 직접 설치하고 KF94 마스크와 케이스를 챙겨 실내 공기와 외출의 미세먼지에 대비한다",
+     "bundle_items": [
+      "방충망 고무줄",
+      "미세먼지 방충망",
+      "KF94 마스크",
+      "마스크 케이스",
+      "방충망 롤러"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "방충망 교체와 마스크 준비",
+    "theme": "미세먼지 대비"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c5e52c06",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 다음 날 토요일 생일 일정에 맞춰, 영유아 자녀가 있는 집에서 케이크·생일 초·고깔모자·풍선을 차리고 답례품 봉투를 준비해 아이 생일 파티를 연다",
+     "bundle_items": [
+      "케이크",
+      "생일 초",
+      "고깔모자",
+      "풍선",
+      "답례품 봉투"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 파티",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5ed78986",
+   "intents": [
+    {
+     "intent_id": "kids_playdate",
+     "intent_text": "초등 자녀의 친구들이 집에 놀러 올 때 놀이 매트 위에서 점토 놀이를 하고 미니 쿠키를 종이 접시에 담아 간식으로 낸다",
+     "bundle_items": [
+      "미니 쿠키",
+      "점토 놀이 세트",
+      "종이 접시",
+      "점토 찍기틀",
+      "놀이 매트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "아이 친구들",
+    "activity": "점토 놀이와 간식",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0a0de9a7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "39f21342",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3831cd42",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f5a0a556",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8c75e5cc",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "혼자 사는 직장인이 분사형 밀대와 패드, 바닥 세정제, 욕실 세정제, 타일 솔, 스퀴지로 바닥과 욕실을 한꺼번에 청소한다",
+     "bundle_items": [
+      "밀대 패드",
+      "욕실 스퀴지",
+      "욕실 세정제",
+      "타일 솔",
+      "분사형 밀대",
+      "바닥 세정제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "바닥·욕실 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "52127543",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d45c74f3",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b2fae4f8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c19fe1af",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2768838d",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "스파클링 와인을 와인 쿨러와 얼음으로 차게 하고 치즈를 곁들여, 일회용 와인잔과 와인잔 마커로 여러 사람이 마시는 와인 모임을 집에서 연다",
+     "bundle_items": [
+      "일회용 와인잔",
+      "와인 쿨러",
+      "얼음",
+      "스파클링 와인",
+      "와인잔 마커",
+      "치즈"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "연말 모임",
+    "guests": null,
+    "activity": "와인과 치즈 즐기기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dd6fa5bb",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "26af74c4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4b8f8c61",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "41fd8b9e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1b6c51dc",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "도착 2일 뒤 금요일 크리스마스를 앞두고, 초등 자녀가 있는 집에서 탁상 트리를 장식볼·트리 스커트·전구 줄 조명·장식 고리로 꾸민다",
+     "bundle_items": [
+      "장식 고리",
+      "전구 줄 조명",
+      "트리 장식볼",
+      "탁상 트리",
+      "트리 스커트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "트리와 집 꾸미기",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "244b3c4b",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "머미형 침낭과 라이너·압축 주머니, 접이식 요, 이소가스 버너와 이소가스, 코펠을 챙겨 야외에서 자고 오는 캠핑을 준비한다",
+     "bundle_items": [
+      "이소가스 버너",
+      "침낭 라이너",
+      "머미형 침낭",
+      "침낭 압축 주머니",
+      "캠핑 코펠",
+      "이소가스",
+      "접이식 요"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9266c42a",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "도착 8일 뒤 목요일 여행 일정에 맞춰, 압축팩과 펌프, 세면 파우치, 샴푸 공병, 칫솔 케이스로 여행 짐을 꾸린다",
+     "bundle_items": [
+      "여행용 압축팩",
+      "여행용 세면 파우치",
+      "샴푸 공병",
+      "압축팩 펌프",
+      "칫솔 케이스"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 짐 꾸리기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "704337a4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fdce6259",
+   "intents": [
+    {
+     "intent_id": "anniversary_dinner",
+     "intent_text": "안심 스테이크를 로즈메리·스테이크 소스와 함께 굽고 촛대와 테이블 캔들을 켜 집에서 특별한 저녁을 차린다",
+     "bundle_items": [
+      "스테이크 소스",
+      "촛대",
+      "안심 스테이크",
+      "로즈메리",
+      "테이블 캔들"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "기념일",
+    "guests": null,
+    "activity": "스테이크 저녁 식사",
+    "theme": "캔들 디너"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "de9b6acf",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "순살치킨과 치킨무, 맥주를 차리고 LED 응원봉과 건전지를 준비해 경기를 응원하며 본다",
+     "bundle_items": [
+      "맥주",
+      "치킨무",
+      "응원봉 건전지",
+      "LED 응원봉",
+      "순살치킨"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "치킨과 맥주를 곁들인 응원",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f35542e1",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "여행 가이드북과 지도를 보며 세면 파우치·칫솔 케이스·여행용 공병을 챙겨 여행을 떠날 준비를 한다",
+     "bundle_items": [
+      "여행 가이드북",
+      "지도",
+      "여행용 세면 파우치",
+      "칫솔 케이스",
+      "여행용 공병"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여행 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ec947b0a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "100e926c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3e899887",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "실내건조 세제, 빨래 건조대, 세탁 옷걸이, 디지털 습도계를 갖춰 실내에서 빨래를 말리며 습기를 관리한다",
+     "bundle_items": [
+      "실내건조 세제",
+      "디지털 습도계",
+      "빨래 건조대",
+      "세탁 옷걸이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "실내 빨래 건조",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "10d0efed",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "반려묘와 사는 1인 직장인 가구가 오일 라디에이터를 들여 추위에 대비한다",
+     "bundle_items": [
+      "오일 라디에이터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "난방 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e5951e21",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c08f2c6e",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "제기 세트와 제기 보관함을 갖추고 동태포·부침가루·달걀로 전을 부쳐 차례상을 준비한다",
+     "bundle_items": [
+      "달걀",
+      "제기 보관함",
+      "부침가루",
+      "제기 세트",
+      "동태포"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "전 부치기와 상차림",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "de8ee17a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0ec1ed88",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a08db62a",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "도착 2일 뒤 토요일 여행 일정에 맞춰, 부부·커플 가구가 여행용 파우치·캐리어 벨트·휴대용 칫솔·목베개를 챙겨 여행을 떠난다",
+     "bundle_items": [
+      "여행용 파우치",
+      "캐리어 벨트",
+      "휴대용 칫솔",
+      "목베개"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 짐 챙기기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4c9b7ae5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "78c730bb",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "14f0f9a9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ad5fcf4a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "40d0210b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "eb5d54ae",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "kimjang",
+    "kid_birthday_party",
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "de114541",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "혼자 사는 어르신 가구가 솔로 텐트·그라운드시트·캠핑 버너·이소가스·코펠을 갖춰 혼자 자고 오는 캠핑을 준비한다",
+     "bundle_items": [
+      "캠핑 버너",
+      "솔로 텐트",
+      "그라운드시트",
+      "이소가스",
+      "코펠"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "솔로 캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1515888b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1f2bb308",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_workout_start",
+    "holiday_feast"
+   ]
+  },
+  {
+   "case_ref": "b4ffe962",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "11238285",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "머핀 틀과 유산지, 박력분, 베이킹파우더, 달걀로 집에서 머핀을 굽는다",
+     "bundle_items": [
+      "머핀 틀",
+      "달걀",
+      "머핀 유산지",
+      "박력분",
+      "베이킹파우더"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "머핀 굽기",
+    "theme": null
+   },
+   "alternatives": [
+    "anniversary_dinner"
+   ]
+  },
+  {
+   "case_ref": "a794b9da",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
