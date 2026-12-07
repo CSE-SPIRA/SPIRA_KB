@@ -1,0 +1,211 @@
+{
+ "metrics": {
+  "cases": 1000,
+  "items": {
+   "none_ratio": {
+    "value": 0.662,
+    "target": [
+     0.6,
+     0.75
+    ],
+    "ok": true
+   },
+   "calendar_shortcut": {
+    "value": 0.03378547674027358,
+    "target": [
+     0,
+     0.05
+    ],
+    "ok": true,
+    "by_type": {
+     "A": {
+      "diff": 0.013422818791946308,
+      "unrelated": 149,
+      "no_calendar": 301
+     },
+     "B": {
+      "diff": 0.02728780340720638,
+      "unrelated": 67,
+      "no_calendar": 99
+     },
+     "C": {
+      "diff": 0.2272727272727273,
+      "unrelated": 9,
+      "no_calendar": 22
+     },
+     "D": {
+      "diff": 0.10331930808789153,
+      "unrelated": 31,
+      "no_calendar": 69
+     },
+     "E": {
+      "diff": -0.06293706293706292,
+      "unrelated": 13,
+      "no_calendar": 22
+     },
+     "W": {
+      "diff": 0.043720930232558144,
+      "unrelated": 25,
+      "no_calendar": 43
+     }
+    }
+   },
+   "label_agreement": {
+    "value": 0.888,
+    "target": [
+     0.85,
+     0.97
+    ],
+    "ok": true
+   },
+   "b_recall": {
+    "value": 0.876,
+    "target": [
+     0.85,
+     1
+    ],
+    "ok": true
+   },
+   "w_seen": {
+    "value": 0.49,
+    "target": [
+     0.3,
+     0.7
+    ],
+    "ok": true
+   },
+   "per_intent": {
+    "value": 0,
+    "low": [],
+    "ok": true
+   },
+   "checks": {
+    "value": 0,
+    "total": 120,
+    "ok": true
+   }
+  },
+  "unseen_intent": 147,
+  "unclassified": 2,
+  "frequent_splits": [
+   [
+    "none ↔ unclassified",
+    29
+   ],
+   [
+    "home_baking ↔ none",
+    8
+   ],
+   [
+    "none ↔ winter_dry_cold",
+    7
+   ],
+   [
+    "deep_cleaning ↔ none",
+    5
+   ],
+   [
+    "christmas_party ↔ none",
+    5
+   ],
+   [
+    "none ↔ summer_heat",
+    4
+   ],
+   [
+    "holiday_feast ↔ none",
+    4
+   ],
+   [
+    "kid_birthday_party ↔ none",
+    4
+   ],
+   [
+    "anniversary_dinner ↔ unclassified",
+    3
+   ],
+   [
+    "camping_trip ↔ none",
+    3
+   ]
+  ],
+  "intent_counts": {
+   "winter_dry_cold": 21,
+   "trip_away": 20,
+   "christmas_party": 20,
+   "home_party": 18,
+   "watch_party": 16,
+   "camping_trip": 16,
+   "adult_birthday": 16,
+   "deep_cleaning": 16,
+   "summer_heat": 16,
+   "guest_overnight": 16,
+   "exam_focus": 14,
+   "fine_dust": 14,
+   "holiday_feast": 14,
+   "home_baking": 13,
+   "family_gathering": 12,
+   "rainy_season": 12,
+   "closet_change": 12,
+   "new_cat": 11,
+   "picnic_lunchbox": 11,
+   "kid_birthday_party": 9,
+   "meal_prep": 9,
+   "home_workout_start": 9,
+   "school_start": 9,
+   "moving_in": 8,
+   "kids_vacation": 8,
+   "kimjang": 8,
+   "kids_playdate": 6,
+   "anniversary_dinner": 6,
+   "new_dog": 5,
+   "wfh_start": 5
+  },
+  "diversity": {
+   "top_with": {
+    "checked": 18,
+    "over": 16,
+    "max": 0.4,
+    "worst": [
+     {
+      "cue": "케이크 시트",
+      "with": "생크림",
+      "share": 1.0,
+      "bundles": 10
+     },
+     {
+      "cue": "전기요",
+      "with": "전기요 커버",
+      "share": 0.9166666666666666,
+      "bundles": 12
+     },
+     {
+      "cue": "스크래처",
+      "with": "모래 삽",
+      "share": 0.9090909090909091,
+      "bundles": 11
+     },
+     {
+      "cue": "미세먼지 측정기",
+      "with": "건전지",
+      "share": 0.8125,
+      "bundles": 16
+     },
+     {
+      "cue": "냉풍기",
+      "with": "멀티탭",
+      "share": 0.7272727272727273,
+      "bundles": 11
+     }
+    ]
+   },
+   "hints_used": 0.6715686274509803,
+   "hinted_goals": 204,
+   "hints_over_one": 9,
+   "kind_followed": 0.7389473684210527,
+   "kind_slots": 475
+  }
+ },
+ "review": null,
+ "verdict": null
+}
