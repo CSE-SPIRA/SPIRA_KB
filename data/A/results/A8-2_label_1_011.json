@@ -1,0 +1,878 @@
+{
+ "job_id": "A8-2_label_1_011",
+ "labels": [
+  {
+   "case_ref": "48484d70",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a9eb3273",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "도착 7일 뒤 월요일 손님 방문 일정에 맞춰, 자고 갈 손님이 덮을 손님용 누비이불을 갖춰 둔다",
+     "bundle_items": [
+      "손님용 누비이불"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 숙박",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ff9f3b6e",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "1인 가구가 이불솜을 새로 갖추고, 이불 수납함과 옷장탈취제로 이불과 옷장을 바꿔 정리·보관한다",
+     "bundle_items": [
+      "이불솜",
+      "이불 수납함",
+      "옷장탈취제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "이불·옷장 정리",
+    "theme": null
+   },
+   "alternatives": [
+    "winter_dry_cold"
+   ]
+  },
+  {
+   "case_ref": "f1409aaf",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bccf7109",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "rainy_season",
+    "winter_dry_cold"
+   ]
+  },
+  {
+   "case_ref": "f6df71e0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1887b342",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "59c7338e",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "도착 14일 뒤 일요일 김장 일정에 맞춰, 절임배추와 김치 양념, 김장 매트·장갑, 김치통을 갖춰 김장을 한다",
+     "bundle_items": [
+      "절임배추",
+      "김치 양념",
+      "김장 매트",
+      "김장 장갑",
+      "김치통"
+     ]
+    },
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "에어컨 필터를 교체·청소하고 타워형 냉풍기와 아이스팩을 갖춰 더위를 식힐 준비를 한다",
+     "bundle_items": [
+      "에어컨 교체 필터",
+      "필터 청소솔",
+      "타워형 냉풍기",
+      "아이스팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김장, 냉방 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c98d3ce2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "27cf3958",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3daa7519",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8a243c53",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "컵케이크에 숫자 초를 꽂아 라이터로 불을 붙이고 디저트 접시에 나눠 먹으며 집에서 생일을 축하한다",
+     "bundle_items": [
+      "컵케이크",
+      "숫자 초",
+      "라이터",
+      "디저트 접시"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "kid_birthday_party"
+   ]
+  },
+  {
+   "case_ref": "0d209da7",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "도착 12일 뒤 화요일 김장 일정에 맞춰, 절임배추와 김치 양념, 김장 장갑, 김치통, 누름판을 갖춰 김장을 한다",
+     "bundle_items": [
+      "절임배추",
+      "김치 양념",
+      "김장 장갑",
+      "김치통",
+      "누름판"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김장",
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "b2555240",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3c76ae9c",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "제기 접시와 제수용 약과를 갖추고 동태포·부침가루·달걀로 전을 부쳐 차례상을 준비한다",
+     "bundle_items": [
+      "제기 접시",
+      "제수용 약과",
+      "동태포",
+      "부침가루",
+      "달걀"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "차례 음식 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0f7d0453",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "도착 당일 토요일 경기 관람 일정에 맞춰, 응원봉을 들고 치킨·맥주·감자칩·나초를 먹으며 경기를 함께 본다",
+     "bundle_items": [
+      "응원봉",
+      "치킨",
+      "맥주",
+      "감자칩",
+      "나초"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "경기 응원하며 보기",
+    "theme": "응원"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "60b661ef",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "31ed36d9",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "유리 세정제·스퀴지·청소천으로 유리를 닦고, 바닥 세정제·회전 밀대·극세사 패드로 바닥까지 한꺼번에 청소한다",
+     "bundle_items": [
+      "유리 세정제",
+      "유리 스퀴지",
+      "유리 청소천",
+      "바닥 세정제",
+      "회전 밀대",
+      "극세사 패드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "유리·바닥 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5db27eb0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f98ab510",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "박력분과 유산지를 갖춰 집에서 과자나 케이크를 굽는다",
+     "bundle_items": [
+      "박력분",
+      "유산지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "베이킹",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3f386da1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "35143bc8",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "기내용 캐리어와 수하물 태그, 캐리어 벨트, 여권 케이스, 여행 파우치를 갖춰 비행기를 타는 해외여행을 떠날 준비를 한다",
+     "bundle_items": [
+      "기내용 캐리어",
+      "수하물 태그",
+      "캐리어 벨트",
+      "여권 케이스",
+      "여행 파우치"
+     ]
+    },
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "치즈케이크를 케이크 받침에 올려 생일 토퍼를 꽂고, 장미 꽃다발을 꽃병에 꽂아 어른의 생일을 축하한다",
+     "bundle_items": [
+      "치즈케이크",
+      "케이크 받침",
+      "생일 토퍼",
+      "장미 꽃다발",
+      "꽃병"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하, 여행 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c3470ffa",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a30661f4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f99f3afc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d5951b07",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "중·고등학생 자녀가 있는 집에서 크리스마스트리에 별 장식과 전구 줄 조명을 달고, 어드벤트 캘린더를 채우고 선물을 포장하며 크리스마스를 준비한다",
+     "bundle_items": [
+      "솔잎 크리스마스트리",
+      "별 장식",
+      "전구 줄 조명",
+      "채우는 어드벤트 캘린더",
+      "선물 포장지",
+      "초콜릿"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "집 꾸미기, 선물 준비",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5102e341",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "1인 가구가 요가매트, 덤벨, 폼롤러를 갖춰 집에서 운동을 시작한다",
+     "bundle_items": [
+      "요가매트",
+      "덤벨",
+      "폼롤러"
+     ]
+    },
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "제습제와 제습기 필터, 곰팡이 제거제를 갖춰 집 안 습기와 곰팡이에 대비한다",
+     "bundle_items": [
+      "제습제",
+      "제습기 필터",
+      "곰팡이 제거제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝, 습기·곰팡이 관리",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4fe30db5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "summer_heat"
+   ]
+  },
+  {
+   "case_ref": "df9e6ee5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e2daf084",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "89980420",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "winter_dry_cold"
+   ]
+  },
+  {
+   "case_ref": "ee27ab6d",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "창문에 문풍지를 붙여 외풍을 막고 전기난로와 온도계를 갖춰 실내 추위에 대비한다",
+     "bundle_items": [
+      "창문 문풍지",
+      "전기난로",
+      "온도계"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "방한 준비",
+    "theme": "겨울"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c0f50a06",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "도착 7일 뒤 목요일 대청소 일정에 맞춰, 밀대 걸레와 물걸레 밀대, 바닥 세정제, 극세사 먼지떨이로 집 안을 한꺼번에 청소한다",
+     "bundle_items": [
+      "밀대 걸레",
+      "물걸레 밀대",
+      "바닥 세정제",
+      "극세사 먼지떨이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "바닥 청소와 먼지 털기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "616f3fc2",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "대학생이 있는 집에서 책상과 의자, 독서대, 페이지 홀더, 공부 타이머, 플래너를 갖추고 웹캠까지 설치해 집중해서 공부할 환경을 만든다",
+     "bundle_items": [
+      "디지털 공부 타이머",
+      "공부 플래너",
+      "각도조절 독서대",
+      "페이지 홀더",
+      "컴퓨터 책상",
+      "사무용 의자",
+      "USB 웹캠",
+      "웹캠 삼각대"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "공부",
+    "theme": null
+   },
+   "alternatives": [
+    "wfh_start"
+   ]
+  },
+  {
+   "case_ref": "883e46d6",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 8일 뒤 수요일 생일 일정에 맞춰, 핸드 믹서와 생크림·딸기로 케이크를 직접 만들고 생일 가랜드를 걸어 자녀의 생일을 집에서 축하한다",
+     "bundle_items": [
+      "케이크용 생크림",
+      "딸기",
+      "핸드 믹서",
+      "케이크 상자",
+      "생일 가랜드",
+      "탈부착 벽걸이 후크",
+      "콜라"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "케이크 만들기와 생일 장식",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday",
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "3a3f1ca2",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 다음 날인 토요일 생일 일정에 맞춰, 영유아 자녀의 생일 파티를 케이크, 생일 초, 고깔모자, 풍선으로 열고 손님에게 줄 답례품을 준비한다",
+     "bundle_items": [
+      "케이크",
+      "생일 초",
+      "고깔모자",
+      "풍선",
+      "답례품 봉투"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": "답례품을 받을 손님",
+    "activity": "생일 파티",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c312dcb9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d534c1fc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0a6fb7a5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9162d809",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip",
+    "winter_dry_cold"
+   ]
+  },
+  {
+   "case_ref": "9f3f4382",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "도착 11일 뒤 토요일 생일 일정과 관련해, 생일 케이크와 초, 케이크 서버, 튤립 꽃다발과 꽃병으로 어른의 생일을 축하한다",
+     "bundle_items": [
+      "생일 케이크",
+      "케이크 초",
+      "케이크 서버",
+      "튤립 꽃다발",
+      "꽃병"
+     ]
+    },
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "습식 카펫 청소기와 카펫 세정제, 얼룩 제거제, 양모 먼지떨이로 카펫과 집 안 먼지를 한꺼번에 청소한다",
+     "bundle_items": [
+      "습식 카펫 청소기",
+      "카펫 세정제",
+      "얼룩 제거제",
+      "양모 먼지떨이",
+      "먼지떨이 세척솔"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하, 카펫 청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9faa9f39",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1d68b630",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "kid_birthday_party",
+    "adult_birthday",
+    "home_workout_start"
+   ]
+  },
+  {
+   "case_ref": "4ae80fff",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fe0fbb05",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fbbb9bf2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3d7c68ea",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6f6215a7",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "도착 14일 뒤 수요일 손님 방문 일정에 맞춰, 자고 갈 손님을 위해 손님 이불과 베개, 일회용 칫솔, 치약, 세면컵을 갖춰 둔다",
+     "bundle_items": [
+      "손님 이불",
+      "베개",
+      "일회용 칫솔",
+      "치약",
+      "세면컵"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "자고 가는 손님",
+    "activity": "손님 숙박",
+    "theme": null
+   },
+   "alternatives": [
+    "home_party"
+   ]
+  },
+  {
+   "case_ref": "a26e37c2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e797aa36",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_workout_start"
+   ]
+  },
+  {
+   "case_ref": "53680115",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dc73817a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "73da37d4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
