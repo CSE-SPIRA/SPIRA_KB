@@ -1,0 +1,215 @@
+{
+ "metrics": {
+  "cases": 1000,
+  "items": {
+   "none_ratio": {
+    "value": 0.693,
+    "target": [
+     0.6,
+     0.75
+    ],
+    "ok": true
+   },
+   "calendar_shortcut": {
+    "value": -0.02393267962546489,
+    "target": [
+     0,
+     0.05
+    ],
+    "ok": true,
+    "by_type": {
+     "A": {
+      "diff": -0.006734006734006734,
+      "unrelated": 153,
+      "no_calendar": 297
+     },
+     "B": {
+      "diff": -0.13333333333333341,
+      "unrelated": 69,
+      "no_calendar": 105
+     },
+     "C": {
+      "diff": -0.019480519480519543,
+      "unrelated": 11,
+      "no_calendar": 14
+     },
+     "D": {
+      "diff": -0.025712949976624593,
+      "unrelated": 31,
+      "no_calendar": 69
+     },
+     "E": {
+      "diff": -0.012499999999999956,
+      "unrelated": 15,
+      "no_calendar": 16
+     },
+     "W": {
+      "diff": 0.13333333333333336,
+      "unrelated": 25,
+      "no_calendar": 45
+     }
+    }
+   },
+   "label_agreement": {
+    "value": 0.907,
+    "target": [
+     0.85,
+     0.97
+    ],
+    "ok": true
+   },
+   "b_recall": {
+    "value": 0.748,
+    "target": [
+     0.85,
+     1
+    ],
+    "ok": false
+   },
+   "w_seen": {
+    "value": 0.41,
+    "target": [
+     0.3,
+     0.7
+    ],
+    "ok": true
+   },
+   "per_intent": {
+    "value": 4,
+    "low": [
+     "family_gathering",
+     "kids_playdate",
+     "watch_party",
+     "anniversary_dinner"
+    ],
+    "ok": false
+   },
+   "checks": {
+    "value": 0,
+    "total": 120,
+    "ok": true
+   }
+  },
+  "unseen_intent": 187,
+  "unclassified": 6,
+  "frequent_splits": [
+   [
+    "family_gathering ↔ none",
+    7
+   ],
+   [
+    "none ↔ unclassified",
+    7
+   ],
+   [
+    "adult_birthday ↔ none",
+    6
+   ],
+   [
+    "home_party ↔ none",
+    5
+   ],
+   [
+    "kids_playdate ↔ none",
+    5
+   ],
+   [
+    "kid_birthday_party ↔ none",
+    5
+   ],
+   [
+    "none ↔ watch_party",
+    4
+   ],
+   [
+    "moving_in ↔ none",
+    3
+   ],
+   [
+    "none ↔ wfh_start",
+    3
+   ],
+   [
+    "trip_away ↔ unclassified",
+    3
+   ]
+  ],
+  "intent_counts": {
+   "deep_cleaning": 29,
+   "winter_dry_cold": 21,
+   "summer_heat": 19,
+   "camping_trip": 19,
+   "christmas_party": 18,
+   "trip_away": 18,
+   "home_party": 15,
+   "guest_overnight": 14,
+   "picnic_lunchbox": 14,
+   "exam_focus": 14,
+   "home_baking": 13,
+   "closet_change": 13,
+   "adult_birthday": 13,
+   "kid_birthday_party": 11,
+   "new_cat": 10,
+   "fine_dust": 10,
+   "meal_prep": 9,
+   "rainy_season": 9,
+   "school_start": 8,
+   "kids_vacation": 8,
+   "new_dog": 6,
+   "holiday_feast": 6,
+   "kimjang": 5,
+   "watch_party": 5,
+   "anniversary_dinner": 4,
+   "wfh_start": 4,
+   "moving_in": 4,
+   "home_workout_start": 4,
+   "family_gathering": 3
+  },
+  "diversity": {
+   "top_with": {
+    "checked": 22,
+    "over": 20,
+    "max": 0.4,
+    "worst": [
+     {
+      "cue": "카나페 크래커",
+      "with": "크림치즈",
+      "share": 0.9166666666666666,
+      "bundles": 12
+     },
+     {
+      "cue": "생일 초",
+      "with": "라이터",
+      "share": 0.9,
+      "bundles": 10
+     },
+     {
+      "cue": "공부 타이머",
+      "with": "건전지",
+      "share": 0.9,
+      "bundles": 10
+     },
+     {
+      "cue": "꽃다발",
+      "with": "꽃병",
+      "share": 0.8,
+      "bundles": 15
+     },
+     {
+      "cue": "가습기",
+      "with": "가습기 세정제",
+      "share": 0.6666666666666666,
+      "bundles": 15
+     }
+    ]
+   },
+   "hints_used": 0.7136929460580913,
+   "hinted_goals": 241,
+   "hints_over_one": 13,
+   "kind_followed": 0.7318007662835249,
+   "kind_slots": 522
+  }
+ },
+ "review": null,
+ "verdict": null
+}
