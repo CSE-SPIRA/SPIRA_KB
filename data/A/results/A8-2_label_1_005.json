@@ -1,0 +1,855 @@
+{
+ "job_id": "A8-2_label_1_005",
+ "labels": [
+  {
+   "case_ref": "783d6647",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "오일 라디에이터로 난방을 하고 기화식 가습기와 가습 필터로 실내 건조를 막아 겨울 추위·건조에 대비한다",
+     "bundle_items": [
+      "오일 라디에이터",
+      "기화식 가습기",
+      "가습 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "난방·가습 준비",
+    "theme": "겨울 대비"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8353fa67",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "머미형 침낭과 라이너, 자충 매트, 텐트 바닥포, 수리 패치, 압축가방을 갖춰 야외에서 자고 오는 캠핑을 준비한다",
+     "bundle_items": [
+      "침낭 압축가방",
+      "침낭 라이너",
+      "머미형 침낭",
+      "자충 매트",
+      "매트 수리 패치",
+      "텐트 바닥포"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "267fc977",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "80f61162",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "19efa603",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "도착 2일 뒤 토요일 여행 일정에 맞춰, 여행용 파우치·휴대용 칫솔·목베개·캐리어 벨트를 챙겨 집을 비우는 여행을 준비한다",
+     "bundle_items": [
+      "여행용 파우치",
+      "캐리어 벨트",
+      "휴대용 칫솔",
+      "목베개"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "여행",
+    "guests": null,
+    "activity": "여행 짐 챙기기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "03d22f96",
+   "intents": [
+    {
+     "intent_id": "school_start",
+     "intent_text": "도착 12일 뒤 화요일 입학·개학 일정에 맞춰, 책가방·바인더·인덱스 탭·단어장·노트북 파우치로 새 학기 학교생활을 준비한다",
+     "bundle_items": [
+      "책가방",
+      "링 바인더",
+      "바인더 속지",
+      "인덱스 탭",
+      "단어장",
+      "노트북 파우치"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "입학·개학",
+    "guests": null,
+    "activity": "새 학기 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fb7c352a",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "에어베드와 전동 펌프, 매트리스 커버로 잠자리를 마련하고 일회용 실내화를 갖춰 자고 가는 손님을 맞는다",
+     "bundle_items": [
+      "에어베드",
+      "전동 펌프",
+      "매트리스 커버",
+      "일회용 실내화"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "자고 가는 손님",
+    "activity": "손님 잠자리 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c0217000",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "이불 세탁망·이불솜·지퍼 이불 커버로 이불을 바꾸고, 옷솔·재킷 커버·재킷 옷걸이로 재킷을 손질해 보관하는 계절 옷·이불 교체를 한다",
+     "bundle_items": [
+      "이불 세탁망",
+      "이불솜",
+      "지퍼 이불 커버",
+      "재킷 커버",
+      "재킷 옷걸이",
+      "옷솔"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "옷·이불 정리",
+    "theme": "계절 교체"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "10d9af7e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "10eadd4a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "92145a34",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "도착 5일 뒤 토요일 시험 일정에 맞춰, 중학생 자녀가 내신 기출문제집·오답 노트·형광펜·독서대·클립 조명으로 집중해 공부할 환경을 갖춘다",
+     "bundle_items": [
+      "내신 기출문제집",
+      "오답 노트",
+      "형광펜",
+      "투명 독서대",
+      "클립 조명"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "시험공부",
+    "theme": null
+   },
+   "alternatives": [
+    "school_start"
+   ]
+  },
+  {
+   "case_ref": "d12b80a9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "286a844c",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "응원 막대풍선을 들고 나초·치즈 소스·라거를 곁들여 여럿이 함께 경기를 보며 응원한다",
+     "bundle_items": [
+      "응원 막대풍선",
+      "나초",
+      "치즈 소스",
+      "라거"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "경기 보며 응원",
+    "theme": null
+   },
+   "alternatives": [
+    "family_gathering"
+   ]
+  },
+  {
+   "case_ref": "928bc269",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "도착 7일 뒤 토요일 김장 일정에 맞춰, 절임배추·김장 양념·김장 비닐·고무장갑·채반·김치통을 갖춰 김장을 한다",
+     "bundle_items": [
+      "절임배추",
+      "김장 양념",
+      "김장 비닐",
+      "김장 고무장갑",
+      "채반",
+      "김치통"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "김장",
+    "guests": null,
+    "activity": "김치 담그기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b2f3986b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0e11c528",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "winter_dry_cold"
+   ]
+  },
+  {
+   "case_ref": "e87cf0f6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b3e1628c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "185f8795",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "54b8c440",
+   "intents": [
+    {
+     "intent_id": "wfh_start",
+     "intent_text": "모니터와 듀얼 모니터암, 화상회의 웹캠과 삼각대, 책상 조명, 케이블 타이로 집에서 일하고 화상회의를 할 업무 공간을 갖춘다",
+     "bundle_items": [
+      "모니터",
+      "듀얼 모니터암",
+      "화상회의 웹캠",
+      "웹캠 삼각대",
+      "책상 조명",
+      "케이블 타이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈오피스 꾸리기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4ff57780",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "도착 7일 뒤 일요일 시험 일정을 앞두고, 수험서·독서대·포스트잇과 컵밥·에너지바 간식을 갖춰 집중해서 시험공부를 한다",
+     "bundle_items": [
+      "수험서",
+      "독서대",
+      "포스트잇",
+      "컵밥",
+      "에너지바"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "시험공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "58b75abc",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b6df29e8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "deep_cleaning",
+    "winter_dry_cold"
+   ]
+  },
+  {
+   "case_ref": "7a2c4e36",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9f4e82e8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1de0ce1b",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "강력분·드라이이스트·버터와 식빵 틀, 오븐 장갑, 식힘망을 갖춰 집에서 식빵을 굽는다",
+     "bundle_items": [
+      "강력분",
+      "드라이이스트",
+      "버터",
+      "식빵 틀",
+      "오븐 장갑",
+      "식힘망"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "빵 굽기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "952c9368",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9e2be4e4",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "이소가스 버너와 바람막이, 코펠, 냄비집게, 즉석밥, 여행용 세면 세트를 챙겨 야외에서 밥을 해 먹는 캠핑을 준비한다",
+     "bundle_items": [
+      "이소가스 버너",
+      "이소가스",
+      "캠핑 코펠",
+      "캠핑 냄비집게",
+      "버너 바람막이",
+      "즉석밥",
+      "여행용 세면 세트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2d1985f9",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "피크닉 바구니에 유부초밥 도시락을 담아 나들이를 간다",
+     "bundle_items": [
+      "피크닉 바구니",
+      "유부초밥"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "나들이",
+    "theme": null
+   },
+   "alternatives": [
+    "new_cat"
+   ]
+  },
+  {
+   "case_ref": "49d3b7c0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9281bfcd",
+   "intents": [
+    {
+     "intent_id": "home_baking",
+     "intent_text": "강력분·인스턴트 이스트와 밀대, 이형유, 식빵 틀, 식힘망을 갖춰 집에서 식빵을 굽는다",
+     "bundle_items": [
+      "강력분",
+      "인스턴트 이스트",
+      "밀대",
+      "이형유",
+      "식빵 틀",
+      "식힘망"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "빵 굽기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bb83460d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "family_gathering"
+   ]
+  },
+  {
+   "case_ref": "f04ee16a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ab007684",
+   "intents": [
+    {
+     "intent_id": "trip_away",
+     "intent_text": "캐리어와 여행용 공병을 마련해 집을 비우는 여행 짐을 준비한다",
+     "bundle_items": [
+      "캐리어",
+      "여행용 공병"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여행 짐 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "d2420b68",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "원터치 텐트와 텐트 스트링, 팩 망치, 침낭, 접이식 매트, 압축색, 세면 파우치를 챙겨 야외에서 자고 오는 캠핑을 준비한다",
+     "bundle_items": [
+      "원터치 텐트",
+      "텐트 스트링",
+      "팩 망치",
+      "머미형 침낭",
+      "접이식 매트",
+      "압축색",
+      "세면 파우치"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b2a67517",
+   "intents": [
+    {
+     "intent_id": "moving_in",
+     "intent_text": "수건걸이·벽부형 휴지걸이·접착 고리·세면대 용품 세트 등을 달고 갖춰 새 집의 욕실을 처음 꾸민다",
+     "bundle_items": [
+      "세면대 용품 세트",
+      "접착 고리",
+      "수건걸이",
+      "벽부형 휴지걸이",
+      "손세정제",
+      "화장지",
+      "욕실 수세미"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "욕실 용품 갖추기",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f1b54412",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0c25bd47",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5350dd60",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "46db842c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "11c9dc22",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5ab591d1",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "운동 매트, 덤벨 봉과 고무 원판, 원판 고정 클립, 루프 밴드를 갖춰 집에서 근력 운동을 시작한다",
+     "bundle_items": [
+      "운동 매트",
+      "덤벨 봉",
+      "고무 원판",
+      "원판 고정 클립",
+      "루프 밴드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c24e8d5e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "be890b5c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "52da0882",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "04845c42",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "99d8c23d",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "도착 11일 뒤 토요일 시험 일정을 앞두고, 모의고사 답안지로 실전 연습을 하고 폼 귀마개로 소음을 막으며 집중해 공부한다",
+     "bundle_items": [
+      "모의고사 답안지",
+      "폼 귀마개"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "시험",
+    "guests": null,
+    "activity": "시험공부",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6af10673",
+   "intents": [
+    {
+     "intent_id": "closet_change",
+     "intent_text": "롤업 압축팩과 침대 밑 수납함에 옷을 보관하고 논슬립 옷걸이·옷걸이 집게·옷장 방향제로 옷장을 정리한다",
+     "bundle_items": [
+      "롤업 압축팩",
+      "침대 밑 수납함",
+      "논슬립 옷걸이",
+      "옷걸이 집게",
+      "옷장 방향제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "옷장 정리·보관",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c3851fa0",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "93969dd8",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9cae4c52",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "07171cf5",
+   "intents": [],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday",
+    "kid_birthday_party"
+   ]
+  },
+  {
+   "case_ref": "9bd06857",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
