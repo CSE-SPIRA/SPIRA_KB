@@ -1,0 +1,929 @@
+{
+ "job_id": "A9-2_label_2_014",
+ "labels": [
+  {
+   "case_ref": "8aa7e70a",
+   "intents": [
+    {
+     "intent_id": "moving_in",
+     "intent_text": "이사 박스와 포장 테이프, 테이프 커터, 서랍 정리함, 청소포를 주문해 이사 및 새집 정리를 준비한다",
+     "bundle_items": [
+      "이사 박스",
+      "서랍 정리함",
+      "청소포",
+      "테이프 커터",
+      "포장 테이프"
+     ]
+    },
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "중학생 자녀가 있는 집에서 생일 가랜드, 풍선, 초코 케이크 시트, 생크림, 케이크 돌림판으로 생일 파티를 준비한다",
+     "bundle_items": [
+      "케이크 돌림판",
+      "생일 가랜드",
+      "풍선",
+      "초코 케이크 시트",
+      "생크림"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "이사·생일",
+    "guests": null,
+    "activity": "이사 정리 및 생일 파티 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "616dfa84",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "034ac0f3",
+   "intents": [
+    {
+     "intent_id": "new_cat",
+     "intent_text": "후드형 고양이 화장실, 벤토나이트 모래, 모래삽, 골판지 스크래처, 캣닢 가루를 주문해 새 고양이를 맞이할 준비를 한다",
+     "bundle_items": [
+      "모래삽",
+      "후드형 고양이 화장실",
+      "벤토나이트 모래",
+      "캣닢 가루",
+      "골판지 스크래처"
+     ]
+    },
+    {
+     "intent_id": "home_party",
+     "intent_text": "손님 방문 일정에 맞춰 카나페 크래커, 크림치즈, 살라미와 종이 접시, 종이 포크로 손님 대접을 준비한다",
+     "bundle_items": [
+      "카나페 크래커",
+      "종이 접시",
+      "종이 포크",
+      "크림치즈",
+      "살라미"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "고양이 맞이 및 손님 대접",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b2337a64",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "코팅 케틀벨, 튜빙 밴드, 밴드 손잡이, 도어 앵커, 리프팅 장갑, 바닥 보호 매트를 주문해 집에서 홈트레이닝을 시작할 준비를 한다",
+     "bundle_items": [
+      "도어 앵커",
+      "밴드 손잡이",
+      "튜빙 밴드",
+      "코팅 케틀벨",
+      "리프팅 장갑",
+      "바닥 보호 매트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "03079c5e",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "도착 3일 뒤 목요일 연말 모임 일정에 맞춰 크리스마스 트리, 오너먼트, 트리 전구로 집을 꾸미고 로스트 치킨과 감자 웨지로 파티를 준비한다",
+     "bundle_items": [
+      "치킨 소스",
+      "크리스마스 트리",
+      "감자 웨지",
+      "오너먼트",
+      "로스트 치킨",
+      "트리 전구"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "연말 모임",
+    "guests": null,
+    "activity": "트리 장식 및 파티",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2cab94ed",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "이동식 냉풍기, 에어컨 필터, 필터 청소솔, 아이스팩을 주문해 여름 더위에 대비한다",
+     "bundle_items": [
+      "이동식 냉풍기",
+      "필터 청소솔",
+      "에어컨 필터",
+      "아이스팩"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여름 더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2ff30405",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e434980d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "93388158",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "1인 가구에서 레터링 케이크, 스파클러 초, 점화기, 케이크 스탠드, 케이크 서버를 주문해 어른 생일을 축하할 준비를 한다",
+     "bundle_items": [
+      "점화기",
+      "케이크 스탠드",
+      "스파클러 초",
+      "케이크 서버",
+      "레터링 케이크"
+     ]
+    },
+    {
+     "intent_id": "closet_change",
+     "intent_text": "이불솜, 지퍼 이불 커버, 옷걸이 연결고리, 논슬립 옷걸이, 세탁망을 주문해 계절 옷과 이불을 교체하고 정리한다",
+     "bundle_items": [
+      "이불솜",
+      "지퍼 이불 커버",
+      "옷걸이 연결고리",
+      "논슬립 옷걸이",
+      "세탁망"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하 및 옷·이불 교체",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0a037ef9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3aa0eaee",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cef044c9",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "선풍기, 쿨매트, 에어컨 필터, 아이스크림을 주문해 여름 더위에 대비한다",
+     "bundle_items": [
+      "선풍기",
+      "쿨매트",
+      "에어컨 필터",
+      "아이스크림"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여름 더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9094fbae",
+   "intents": [
+    {
+     "intent_id": "moving_in",
+     "intent_text": "접이식 이사 박스, 박스 손잡이, 포장용 에어캡, 청소포, 다용도 세정제를 주문해 이사와 새집 청소를 준비한다",
+     "bundle_items": [
+      "청소포",
+      "포장용 에어캡",
+      "다용도 세정제",
+      "접이식 이사 박스",
+      "박스 손잡이"
+     ]
+    },
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 8일 뒤 목요일 생일 일정에 맞춰 고등학생 자녀가 있는 집에서 치즈케이크, 숫자 생일초, 라이터, 꽃다발, 디저트 접시로 생일 축하를 준비한다",
+     "bundle_items": [
+      "라이터",
+      "꽃다발",
+      "디저트 접시",
+      "숫자 생일초",
+      "치즈케이크"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "이사 준비 및 생일 축하",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "fdac4bce",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "cd8f48ba",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 14일 뒤 금요일 생일 일정에 맞춰 생일 레터링 배너, 장식용 테이프, 케이크 시트, 휘핑크림, 블루베리로 생일 파티를 준비한다",
+     "bundle_items": [
+      "휘핑크림",
+      "블루베리",
+      "장식용 테이프",
+      "생일 레터링 배너",
+      "케이크 시트"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 파티 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "76fe90c9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a3f4dc5d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "3aa1b25a",
+   "intents": [
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "신발 건조기, 신발 건조망, 신발 탈취제, 걸이형 제습제를 주문해 장마철 습기와 신발 건조에 대비한다",
+     "bundle_items": [
+      "걸이형 제습제",
+      "신발 건조망",
+      "신발 건조기",
+      "신발 탈취제"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "장마철 습기 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "02ae9c85",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "12aa3587",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2c0b7dec",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ba4e033e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "96c3ca9e",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "4dcc7e87",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "new_cat"
+   ]
+  },
+  {
+   "case_ref": "2ce7f73c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "48a55689",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "df76cb9a",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ae5868fe",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "공기청정기 탈취필터, 공기청정기 집진필터, 미세먼지 방충망, 방충망 롤러, 방충망 고무줄을 주문해 미세먼지에 대비한다",
+     "bundle_items": [
+      "공기청정기 탈취필터",
+      "방충망 롤러",
+      "공기청정기 집진필터",
+      "방충망 고무줄",
+      "미세먼지 방충망"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a2540132",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6ceebf9d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6b8e16f6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9116d24b",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "도착 당일 토요일 반려동물 입양 일정에 맞춰 1인 가구에서 강아지 사료, 배변패드, 켄넬, 강아지 장난감을 주문해 강아지 맞이를 준비한다",
+     "bundle_items": [
+      "강아지 사료",
+      "배변패드",
+      "켄넬",
+      "강아지 장난감"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "강아지 맞이 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "80b3a3ce",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "550b7b78",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "중학생 자녀가 있는 집에서 소음 차단 귀마개, 귀마개 케이스, 오답 노트, 스터디 플래너, 공부 타이머를 주문해 시험·수험 기간 집중 공부 환경을 갖춘다",
+     "bundle_items": [
+      "귀마개 케이스",
+      "소음 차단 귀마개",
+      "오답 노트",
+      "스터디 플래너",
+      "공부 타이머"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "시험·수험 공부 환경 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "85bc5595",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "와인 쿨러, 스파클링 와인, 잔 이름표, 일회용 와인잔을 주문해 지인 초대 홈파티를 준비한다",
+     "bundle_items": [
+      "와인 쿨러",
+      "스파클링 와인",
+      "잔 이름표",
+      "일회용 와인잔"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "지인",
+    "activity": "홈파티 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "afbaabdf",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "1c307917",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2cfe5396",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_party",
+    "anniversary_dinner"
+   ]
+  },
+  {
+   "case_ref": "a0fcc635",
+   "intents": [
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "공기청정기 복합 필터, 필터 청소솔, 접이식 KF94 마스크, 마스크 케이스를 주문해 미세먼지에 대비한다",
+     "bundle_items": [
+      "필터 청소솔",
+      "마스크 케이스",
+      "공기청정기 복합 필터",
+      "접이식 KF94 마스크"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bfa0cdab",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "659294a3",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "도착 1일 뒤 일요일 손님 방문 일정에 맞춰 싱글 에어매트리스, 발펌프, 요, 요 커버, 목화 이불을 주문해 손님 숙박 잠자리를 준비한다",
+     "bundle_items": [
+      "발펌프",
+      "요",
+      "싱글 에어매트리스",
+      "목화 이불",
+      "요 커버"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "손님 방문",
+    "guests": "손님",
+    "activity": "손님 숙박 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8cabaf5c",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "크리스마스 가랜드로 집을 꾸미고 칵테일 냅킨, 카나페 타르트 쉘, 치즈 스프레드, 무화과 잼, 일회용 시식 접시, 일회용 포크로 크리스마스 파티를 준비한다",
+     "bundle_items": [
+      "칵테일 냅킨",
+      "무화과 잼",
+      "치즈 스프레드",
+      "일회용 시식 접시",
+      "카나페 타르트 쉘",
+      "크리스마스 가랜드",
+      "일회용 포크"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "크리스마스",
+    "guests": null,
+    "activity": "크리스마스 파티 준비",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ef85c7cc",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "요가매트, 덤벨, 폼롤러를 주문해 집에서 홈트레이닝을 시작할 준비를 한다",
+     "bundle_items": [
+      "요가매트",
+      "덤벨",
+      "폼롤러"
+     ]
+    },
+    {
+     "intent_id": "rainy_season",
+     "intent_text": "제습제, 곰팡이 제거제, 제습기 필터를 주문해 장마철 습기와 곰팡이에 대비한다",
+     "bundle_items": [
+      "제습제",
+      "곰팡이 제거제",
+      "제습기 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝 및 장마철 습기 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "244e6ad7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e29575d9",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a5f73130",
+   "intents": [
+    {
+     "intent_id": "family_gathering",
+     "intent_text": "찜갈비, 갈비찜 양념, 앞접시, 찻잔, 차 선물세트를 주문해 가족 모임 식사 대접과 선물을 준비한다",
+     "bundle_items": [
+      "찻잔",
+      "갈비찜 양념",
+      "차 선물세트",
+      "찜갈비",
+      "앞접시"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "가족 모임",
+    "guests": "가족·친척",
+    "activity": "식사 대접 및 선물 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c407b671",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0826ac50",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c6150d9f",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "영유아 자녀가 있는 집에서 생일 가랜드, 부착 테이프, 접착 후크로 집을 꾸미고 장난감 주방 세트, 장난감 음식, 선물 리본과 보쌈, 닭강정으로 아이 생일 파티를 준비한다",
+     "bundle_items": [
+      "장난감 음식",
+      "장난감 주방 세트",
+      "생일 가랜드",
+      "보쌈",
+      "부착 테이프",
+      "접착 후크",
+      "닭강정",
+      "선물 리본"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "아이 생일 파티 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6eeb5796",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "80c92152",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a14adfab",
+   "intents": [
+    {
+     "intent_id": "home_party",
+     "intent_text": "채끝 스테이크, 홀그레인 머스터드, 무쇠 프라이팬, 테이블 매트, 테이블 러너, 천 냅킨, 홍차를 주문해 홈파티 식사를 준비한다",
+     "bundle_items": [
+      "채끝 스테이크",
+      "테이블 매트",
+      "무쇠 프라이팬",
+      "홍차",
+      "천 냅킨",
+      "홀그레인 머스터드",
+      "테이블 러너"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "지인",
+    "activity": "홈파티 식사 준비",
+    "theme": null
+   },
+   "alternatives": [
+    "anniversary_dinner"
+   ]
+  },
+  {
+   "case_ref": "a8118915",
+   "intents": [
+    {
+     "intent_id": "guest_overnight",
+     "intent_text": "손님용 담요, 이불 커버, 일회용 칫솔, 치약, 양치컵, USB 충전기를 주문해 손님 숙박을 준비한다",
+     "bundle_items": [
+      "양치컵",
+      "손님용 담요",
+      "USB 충전기",
+      "치약",
+      "일회용 칫솔",
+      "이불 커버"
+     ]
+    },
+    {
+     "intent_id": "fine_dust",
+     "intent_text": "KF94 보건 마스크, 마스크 보관함, 초미세먼지 측정기를 주문해 미세먼지에 대비한다",
+     "bundle_items": [
+      "KF94 보건 마스크",
+      "마스크 보관함",
+      "초미세먼지 측정기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "손님",
+    "activity": "손님 숙박 및 미세먼지 대비",
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
