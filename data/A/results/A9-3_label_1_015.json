@@ -1,0 +1,939 @@
+{
+ "job_id": "A9-3_label_1_015",
+ "labels": [
+  {
+   "case_ref": "bf2940a7",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "도착 8일 뒤 일요일 생일 일정에 맞춰, 초등 자녀의 생일 파티를 위해 선물과 파티 장식을 집에서 준비한다",
+     "bundle_items": [
+      "블록 장난감",
+      "선물 포장지",
+      "색종이 만들기 세트",
+      "풍선",
+      "생일 가랜드"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 파티",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "48f75965",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "1인 직장인 가구에서 미니 트리와 장식, 조명으로 크리스마스·연말 분위기를 꾸민다",
+     "bundle_items": [
+      "트리 장식볼",
+      "어드벤트 캘린더",
+      "캔들",
+      "미니 트리",
+      "전구 줄 조명"
+     ]
+    },
+    {
+     "intent_id": "watch_party",
+     "intent_text": "응원 막대와 치킨, 맥주, 마른오징어를 준비해 집에서 경기나 영상을 보며 응원한다",
+     "bundle_items": [
+      "응원 막대",
+      "치킨",
+      "맥주",
+      "마른오징어"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "집 꾸미기 및 경기 시청",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dbfa453c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fbc86b26",
+   "intents": [
+    {
+     "intent_id": "watch_party",
+     "intent_text": "도착 당일 토요일 경기 관람 일정에 맞춰 응원봉과 치킨, 맥주, 과자를 준비해 경기를 함께 본다",
+     "bundle_items": [
+      "맥주",
+      "치킨",
+      "응원봉",
+      "감자칩",
+      "나초"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "경기 관람",
+    "guests": null,
+    "activity": "경기 관람",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "a371c732",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "8db0ff54",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "camping_trip"
+   ]
+  },
+  {
+   "case_ref": "7e24822a",
+   "intents": [
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "도착 6일 뒤 일요일 대청소 일정에 맞춰 유리 세정제와 스퀴지로 집 안 청소를 준비한다",
+     "bundle_items": [
+      "유리 세정제",
+      "스퀴지"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "대청소",
+    "guests": null,
+    "activity": "대청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9227db7f",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "반려견을 키우는 3~4인 가구에서 침낭, 캠핑 매트, 화로대, 장작, 토치를 준비해 캠핑을 떠난다",
+     "bundle_items": [
+      "침낭",
+      "장작",
+      "토치",
+      "캠핑 매트",
+      "화로대"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "451b00b6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "summer_heat"
+   ]
+  },
+  {
+   "case_ref": "ba23aa1c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e8e8098c",
+   "intents": [
+    {
+     "intent_id": "home_workout_start",
+     "intent_text": "3~4인 직장인·맞벌이 가구에서 운동 장갑, 케틀벨, 요가매트, 폼롤러, 마사지볼을 갖춰 홈트레이닝을 시작한다",
+     "bundle_items": [
+      "운동 장갑",
+      "케틀벨",
+      "요가매트",
+      "폼롤러",
+      "마사지볼"
+     ]
+    },
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "쿨매트, 쿨 베개, 에어컨 세정제, 에어컨 필터를 준비해 여름 더위에 대비한다",
+     "bundle_items": [
+      "쿨매트",
+      "에어컨 세정제",
+      "쿨 베개",
+      "에어컨 필터"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "홈트레이닝 및 여름 더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7d98be68",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ff409ec2",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0aac5ab1",
+   "intents": [
+    {
+     "intent_id": "wfh_start",
+     "intent_text": "1인 재택근무 직장인 가구에서 책상 조명, 모니터 받침대, 모니터, HDMI 케이블을 갖춰 재택근무 공간을 준비한다",
+     "bundle_items": [
+      "책상 조명",
+      "모니터 받침대",
+      "모니터",
+      "HDMI 케이블"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "재택근무 환경 조성",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7e658f55",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "meal_prep"
+   ]
+  },
+  {
+   "case_ref": "35903dc1",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7837528c",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f8afece6",
+   "intents": [
+    {
+     "intent_id": "camping_trip",
+     "intent_text": "도착 당일 금요일 캠핑 일정에 맞춰 1인용 텐트, 코펠, 이소가스 버너, 이소가스, 침낭을 준비해 캠핑을 떠난다",
+     "bundle_items": [
+      "1인용 텐트",
+      "코펠",
+      "이소가스 버너",
+      "이소가스",
+      "침낭"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "캠핑",
+    "guests": null,
+    "activity": "캠핑",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9ee1c8b4",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "장미, 꽃병, 생일 초, 조각 케이크를 준비해 어른 생일을 축하한다",
+     "bundle_items": [
+      "장미",
+      "꽃병",
+      "생일 초",
+      "조각 케이크"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "e46de93d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "110b6b31",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "kimjang"
+   ]
+  },
+  {
+   "case_ref": "5f37d54f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "36b7fce7",
+   "intents": [
+    {
+     "intent_id": "summer_heat",
+     "intent_text": "2인 은퇴·노년 부부 가구에서 선풍기, 쿨매트, 에어컨 필터, 아이스크림을 준비해 여름 더위에 대비한다",
+     "bundle_items": [
+      "선풍기",
+      "쿨매트",
+      "에어컨 필터",
+      "아이스크림"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "여름 더위 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9ad786cc",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "3대 함께 사는 가구에서 생일 풍선, 숫자 초, 떡케이크, 카네이션, 화병, 미역 등을 준비해 어른의 생일을 축하한다",
+     "bundle_items": [
+      "생일 풍선",
+      "케이크 시트",
+      "케이크 접시",
+      "카네이션",
+      "숫자 초",
+      "화병",
+      "떡케이크",
+      "미역"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "72e73c82",
+   "intents": [
+    {
+     "intent_id": "new_dog",
+     "intent_text": "도착 당일 일요일 반려동물 입양 일정에 맞춰 하네스, 강아지 방석, 배변 패드, 리드줄, 펫 울타리를 갖춰 강아지를 맞이한다",
+     "bundle_items": [
+      "하네스",
+      "강아지 방석",
+      "배변 패드",
+      "리드줄",
+      "펫 울타리"
+     ]
+    },
+    {
+     "intent_id": "home_baking",
+     "intent_text": "머핀 틀, 박력분, 머핀 유산지, 쿠키 커터, 밀대를 사용해 집에서 머핀과 쿠키를 굽는다",
+     "bundle_items": [
+      "머핀 틀",
+      "박력분",
+      "머핀 유산지",
+      "쿠키 커터",
+      "밀대"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "반려동물 입양",
+    "guests": null,
+    "activity": "반려견 맞이 및 홈베이킹",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2db8c787",
+   "intents": [
+    {
+     "intent_id": "exam_focus",
+     "intent_text": "공부 타이머, D-day 달력, 필기구, 독서대를 갖춰 시험·수험 기간 집중 공부 환경을 만든다",
+     "bundle_items": [
+      "공부 타이머",
+      "D-day 달력",
+      "필기구",
+      "독서대"
+     ]
+    },
+    {
+     "intent_id": "deep_cleaning",
+     "intent_text": "욕실 세제, 극세사 걸레, 주방 기름때 세제, 스팀 청소기, 고무장갑으로 집 안 대청소를 한다",
+     "bundle_items": [
+      "욕실 세제",
+      "극세사 걸레",
+      "주방 기름때 세제",
+      "스팀 청소기",
+      "고무장갑"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "시험 공부 및 대청소",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9ef43004",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5b1b1167",
+   "intents": [
+    {
+     "intent_id": "winter_dry_cold",
+     "intent_text": "1인 은퇴·노년 가구에서 가습기, 가습기 필터, 전기요, 전기요 커버를 준비해 겨울 추위와 건조함에 대비한다",
+     "bundle_items": [
+      "가습기 필터",
+      "가습기",
+      "전기요",
+      "전기요 커버"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "겨울 추위·건조 대비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c3762411",
+   "intents": [
+    {
+     "intent_id": "school_start",
+     "intent_text": "도착 8일 뒤 목요일 입학·개학 일정에 맞춰 볼펜, 필통, 수정테이프, 실내화, 실내화 주머니 등 학용품을 준비한다",
+     "bundle_items": [
+      "볼펜",
+      "필통",
+      "수정테이프",
+      "실내화",
+      "실내화 주머니"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "입학·개학",
+    "guests": null,
+    "activity": "입학·개학 준비",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "332d1e8f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "fab6e5e8",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "도착 다음 날 토요일 생일 일정에 맞춰 2인 직장인 가구에서 프리지아, 생일 카드, 아이스크림 케이크, 라이터, 폭죽 초로 생일을 축하한다",
+     "bundle_items": [
+      "프리지아",
+      "생일 카드",
+      "아이스크림 케이크",
+      "라이터",
+      "폭죽 초"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "생일",
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c9c5e198",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking"
+   ]
+  },
+  {
+   "case_ref": "2815bc8b",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": [
+    "home_baking",
+    "kid_birthday_party",
+    "adult_birthday"
+   ]
+  },
+  {
+   "case_ref": "fb49a2d5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "5d258f67",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "dcaf2227",
+   "intents": [
+    {
+     "intent_id": "kids_playdate",
+     "intent_text": "일회용 컵, 클레이 놀이매트, 클레이, 보드게임, 과자, 주스를 준비해 아이 친구들이 놀러 오는 자리를 마련한다",
+     "bundle_items": [
+      "일회용 컵",
+      "클레이 놀이매트",
+      "과자",
+      "주스",
+      "보드게임",
+      "클레이"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": "아이 친구들",
+    "activity": "놀이 및 간식",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bc6dc90d",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "10ad542f",
+   "intents": [
+    {
+     "intent_id": "adult_birthday",
+     "intent_text": "2인 가구에서 케이크 시트, 생크림, 딸기, 거품기, 생일 현수막을 준비해 생일을 축하한다",
+     "bundle_items": [
+      "케이크 시트",
+      "생크림",
+      "생일 현수막",
+      "딸기",
+      "거품기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "생일 축하",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "ae02ca16",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b93b36d6",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "b3af14ee",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "c6fb136f",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "7f2fce7d",
+   "intents": [
+    {
+     "intent_id": "picnic_lunchbox",
+     "intent_text": "김밥용 김, 단무지, 햄, 물티슈, 돗자리를 준비해 나들이 도시락을 싸서 소풍을 간다",
+     "bundle_items": [
+      "단무지",
+      "돗자리",
+      "햄",
+      "김밥용 김",
+      "물티슈"
+     ]
+    },
+    {
+     "intent_id": "watch_party",
+     "intent_text": "감자칩, 땅콩, 캔맥주, 응원 타월을 준비해 경기를 보며 응원한다",
+     "bundle_items": [
+      "감자칩",
+      "땅콩",
+      "캔맥주",
+      "응원 타월"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "나들이 및 경기 시청",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f1d367d7",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "9830c8f4",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "bd58d280",
+   "intents": [
+    {
+     "intent_id": "holiday_feast",
+     "intent_text": "도착 5일 뒤 수요일 추석 일정에 맞춰 떡국떡, 차례주, 사골 육수, 부침가루, 산적용 소고기로 명절 상차림을 준비한다",
+     "bundle_items": [
+      "떡국떡",
+      "차례주",
+      "사골 육수",
+      "부침가루",
+      "산적용 소고기"
+     ]
+    }
+   ],
+   "situation": {
+    "event": "추석",
+    "guests": null,
+    "activity": "명절 상차림",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f3b2b6b5",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "6bd80664",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "20c38637",
+   "intents": [
+    {
+     "intent_id": "kimjang",
+     "intent_text": "고춧가루와 절임배추를 주문해 겨울 김장을 준비한다",
+     "bundle_items": [
+      "고춧가루",
+      "절임배추"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "김장",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f149fcbb",
+   "intents": [
+    {
+     "intent_id": "christmas_party",
+     "intent_text": "3~4인 부부·커플 가구에서 크리스마스트리, 트리 전구, 칠면조, 크랜베리 소스, 스파클링 와인으로 크리스마스·연말 파티를 준비한다",
+     "bundle_items": [
+      "크랜베리 소스",
+      "스파클링 와인",
+      "칠면조",
+      "크리스마스트리",
+      "트리 전구"
+     ]
+    },
+    {
+     "intent_id": "watch_party",
+     "intent_text": "응원봉, 냉동 치킨, 캔맥주, 마른오징어, 팝콘을 준비해 경기를 함께 본다",
+     "bundle_items": [
+      "마른오징어",
+      "응원봉",
+      "냉동 치킨",
+      "캔맥주",
+      "팝콘"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "크리스마스 파티 및 경기 시청",
+    "theme": "크리스마스"
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "f94f1d20",
+   "intents": [
+    {
+     "intent_id": "kid_birthday_party",
+     "intent_text": "영유아 자녀가 있는 가구에서 블록 장난감, 선물 포장지, 풍선, 포토존 배경, 생일 현수막과 머핀 재료를 준비해 아이 생일 파티를 연다",
+     "bundle_items": [
+      "블록 장난감",
+      "유산지컵",
+      "풍선",
+      "선물 포장지",
+      "머핀 틀",
+      "머핀 믹스",
+      "우유",
+      "포토존 배경",
+      "생일 현수막",
+      "핸드 믹서"
+     ]
+    }
+   ],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": "생일 파티",
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "0393d520",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  },
+  {
+   "case_ref": "2bc76997",
+   "intents": [],
+   "situation": {
+    "event": null,
+    "guests": null,
+    "activity": null,
+    "theme": null
+   },
+   "alternatives": []
+  }
+ ]
+}
