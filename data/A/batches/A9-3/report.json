@@ -1,0 +1,214 @@
+{
+ "metrics": {
+  "cases": 1000,
+  "items": {
+   "none_ratio": {
+    "value": 0.633,
+    "target": [
+     0.6,
+     0.75
+    ],
+    "ok": true
+   },
+   "calendar_shortcut": {
+    "value": -0.005152550409365325,
+    "target": [
+     0,
+     0.05
+    ],
+    "ok": true,
+    "by_type": {
+     "A": {
+      "diff": 0.00641025641025641,
+      "unrelated": 156,
+      "no_calendar": 294
+     },
+     "B": {
+      "diff": 0.08403361344537819,
+      "unrelated": 51,
+      "no_calendar": 119
+     },
+     "C": {
+      "diff": 0.0,
+      "unrelated": 12,
+      "no_calendar": 16
+     },
+     "D": {
+      "diff": -0.03516483516483517,
+      "unrelated": 35,
+      "no_calendar": 65
+     },
+     "E": {
+      "diff": -0.11666666666666659,
+      "unrelated": 10,
+      "no_calendar": 24
+     },
+     "W": {
+      "diff": -0.2068654019873532,
+      "unrelated": 27,
+      "no_calendar": 41
+     }
+    }
+   },
+   "label_agreement": {
+    "value": 0.899,
+    "target": [
+     0.85,
+     0.97
+    ],
+    "ok": true
+   },
+   "b_recall": {
+    "value": 0.928,
+    "target": [
+     0.85,
+     1
+    ],
+    "ok": true
+   },
+   "w_seen": {
+    "value": 0.63,
+    "target": [
+     0.3,
+     0.7
+    ],
+    "ok": true
+   },
+   "per_intent": {
+    "value": 2,
+    "low": [
+     "kids_playdate",
+     "kimjang"
+    ],
+    "ok": false
+   },
+   "checks": {
+    "value": 0,
+    "total": 120,
+    "ok": true
+   }
+  },
+  "unseen_intent": 119,
+  "unclassified": 3,
+  "frequent_splits": [
+   [
+    "none ↔ unclassified",
+    33
+   ],
+   [
+    "home_baking ↔ none",
+    7
+   ],
+   [
+    "deep_cleaning ↔ none",
+    5
+   ],
+   [
+    "home_party ↔ none",
+    4
+   ],
+   [
+    "none ↔ winter_dry_cold",
+    3
+   ],
+   [
+    "none ↔ summer_heat",
+    3
+   ],
+   [
+    "adult_birthday ↔ none",
+    3
+   ],
+   [
+    "adult_birthday ↔ kid_birthday_party",
+    2
+   ],
+   [
+    "kid_birthday_party ↔ none",
+    2
+   ],
+   [
+    "none ↔ trip_away",
+    2
+   ]
+  ],
+  "intent_counts": {
+   "adult_birthday": 30,
+   "home_party": 22,
+   "winter_dry_cold": 22,
+   "trip_away": 21,
+   "home_baking": 20,
+   "camping_trip": 20,
+   "summer_heat": 20,
+   "deep_cleaning": 19,
+   "family_gathering": 19,
+   "kid_birthday_party": 16,
+   "christmas_party": 15,
+   "guest_overnight": 14,
+   "closet_change": 14,
+   "picnic_lunchbox": 13,
+   "watch_party": 13,
+   "exam_focus": 13,
+   "holiday_feast": 12,
+   "school_start": 11,
+   "anniversary_dinner": 10,
+   "kids_vacation": 10,
+   "fine_dust": 10,
+   "meal_prep": 9,
+   "moving_in": 8,
+   "rainy_season": 8,
+   "new_cat": 7,
+   "new_dog": 7,
+   "kids_playdate": 6,
+   "home_workout_start": 6,
+   "wfh_start": 5,
+   "kimjang": 3
+  },
+  "diversity": {
+   "top_with": {
+    "checked": 13,
+    "over": 12,
+    "max": 0.4,
+    "worst": [
+     {
+      "cue": "냉풍기",
+      "with": "멀티탭",
+      "share": 1.0,
+      "bundles": 11
+     },
+     {
+      "cue": "꽃다발",
+      "with": "꽃병",
+      "share": 1.0,
+      "bundles": 11
+     },
+     {
+      "cue": "케이크 시트",
+      "with": "생크림",
+      "share": 1.0,
+      "bundles": 15
+     },
+     {
+      "cue": "에어컨 필터",
+      "with": "에어컨 세정제",
+      "share": 0.8181818181818182,
+      "bundles": 11
+     },
+     {
+      "cue": "전기난로",
+      "with": "화재 경보기",
+      "share": 0.8,
+      "bundles": 10
+     }
+    ]
+   },
+   "hints_used": 0.8280542986425339,
+   "hinted_goals": 221,
+   "hints_over_one": 13,
+   "kind_followed": 0.7274590163934426,
+   "kind_slots": 488
+  }
+ },
+ "review": null,
+ "verdict": null
+}
