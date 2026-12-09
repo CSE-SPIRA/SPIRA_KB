@@ -1,0 +1,214 @@
+{
+ "metrics": {
+  "cases": 1000,
+  "items": {
+   "none_ratio": {
+    "value": 0.699,
+    "target": [
+     0.6,
+     0.75
+    ],
+    "ok": true
+   },
+   "calendar_shortcut": {
+    "value": -0.0016272939492753668,
+    "target": [
+     0,
+     0.05
+    ],
+    "ok": true,
+    "by_type": {
+     "A": {
+      "diff": 0.0,
+      "unrelated": 175,
+      "no_calendar": 275
+     },
+     "B": {
+      "diff": -0.0734945471787577,
+      "unrelated": 57,
+      "no_calendar": 111
+     },
+     "C": {
+      "diff": 0.1578947368421053,
+      "unrelated": 14,
+      "no_calendar": 19
+     },
+     "D": {
+      "diff": 0.0,
+      "unrelated": 37,
+      "no_calendar": 63
+     },
+     "E": {
+      "diff": 0.08424908424908428,
+      "unrelated": 13,
+      "no_calendar": 21
+     },
+     "W": {
+      "diff": 0.04444444444444445,
+      "unrelated": 20,
+      "no_calendar": 45
+     }
+    }
+   },
+   "label_agreement": {
+    "value": 0.886,
+    "target": [
+     0.85,
+     0.97
+    ],
+    "ok": true
+   },
+   "b_recall": {
+    "value": 0.768,
+    "target": [
+     0.85,
+     1
+    ],
+    "ok": false
+   },
+   "w_seen": {
+    "value": 0.48,
+    "target": [
+     0.3,
+     0.7
+    ],
+    "ok": true
+   },
+   "per_intent": {
+    "value": 2,
+    "low": [
+     "kids_playdate",
+     "anniversary_dinner"
+    ],
+    "ok": false
+   },
+   "checks": {
+    "value": 1,
+    "total": 120,
+    "ok": false
+   }
+  },
+  "unseen_intent": 187,
+  "unclassified": 2,
+  "frequent_splits": [
+   [
+    "none ↔ unclassified",
+    11
+   ],
+   [
+    "kids_playdate ↔ none",
+    6
+   ],
+   [
+    "kid_birthday_party ↔ none",
+    6
+   ],
+   [
+    "adult_birthday ↔ none",
+    6
+   ],
+   [
+    "none ↔ watch_party",
+    5
+   ],
+   [
+    "anniversary_dinner ↔ none",
+    5
+   ],
+   [
+    "family_gathering ↔ none",
+    4
+   ],
+   [
+    "home_party ↔ none",
+    4
+   ],
+   [
+    "camping_trip ↔ none",
+    4
+   ],
+   [
+    "deep_cleaning ↔ none",
+    4
+   ]
+  ],
+  "intent_counts": {
+   "deep_cleaning": 26,
+   "winter_dry_cold": 23,
+   "guest_overnight": 17,
+   "summer_heat": 17,
+   "fine_dust": 16,
+   "trip_away": 16,
+   "christmas_party": 15,
+   "exam_focus": 14,
+   "rainy_season": 13,
+   "adult_birthday": 13,
+   "camping_trip": 13,
+   "closet_change": 13,
+   "picnic_lunchbox": 12,
+   "home_baking": 12,
+   "holiday_feast": 10,
+   "family_gathering": 9,
+   "kids_vacation": 9,
+   "kid_birthday_party": 9,
+   "home_party": 8,
+   "meal_prep": 7,
+   "school_start": 7,
+   "home_workout_start": 7,
+   "new_cat": 6,
+   "new_dog": 6,
+   "watch_party": 6,
+   "kimjang": 6,
+   "moving_in": 5,
+   "anniversary_dinner": 5,
+   "wfh_start": 3,
+   "kids_playdate": 1
+  },
+  "diversity": {
+   "top_with": {
+    "checked": 18,
+    "over": 16,
+    "max": 0.4,
+    "worst": [
+     {
+      "cue": "미세먼지 측정기",
+      "with": "건전지",
+      "share": 1.0,
+      "bundles": 10
+     },
+     {
+      "cue": "전기요",
+      "with": "전기요 커버",
+      "share": 1.0,
+      "bundles": 13
+     },
+     {
+      "cue": "곰팡이 제거제",
+      "with": "고무장갑",
+      "share": 1.0,
+      "bundles": 10
+     },
+     {
+      "cue": "꽃다발",
+      "with": "꽃병",
+      "share": 0.9,
+      "bundles": 10
+     },
+     {
+      "cue": "실내건조 세제",
+      "with": "빨래 건조대",
+      "share": 0.9,
+      "bundles": 10
+     }
+    ]
+   },
+   "hints_used": 0.5931372549019608,
+   "hinted_goals": 204,
+   "hints_over_one": 8,
+   "kind_followed": 0.7440860215053764,
+   "kind_slots": 465
+  }
+ },
+ "review": null,
+ "verdict": null
+}
