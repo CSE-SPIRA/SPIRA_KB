@@ -1,0 +1,1302 @@
+{
+ "job_id": "B10-3_label_2_002",
+ "batch": "B10-3",
+ "role": "label_2",
+ "company": "codex",
+ "prompt_version": "label@v3",
+ "intents": [
+  {
+   "id": "kid_birthday_party",
+   "name": "아이 생일 파티",
+   "scope": "아이 생일을 집에서 축하하는 준비. 생일이 아닌 날 아이 친구 방문은 아이 친구 놀러 옴, 어른 생일은 어른 생일 축하"
+  },
+  {
+   "id": "adult_birthday",
+   "name": "어른 생일 축하",
+   "scope": "가족·연인 등 어른의 생일을 축하하는 준비. 아이 생일 파티는 아이 생일 파티, 둘만의 결혼·연애 기념일은 기념일 홈 디너"
+  },
+  {
+   "id": "home_party",
+   "name": "지인 초대 홈파티 (집들이 포함)",
+   "scope": "친구·동료를 집에 불러 음식과 음료로 대접 (집들이 포함). 생일 축하는 생일 쪽, 경기·영화를 함께 보는 모임은 경기·영화 함께 보기, 부모님·친척 식사는 가족 모임"
+  },
+  {
+   "id": "family_gathering",
+   "name": "가족 모임·식사 대접",
+   "scope": "부모님·친척을 집에 모시고 식사를 대접하거나 선물을 준비. 설·추석 명절 음식 준비는 명절 상차림"
+  },
+  {
+   "id": "guest_overnight",
+   "name": "손님 숙박",
+   "scope": "손님이 집에서 하룻밤 이상 자고 감. 손님용 잠자리와 씻을 거리를 갖춤. 자고 가지 않는 대접은 홈파티, 내가 새 집을 꾸미는 것은 이사"
+  },
+  {
+   "id": "kids_playdate",
+   "name": "아이 친구 놀러 옴",
+   "scope": "생일이 아닌 날 아이 친구들이 집에 놀러 옴. 아이 생일 파티는 아이 생일 파티, 방학 동안의 아이 준비는 아이 방학"
+  },
+  {
+   "id": "watch_party",
+   "name": "경기·영화 함께 보기",
+   "scope": "여럿이 모여 경기·영화를 화면 앞에서 함께 봄. 그 밖의 손님 대접은 홈파티"
+  },
+  {
+   "id": "holiday_feast",
+   "name": "명절 상차림",
+   "scope": "설·추석 같은 명절의 차례·명절 음식 준비. 명절이 아닌 가족 식사 대접은 가족 모임"
+  },
+  {
+   "id": "christmas_party",
+   "name": "크리스마스·연말 파티",
+   "scope": "크리스마스·연말을 맞아 집을 꾸미고 파티를 준비. 시기와 상관없는 손님 대접은 홈파티"
+  },
+  {
+   "id": "anniversary_dinner",
+   "name": "기념일 홈 디너",
+   "scope": "결혼·연애 기념일에 둘이 집에서 특별한 저녁을 준비. 생일 축하는 어른 생일 축하"
+  },
+  {
+   "id": "kimjang",
+   "name": "김장",
+   "scope": "겨울 김치를 한꺼번에 담그는 김장 준비. 평소 반찬이나 적은 양의 김치 담그기는 아님"
+  },
+  {
+   "id": "trip_away",
+   "name": "여행으로 집 비움",
+   "scope": "여행을 떠나 며칠 집을 비우는 준비. 자고 오는 캠핑은 캠핑 준비, 당일 나들이는 나들이 도시락"
+  },
+  {
+   "id": "camping_trip",
+   "name": "캠핑 준비",
+   "scope": "야외에서 자고 오는 캠핑 준비. 숙소에 묵는 여행은 여행으로 집 비움, 당일 나들이는 나들이 도시락"
+  },
+  {
+   "id": "picnic_lunchbox",
+   "name": "나들이 도시락",
+   "scope": "당일 나들이·소풍에서 먹을 것과 앉을 자리를 준비. 자고 오는 캠핑은 캠핑 준비, 평소 끼니를 미리 만들어 두는 것은 밀프렙"
+  },
+  {
+   "id": "moving_in",
+   "name": "이사·새집 입주 (첫 자취 포함)",
+   "scope": "이사하거나 새 집(첫 자취 포함)에 들어가 공간을 처음 갖추고 청소함. 손님용 잠자리 준비는 손님 숙박, 살던 집을 날 잡아 청소만 하는 것은 대청소"
+  },
+  {
+   "id": "new_dog",
+   "name": "강아지 맞이",
+   "scope": "강아지를 처음 데려와 함께 살 준비. 이미 키우는 강아지의 평소 소모품 보충은 아님"
+  },
+  {
+   "id": "new_cat",
+   "name": "고양이 맞이",
+   "scope": "고양이를 처음 데려와 함께 살 준비. 이미 키우는 고양이의 평소 소모품 보충은 아님"
+  },
+  {
+   "id": "school_start",
+   "name": "입학·새 학기 (초중고·대학)",
+   "scope": "입학이나 새 학기(초중고·대학)를 맞아 학교생활 준비. 방학 동안 집에 있을 아이 준비는 아이 방학, 시험공부 환경은 시험·수험 기간"
+  },
+  {
+   "id": "kids_vacation",
+   "name": "아이 방학 시작",
+   "scope": "방학 동안 집에 있을 아이를 위해 공부·간식·놀거리를 준비. 새 학기 준비는 입학·새 학기"
+  },
+  {
+   "id": "exam_focus",
+   "name": "시험·수험 기간",
+   "scope": "시험·수험 기간에 집중해서 공부할 환경을 갖춤. 새 학기 학교 준비는 입학·새 학기"
+  },
+  {
+   "id": "wfh_start",
+   "name": "재택근무 시작",
+   "scope": "집에서 일하기 위해 업무 공간(홈오피스)을 갖춤. 공부 환경은 시험·수험 기간, 새 집 전체를 갖추는 것은 이사"
+  },
+  {
+   "id": "rainy_season",
+   "name": "장마·습기 대비",
+   "scope": "장마철 습기·곰팡이·빨래 건조 문제에 대비. 더위 대비는 여름 더위"
+  },
+  {
+   "id": "summer_heat",
+   "name": "여름 더위 대비",
+   "scope": "여름 더위를 식히는 준비. 습기 대비는 장마"
+  },
+  {
+   "id": "winter_dry_cold",
+   "name": "겨울 추위·건조 대비",
+   "scope": "겨울 추위와 실내 건조에 대비. 미세먼지 대비는 미세먼지, 계절 옷·이불 바꾸기는 옷·이불 교체"
+  },
+  {
+   "id": "fine_dust",
+   "name": "미세먼지 대비",
+   "scope": "미세먼지가 심한 시기에 실내 공기와 외출을 대비. 미세먼지와 상관없는 이유(이사·아기·반려동물)로 가전을 들이는 것은 아님"
+  },
+  {
+   "id": "deep_cleaning",
+   "name": "대청소",
+   "scope": "날을 잡고 집 안 여러 곳을 한꺼번에 청소. 이사하면서 하는 청소는 이사"
+  },
+  {
+   "id": "closet_change",
+   "name": "옷·이불 교체",
+   "scope": "계절이 바뀌어 옷·이불을 바꾸고 정리·보관. 추위 대비는 겨울"
+  },
+  {
+   "id": "home_baking",
+   "name": "홈베이킹",
+   "scope": "집에서 빵·과자·케이크를 구움. 생일·기념일을 축하하려는 준비는 그 축하 의도"
+  },
+  {
+   "id": "home_workout_start",
+   "name": "홈트레이닝 시작",
+   "scope": "집에서 운동을 새로 시작하는 준비"
+  },
+  {
+   "id": "meal_prep",
+   "name": "밀프렙",
+   "scope": "여러 끼니를 한꺼번에 미리 만들어 나눠 담아 둠. 나들이에서 먹을 도시락은 나들이 도시락"
+  }
+ ],
+ "cases": [
+  {
+   "case_ref": "25ab0d52",
+   "items": [
+    "돌돌이 테이프",
+    "명태",
+    "메추리알",
+    "생햄",
+    "냉동짬뽕",
+    "파티 플래터"
+   ],
+   "household_types": null,
+   "arrival_weekday": "수",
+   "calendar": []
+  },
+  {
+   "case_ref": "1f5a6ec9",
+   "items": [
+    "마들렌",
+    "마늘빵",
+    "콤부차"
+   ],
+   "household_types": [
+    "5인 이상",
+    "부부·커플",
+    "영유아 자녀",
+    "고등학생 자녀",
+    "직장인",
+    "맞벌이"
+   ],
+   "arrival_weekday": "금",
+   "calendar": []
+  },
+  {
+   "case_ref": "5aa7d0be",
+   "items": [
+    "여행용 파우치",
+    "캐리어 벨트",
+    "휴대용 칫솔",
+    "목베개",
+    "바나나"
+   ],
+   "household_types": [
+    "2인",
+    "부부·커플",
+    "직장인",
+    "맞벌이"
+   ],
+   "arrival_weekday": "목",
+   "calendar": [
+    {
+     "tag": "여행",
+     "days_from_arrival": 2,
+     "weekday": "토"
+    },
+    {
+     "tag": "회의",
+     "days_from_arrival": -1,
+     "weekday": "수"
+    }
+   ]
+  },
+  {
+   "case_ref": "70f0bc25",
+   "items": [
+    "식사용 나이프",
+    "위생봉투"
+   ],
+   "household_types": [
+    "2인",
+    "부부·커플",
+    "직장인"
+   ],
+   "arrival_weekday": "목",
+   "calendar": []
+  },
+  {
+   "case_ref": "960bc472",
+   "items": [
+    "로즈마리",
+    "쌀국수",
+    "레드와인",
+    "와인잔",
+    "스테이크 고기",
+    "생강가루",
+    "풀"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "직장인"
+   ],
+   "arrival_weekday": "수",
+   "calendar": [
+    {
+     "tag": "약속·외식",
+     "days_from_arrival": 7,
+     "weekday": "수"
+    },
+    {
+     "tag": "김장",
+     "days_from_arrival": 0,
+     "weekday": "수"
+    },
+    {
+     "tag": "공연·영화",
+     "days_from_arrival": 9,
+     "weekday": "금"
+    }
+   ]
+  },
+  {
+   "case_ref": "5931ad26",
+   "items": [
+    "크래커",
+    "귤",
+    "전기스탠드"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "3대 함께",
+    "은퇴·노년"
+   ],
+   "arrival_weekday": "토",
+   "calendar": [
+    {
+     "tag": "회의",
+     "days_from_arrival": 9,
+     "weekday": "월"
+    }
+   ]
+  },
+  {
+   "case_ref": "7f749dd5",
+   "items": [
+    "카펫 청소기",
+    "카펫 세정제",
+    "파마산치즈",
+    "걸레 패드",
+    "자몽주스",
+    "치킨 파우더",
+    "물걸레 밀대",
+    "고무장갑"
+   ],
+   "household_types": [
+    "1인",
+    "직장인"
+   ],
+   "arrival_weekday": "월",
+   "calendar": [
+    {
+     "tag": "대청소",
+     "days_from_arrival": 9,
+     "weekday": "수"
+    }
+   ]
+  },
+  {
+   "case_ref": "b491b53a",
+   "items": [
+    "이소가스 캔",
+    "코펠",
+    "청소기 필터",
+    "캠핑 테이블",
+    "이소가스 버너",
+    "라이터",
+    "코티지 치즈"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "직장인",
+    "맞벌이"
+   ],
+   "arrival_weekday": "월",
+   "calendar": [
+    {
+     "tag": "운동",
+     "days_from_arrival": 4,
+     "weekday": "금"
+    },
+    {
+     "tag": "캠핑",
+     "days_from_arrival": 6,
+     "weekday": "일"
+    },
+    {
+     "tag": "졸업식",
+     "days_from_arrival": 8,
+     "weekday": "화"
+    }
+   ]
+  },
+  {
+   "case_ref": "6b7d1da7",
+   "items": [
+    "양말 선물세트",
+    "파티 머리띠",
+    "티아라"
+   ],
+   "household_types": [
+    "1인",
+    "직장인"
+   ],
+   "arrival_weekday": "토",
+   "calendar": []
+  },
+  {
+   "case_ref": "096cf76f",
+   "items": [
+    "양산",
+    "과일청",
+    "소파커버",
+    "서리태",
+    "강판",
+    "오돌뼈"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "은퇴·노년"
+   ],
+   "arrival_weekday": "토",
+   "calendar": [
+    {
+     "tag": "캠핑",
+     "days_from_arrival": 3,
+     "weekday": "화"
+    }
+   ]
+  },
+  {
+   "case_ref": "b6b14d7c",
+   "items": [
+    "락스",
+    "인덕션",
+    "붓펜",
+    "스테이크 소스",
+    "무순",
+    "도마꽂이",
+    "커피머신 캡슐"
+   ],
+   "household_types": null,
+   "arrival_weekday": "목",
+   "calendar": []
+  },
+  {
+   "case_ref": "f23f849a",
+   "items": [
+    "운동화세제",
+    "야채탈수기",
+    "아동 블록",
+    "빨래집게",
+    "건조기 시트",
+    "산소계 표백제",
+    "로즈마리"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "중학생 자녀",
+    "직장인",
+    "맞벌이"
+   ],
+   "arrival_weekday": "목",
+   "calendar": []
+  },
+  {
+   "case_ref": "c2c344f6",
+   "items": [
+    "유아 세탁세제",
+    "모나카",
+    "떡국떡",
+    "라면",
+    "커피머신 세정제",
+    "헤어에센스",
+    "에너지음료",
+    "고추"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "중학생 자녀",
+    "부모 + 성인 자녀",
+    "직장인",
+    "맞벌이"
+   ],
+   "arrival_weekday": "일",
+   "calendar": []
+  },
+  {
+   "case_ref": "2cc97b07",
+   "items": [
+    "냉동 피자",
+    "피클",
+    "드립백커피",
+    "맥주잔",
+    "병맥주",
+    "팽이버섯",
+    "병따개",
+    "LED 전구"
+   ],
+   "household_types": [
+    "2인",
+    "부부·커플",
+    "직장인"
+   ],
+   "arrival_weekday": "일",
+   "calendar": [
+    {
+     "tag": "공연·영화",
+     "days_from_arrival": 2,
+     "weekday": "화"
+    }
+   ]
+  },
+  {
+   "case_ref": "0341a3e8",
+   "items": [
+    "소주잔",
+    "드라이기 거치대",
+    "미용티슈",
+    "인테리어 포스터",
+    "티슈케이스",
+    "공책",
+    "경단",
+    "와플",
+    "베개"
+   ],
+   "household_types": [
+    "2인",
+    "부부·커플",
+    "직장인"
+   ],
+   "arrival_weekday": "금",
+   "calendar": []
+  },
+  {
+   "case_ref": "40b4955a",
+   "items": [
+    "멸치육수팩",
+    "바질페스토",
+    "실내건조 세제",
+    "혼합잡곡",
+    "믹서기",
+    "경추 베개",
+    "빵가루",
+    "수저받침",
+    "햄버거빵"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "영유아 자녀",
+    "직장인"
+   ],
+   "arrival_weekday": "일",
+   "calendar": [
+    {
+     "tag": "크리스마스",
+     "days_from_arrival": 3,
+     "weekday": "수"
+    },
+    {
+     "tag": "운동",
+     "days_from_arrival": 8,
+     "weekday": "월"
+    }
+   ]
+  },
+  {
+   "case_ref": "12ce17a8",
+   "items": [
+    "지우개",
+    "시금치",
+    "꽈배기",
+    "손수건 티슈",
+    "가자미",
+    "멸치육수팩",
+    "케이크 토퍼",
+    "콜드브루",
+    "콤부차",
+    "라자냐면"
+   ],
+   "household_types": null,
+   "arrival_weekday": "목",
+   "calendar": [
+    {
+     "tag": "출장",
+     "days_from_arrival": 4,
+     "weekday": "월"
+    },
+    {
+     "tag": "약속·외식",
+     "days_from_arrival": 4,
+     "weekday": "월"
+    }
+   ]
+  },
+  {
+   "case_ref": "5080332b",
+   "items": [
+    "인덕션",
+    "샐러드볼",
+    "라자냐",
+    "골뱅이",
+    "표고버섯",
+    "칼꽂이"
+   ],
+   "household_types": null,
+   "arrival_weekday": "월",
+   "calendar": []
+  },
+  {
+   "case_ref": "0c21f9d8",
+   "items": [
+    "깻잎",
+    "메밀차",
+    "오돌뼈",
+    "청주",
+    "붕어빵",
+    "마라 소스",
+    "딤섬"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "은퇴·노년"
+   ],
+   "arrival_weekday": "금",
+   "calendar": []
+  },
+  {
+   "case_ref": "d49e0ac9",
+   "items": [
+    "강아지 사료",
+    "배변패드",
+    "켄넬",
+    "강아지 장난감"
+   ],
+   "household_types": [
+    "1인",
+    "직장인"
+   ],
+   "arrival_weekday": "토",
+   "calendar": [
+    {
+     "tag": "반려동물 입양",
+     "days_from_arrival": 0,
+     "weekday": "토"
+    }
+   ]
+  },
+  {
+   "case_ref": "9f05e789",
+   "items": [
+    "빨대",
+    "수면 안대",
+    "일회용 컵",
+    "슬라임",
+    "앞치마",
+    "주걱",
+    "크루아상",
+    "팝콘"
+   ],
+   "household_types": null,
+   "arrival_weekday": "금",
+   "calendar": []
+  },
+  {
+   "case_ref": "d26ced44",
+   "items": [
+    "수납함",
+    "이불 압축팩",
+    "이불 커버",
+    "베개 커버",
+    "코코넛음료",
+    "제습제"
+   ],
+   "household_types": [
+    "1인",
+    "직장인"
+   ],
+   "arrival_weekday": "수",
+   "calendar": []
+  },
+  {
+   "case_ref": "2824d929",
+   "items": [
+    "얼음팩",
+    "방수 스프레이",
+    "멀티탭",
+    "소설",
+    "이동식 냉풍기",
+    "습도계",
+    "스탠드 선풍기"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "고등학생 자녀",
+    "직장인",
+    "맞벌이"
+   ],
+   "arrival_weekday": "수",
+   "calendar": []
+  },
+  {
+   "case_ref": "39fdfe4e",
+   "items": [
+    "캐리어 자물쇠",
+    "목베개",
+    "멀티 어댑터",
+    "차렵이불",
+    "칵테일새우",
+    "황태",
+    "캐리어",
+    "안대"
+   ],
+   "household_types": null,
+   "arrival_weekday": "토",
+   "calendar": []
+  },
+  {
+   "case_ref": "0b91c85d",
+   "items": [
+    "럼",
+    "목욕 타월",
+    "소막창",
+    "와플팬",
+    "바비큐용 폭립"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "직장인",
+    "맞벌이"
+   ],
+   "arrival_weekday": "목",
+   "calendar": []
+  },
+  {
+   "case_ref": "3f26557a",
+   "items": [
+    "강아지 장난감",
+    "배변판",
+    "펫 울타리",
+    "스크래처",
+    "배변패드"
+   ],
+   "household_types": null,
+   "arrival_weekday": "화",
+   "calendar": [
+    {
+     "tag": "공연·영화",
+     "days_from_arrival": 5,
+     "weekday": "일"
+    }
+   ]
+  },
+  {
+   "case_ref": "1f933c67",
+   "items": [
+    "갈비탕",
+    "고추냉이",
+    "믹스커피",
+    "비타민음료",
+    "식기세척기 세정제",
+    "목캔디",
+    "매실원액",
+    "접착제 제거제"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "고등학생 자녀",
+    "부모 + 성인 자녀",
+    "직장인",
+    "맞벌이",
+    "반려견"
+   ],
+   "arrival_weekday": "수",
+   "calendar": []
+  },
+  {
+   "case_ref": "51a60fe7",
+   "items": [
+    "육수",
+    "라이터",
+    "생일 초",
+    "미원",
+    "때수건",
+    "티라미수 케이크",
+    "디저트 포크"
+   ],
+   "household_types": null,
+   "arrival_weekday": "금",
+   "calendar": []
+  },
+  {
+   "case_ref": "d477e774",
+   "items": [
+    "절임배추",
+    "고춧가루",
+    "김장 매트",
+    "대용량 통",
+    "마늘"
+   ],
+   "household_types": [
+    "3~4인",
+    "부모 + 성인 자녀",
+    "직장인"
+   ],
+   "arrival_weekday": "금",
+   "calendar": [
+    {
+     "tag": "김장",
+     "days_from_arrival": 1,
+     "weekday": "토"
+    }
+   ]
+  },
+  {
+   "case_ref": "30384518",
+   "items": [
+    "스테이크 나이프",
+    "생크림",
+    "린넨 냅킨",
+    "테이블 매트",
+    "아스파라거스",
+    "등심 스테이크"
+   ],
+   "household_types": [
+    "2인",
+    "부부·커플",
+    "직장인",
+    "맞벌이",
+    "반려견"
+   ],
+   "arrival_weekday": "수",
+   "calendar": [
+    {
+     "tag": "학원·수업",
+     "days_from_arrival": 4,
+     "weekday": "일"
+    },
+    {
+     "tag": "기념일",
+     "days_from_arrival": 1,
+     "weekday": "목"
+    },
+    {
+     "tag": "반려동물 입양",
+     "days_from_arrival": 0,
+     "weekday": "수"
+    }
+   ]
+  },
+  {
+   "case_ref": "90a6f2f2",
+   "items": [
+    "팬케이크",
+    "가습기 필터",
+    "면봉",
+    "무릎 담요",
+    "습도계",
+    "가습기",
+    "전기난로"
+   ],
+   "household_types": null,
+   "arrival_weekday": "월",
+   "calendar": [
+    {
+     "tag": "회의",
+     "days_from_arrival": 6,
+     "weekday": "일"
+    },
+    {
+     "tag": "설날",
+     "days_from_arrival": 12,
+     "weekday": "토"
+    }
+   ]
+  },
+  {
+   "case_ref": "59297126",
+   "items": [
+    "전기포트 세정제",
+    "수납 선반",
+    "위생백",
+    "아기 선크림",
+    "돼지고기 가브리살",
+    "바지락",
+    "동태",
+    "청소기 필터",
+    "녹두",
+    "뚝배기받침"
+   ],
+   "household_types": [
+    "1인",
+    "직장인"
+   ],
+   "arrival_weekday": "월",
+   "calendar": []
+  },
+  {
+   "case_ref": "7c460a41",
+   "items": [
+    "강아지 방석",
+    "감바스 밀키트",
+    "펫 울타리",
+    "인덕션 세정제",
+    "리드줄",
+    "배변 봉투",
+    "배변패드",
+    "병 세척솔"
+   ],
+   "household_types": [
+    "1인",
+    "은퇴·노년"
+   ],
+   "arrival_weekday": "금",
+   "calendar": []
+  },
+  {
+   "case_ref": "64b15baa",
+   "items": [
+    "마스카르포네",
+    "믹스커피",
+    "라벨 스티커",
+    "수납 정리함",
+    "타르타르 소스",
+    "서랍 칸막이",
+    "떡꼬치",
+    "황태채",
+    "목캔디"
+   ],
+   "household_types": [
+    "1인",
+    "직장인",
+    "반려견",
+    "반려묘"
+   ],
+   "arrival_weekday": "금",
+   "calendar": [
+    {
+     "tag": "시험",
+     "days_from_arrival": 6,
+     "weekday": "목"
+    }
+   ]
+  },
+  {
+   "case_ref": "0ef69960",
+   "items": [
+    "그릭요거트",
+    "아기 수딩젤",
+    "옷 커버",
+    "샌드위치",
+    "소고기 안심"
+   ],
+   "household_types": [
+    "1인",
+    "대학생"
+   ],
+   "arrival_weekday": "금",
+   "calendar": []
+  },
+  {
+   "case_ref": "5e66667f",
+   "items": [
+    "감자",
+    "앞접시",
+    "토마토",
+    "선물 쇼핑백",
+    "쟁반",
+    "수저 세트",
+    "한과 선물세트"
+   ],
+   "household_types": [
+    "1인",
+    "대학생"
+   ],
+   "arrival_weekday": "토",
+   "calendar": [
+    {
+     "tag": "가족 모임",
+     "days_from_arrival": 3,
+     "weekday": "화"
+    },
+    {
+     "tag": "학원·수업",
+     "days_from_arrival": 11,
+     "weekday": "수"
+    },
+    {
+     "tag": "운동",
+     "days_from_arrival": 8,
+     "weekday": "일"
+    }
+   ]
+  },
+  {
+   "case_ref": "0a2109e7",
+   "items": [
+    "비즈 공예 키트",
+    "아이브로우",
+    "목공풀",
+    "미니 과자 세트",
+    "KF94 마스크",
+    "간식 보관통",
+    "마스크 케이스",
+    "미세먼지 측정기",
+    "건전지"
+   ],
+   "household_types": [
+    "3~4인",
+    "고등학생 자녀",
+    "3대 함께",
+    "직장인",
+    "재택근무"
+   ],
+   "arrival_weekday": "토",
+   "calendar": []
+  },
+  {
+   "case_ref": "29e825b9",
+   "items": [
+    "분유",
+    "돌 백설기",
+    "전기주전자",
+    "워터저그",
+    "서예 붓펜"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "직장인",
+    "반려견"
+   ],
+   "arrival_weekday": "화",
+   "calendar": []
+  },
+  {
+   "case_ref": "b1721ae0",
+   "items": [
+    "소금빵",
+    "냉동와플",
+    "내복",
+    "맛술",
+    "이유식 보관용기",
+    "앵두"
+   ],
+   "household_types": null,
+   "arrival_weekday": "일",
+   "calendar": []
+  },
+  {
+   "case_ref": "241dce95",
+   "items": [
+    "돼지고기 가브리살",
+    "새송이버섯",
+    "가지",
+    "에어매트",
+    "전기포트",
+    "머미형 침낭"
+   ],
+   "household_types": [
+    "2인",
+    "부부·커플",
+    "직장인",
+    "반려견"
+   ],
+   "arrival_weekday": "월",
+   "calendar": [
+    {
+     "tag": "여행",
+     "days_from_arrival": 5,
+     "weekday": "토"
+    }
+   ]
+  },
+  {
+   "case_ref": "da79c8c5",
+   "items": [
+    "콘돔",
+    "칫솔꽂이",
+    "아이스크림 콘",
+    "면도기",
+    "여성청결제",
+    "냅킨",
+    "쿠키"
+   ],
+   "household_types": null,
+   "arrival_weekday": "월",
+   "calendar": []
+  },
+  {
+   "case_ref": "8f9140eb",
+   "items": [
+    "웨하스",
+    "맥주",
+    "뜰채",
+    "유아 컵",
+    "유성매직",
+    "수챗구멍 거름망"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "은퇴·노년"
+   ],
+   "arrival_weekday": "목",
+   "calendar": [
+    {
+     "tag": "생일",
+     "days_from_arrival": 4,
+     "weekday": "월"
+    },
+    {
+     "tag": "여행",
+     "days_from_arrival": 7,
+     "weekday": "목"
+    }
+   ]
+  },
+  {
+   "case_ref": "0a480a68",
+   "items": [
+    "여분 이불",
+    "전동 펌프",
+    "에어매트리스",
+    "휴대용 손난로",
+    "베개"
+   ],
+   "household_types": [
+    "1인",
+    "직장인"
+   ],
+   "arrival_weekday": "금",
+   "calendar": []
+  },
+  {
+   "case_ref": "b239e4ae",
+   "items": [
+    "수세미 거치대",
+    "파티 플래터",
+    "냅킨",
+    "멜라민 스펀지",
+    "치약",
+    "일회용 컵",
+    "칵테일 픽",
+    "일회용 접시"
+   ],
+   "household_types": null,
+   "arrival_weekday": "일",
+   "calendar": [
+    {
+     "tag": "손님 방문",
+     "days_from_arrival": 3,
+     "weekday": "수"
+    }
+   ]
+  },
+  {
+   "case_ref": "9f95fe9a",
+   "items": [
+    "캐리어",
+    "세면 파우치",
+    "캐리어 커버",
+    "보조배터리",
+    "꽃다발",
+    "생일 초",
+    "라이터",
+    "여행용 샴푸",
+    "꽃병"
+   ],
+   "household_types": [
+    "1인",
+    "은퇴·노년"
+   ],
+   "arrival_weekday": "수",
+   "calendar": [
+    {
+     "tag": "여행",
+     "days_from_arrival": 8,
+     "weekday": "목"
+    }
+   ]
+  },
+  {
+   "case_ref": "6b93ffb0",
+   "items": [
+    "숟가락",
+    "보쌈",
+    "때밀이타월",
+    "쯔유"
+   ],
+   "household_types": [
+    "2인",
+    "직장인",
+    "반려묘"
+   ],
+   "arrival_weekday": "수",
+   "calendar": []
+  },
+  {
+   "case_ref": "bc471b0f",
+   "items": [
+    "전기면도기",
+    "선풍기",
+    "쿨매트",
+    "커피머신 세정제",
+    "냉감 이불",
+    "수정과",
+    "멀티탭"
+   ],
+   "household_types": [
+    "1인",
+    "직장인",
+    "재택근무"
+   ],
+   "arrival_weekday": "월",
+   "calendar": []
+  },
+  {
+   "case_ref": "c5b3e2e8",
+   "items": [
+    "인스턴트커피",
+    "꽃병",
+    "침대 시트",
+    "슬리퍼",
+    "허브 버터",
+    "꽃다발",
+    "와인",
+    "안심 스테이크"
+   ],
+   "household_types": [
+    "2인",
+    "부부·커플",
+    "직장인"
+   ],
+   "arrival_weekday": "토",
+   "calendar": []
+  },
+  {
+   "case_ref": "ae8091a4",
+   "items": [
+    "스포츠양말",
+    "얼룩제거제",
+    "반바지",
+    "돼지고기 다짐육",
+    "오일병",
+    "생선까스",
+    "스트링치즈",
+    "메추리알",
+    "모카빵"
+   ],
+   "household_types": null,
+   "arrival_weekday": "일",
+   "calendar": [
+    {
+     "tag": "학원·수업",
+     "days_from_arrival": 8,
+     "weekday": "월"
+    }
+   ]
+  },
+  {
+   "case_ref": "4296f501",
+   "items": [
+    "더덕",
+    "애프터셰이브",
+    "오렌지주스",
+    "긴팔 티셔츠",
+    "단백질음료",
+    "체망"
+   ],
+   "household_types": [
+    "1인",
+    "직장인"
+   ],
+   "arrival_weekday": "월",
+   "calendar": []
+  },
+  {
+   "case_ref": "59b01e4e",
+   "items": [
+    "가지",
+    "강정",
+    "손소독제",
+    "전자시계",
+    "찌든때 제거제",
+    "무드등"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "직장인",
+    "반려견"
+   ],
+   "arrival_weekday": "금",
+   "calendar": []
+  },
+  {
+   "case_ref": "7e41c19c",
+   "items": [
+    "와인",
+    "로즈마리",
+    "디지털 습도계",
+    "테이블 캔들",
+    "옷장 제습제",
+    "건전지",
+    "곰팡이 제거제",
+    "큐민",
+    "안심 스테이크",
+    "캔들 홀더"
+   ],
+   "household_types": null,
+   "arrival_weekday": "일",
+   "calendar": []
+  },
+  {
+   "case_ref": "b52dd1e0",
+   "items": [
+    "풀",
+    "얼음틀",
+    "연필",
+    "즉석죽",
+    "만들기 키트",
+    "방학 문제집"
+   ],
+   "household_types": [
+    "3~4인",
+    "부부·커플",
+    "중학생 자녀",
+    "직장인"
+   ],
+   "arrival_weekday": "목",
+   "calendar": []
+  }
+ ]
+}
